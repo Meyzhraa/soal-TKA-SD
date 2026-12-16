@@ -1,0 +1,73 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+body { background: #f4f7fb; color: #1e293b; padding: 28px 16px; }
+.container { max-width: 820px; margin: 0 auto; }
+
+/* Header & Navigasi Kembali */
+.top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; gap: 12px; flex-wrap: wrap; }
+.btn-back {
+  text-decoration: none; color: #0f2942; background: #ffffff;
+  border: 1.5px solid #dbe4f0; padding: 8px 14px; border-radius: 10px;
+  font-size: 0.88rem; font-weight: 600; transition: 0.15s;
+}
+.btn-back:hover { border-color: #0f2942; background: #eef4ff; }
+.timer-badge {
+  background: #0f2942; color: #ffffff; padding: 8px 16px;
+  border-radius: 10px; font-weight: 700; font-size: 0.92rem;
+}
+
+/* Card Utama (Sama dengan index.html) */
+.card {
+  background: #ffffff;
+  border: 1.5px solid #dbe4f0;
+  border-radius: 14px;
+  padding: 22px 24px;
+  box-shadow: 0 2px 6px rgba(15, 41, 66, 0.04);
+  margin-bottom: 16px;
+}
+.quiz-header { margin-bottom: 18px; }
+.quiz-header h1 { font-size: 1.35rem; color: #0f2942; margin-bottom: 4px; }
+.quiz-header p { color: #64748b; font-size: 0.9rem; }
+
+/* Navigasi Nomor Soal */
+.nav-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.num-btn {
+  width: 36px; height: 36px; border-radius: 9px; border: 1.5px solid #dbe4f0;
+  background: #ffffff; color: #0f2942; font-weight: 700; font-size: 0.85rem;
+  cursor: pointer; transition: 0.15s;
+}
+.num-btn.active { background: #0f2942; color: #ffffff; border-color: #0f2942; }
+.num-btn.answered { background: #e0f2fe; border-color: #0284c7; color: #0369a1; }
+
+/* Area Pertanyaan & Pilihan Jawaban */
+.q-label { font-size: 0.82rem; font-weight: 700; color: #0369a1; text-transform: uppercase; margin-bottom: 8px; }
+.q-text { font-size: 1.05rem; line-height: 1.6; color: #0f2942; margin-bottom: 18px; }
+.options { display: flex; flex-direction: column; gap: 10px; }
+.opt-btn {
+  text-align: left; background: #ffffff; border: 1.5px solid #dbe4f0;
+  border-radius: 11px; padding: 13px 16px; font-size: 0.95rem; color: #1e293b;
+  cursor: pointer; display: flex; align-items: center; gap: 12px; transition: 0.15s;
+}
+.opt-btn:hover { border-color: #1d4ed8; background: #f8fafc; }
+.opt-btn.selected { border-color: #0f2942; background: #eef4ff; font-weight: 600; }
+.opt-btn.correct { border-color: #16a34a; background: #dcfce7; color: #14532d; }
+.opt-btn.wrong { border-color: #dc2626; background: #fee2e2; color: #7f1d1d; }
+.opt-letter {
+  width: 28px; height: 28px; border-radius: 7px; background: #f1f5f9;
+  display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;
+}
+
+/* Pembahasan & Tombol Bawah */
+.explanation {
+  margin-top: 16px; padding: 14px 16px; border-radius: 10px;
+  background: #f8fafc; border-left: 4px solid #0f2942; font-size: 0.92rem; line-height: 1.5;
+  display: none;
+}
+.footer-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; gap: 10px; }
+.btn-action {
+  background: #ffffff; color: #0f2942; border: 2px solid #0f2942;
+  padding: 9px 18px; border-radius: 10px; font-weight: 700; font-size: 0.9rem;
+  cursor: pointer; transition: 0.15s;
+}
+.btn-action:hover { background: #0f2942; color: #ffffff; }
+.btn-primary { background: #0f2942; color: #ffffff; }
+.btn-primary:hover { background: #1e3a5f; }

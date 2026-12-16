@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="id" class="js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latihan TKA Bahasa Indonesia SD 2026 — Paket 2 (40 Soal + Pembahasan)</title>
+<style>
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --ink: #0f2942;
+  --border: #dbe4f0;
+  --border-soft: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-dark: #0f2942;
+  --accent-soft: #eef4ff;
+  --badge: #e0f2fe;
+  --btn: #0f2942;
+  --gold: #0284c7;
+  --gold-deep: #0369a1;
+  --gold-soft: #e0f2fe;
+  --green-deep: #15803D;
+  --green-soft: #E9F7EE;
+  --red-deep: #B91C1C;
+  --red-soft: #FDECEC;
+  --text: #1e293b;
+  --text-muted: #64748b;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --bw: 1.5px;
+  --shadow: 0 4px 12px rgba(15, 41, 66, 0.06);
+  --shadow-sm: 0 2px 6px rgba(15, 41, 66, 0.04);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+h1, h2, h3, h4 { font-weight: 700; line-height: 1.3; }
+a { color: var(--accent-dark); text-decoration: none; border-bottom: 2px solid var(--gold); }
+a:hover { background: var(--gold-soft); }
+
+/* Header */
+.pw-head {
+  background: #ffffff;
+  border-bottom: 1.5px solid #dbe4f0;
+  box-shadow: 0 2px 6px rgba(15, 41, 66, 0.04);
+  min-height: 64px;
+  padding: 10px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+.pw-head .btn-kembali {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  color: #0f2942;
+  border: 1.5px solid #dbe4f0;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+.pw-head .btn-kembali:hover {
+  background: #0f2942;
+  color: #ffffff;
+  border-color: #0f2942;
+}
+.pw-head nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+.pw-head nav a {
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #0f2942;
+  border: 0;
+  background: none;
+}
+.pw-head nav a:hover { color: #1d4ed8; }
+
+.wrap { max-width: 820px; margin: 0 auto; padding: 24px 22px 90px; }
+
+/* Hero */
+.pw-hero {
+  background: #ffffff;
+  color: #0f2942;
+  border: var(--bw) solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 30px;
+  margin-bottom: 28px;
+}
+.pw-hero h1 { font-size: 1.5rem; color: #0f2942; margin-bottom: 10px; }
+.pw-hero p { color: #64748b; max-width: 65ch; }
+.pw-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-bottom: 12px;
+}
+
+.pw-note {
+  background: var(--accent-soft);
+  border: var(--bw) solid var(--border);
+  border-left: 6px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 22px 0;
+  font-size: 0.93rem;
+}
+.pw-note strong { color: var(--accent-dark); }
+
+.pw-index {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 24px 0 32px;
+}
+.pw-index a {
+  display: block;
+  background: var(--surface);
+  border: var(--bw) solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 14px 16px;
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.pw-index a:hover { transform: translateY(-2px); box-shadow: var(--shadow); background: var(--surface); }
+.pw-index a b { display: block; font-size: 0.92rem; color: var(--ink); margin-bottom: 3px; }
+.pw-index a span { font-size: 0.8rem; color: var(--text-muted); }
+
+/* Soal & Kartu */
+.q {
+  background: var(--surface);
+  border: var(--bw) solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 22px 24px;
+  margin-bottom: 22px;
+}
+.q-num {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.82rem;
+  background: var(--ink);
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 12px;
+}
+.q-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  background: var(--gold-soft);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin: 0 0 12px 8px;
+}
+.q-body p { margin-bottom: 12px; }
+.q-mark {
+  display: none;
+  float: right;
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid currentColor;
+}
+.q.q-ok .q-mark { display: inline-block; color: var(--green-deep); background: var(--green-soft); }
+.q.q-bad .q-mark { display: inline-block; color: var(--red-deep); background: var(--red-soft); }
+.q.q-ok { border-color: var(--green-deep); }
+.q.q-bad { border-color: var(--red-deep); }
+
+details.sol {
+  margin-top: 16px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  overflow: hidden;
+}
+details.sol > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 11px 16px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  background: #e0f2fe;
+  color: #0f2942;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.sol > summary::-webkit-details-marker { display: none; }
+details.sol > summary::before { content: "▸"; font-size: 0.95rem; transition: transform 0.15s; }
+details.sol[open] > summary::before { transform: rotate(90deg); }
+details.sol > summary:hover { background: #bae6fd; }
+.sol-body { padding: 16px 18px; font-size: 0.93rem; background: var(--surface); }
+.sol-body p { margin-bottom: 10px; }
+.sol-body p:last-child { margin-bottom: 0; }
+.ans {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.85rem;
+  background: var(--green-soft);
+  color: var(--green-deep);
+  border: 1.5px solid var(--green-deep);
+  border-radius: 6px;
+  padding: 3px 10px;
+  margin-bottom: 10px;
+}
+
+.keywrap { overflow-x: auto; margin: 18px 0; }
+table.key { border-collapse: collapse; width: 100%; font-size: 0.86rem; background: var(--surface); }
+table.key th, table.key td { border: 1.5px solid var(--border-soft); padding: 8px 10px; text-align: center; }
+table.key th { background: var(--ink); color: #fff; font-size: 0.78rem; text-transform: uppercase; }
+table.key td:first-child { font-weight: 700; background: var(--surface-2); }
+
+/* Opsi Jawaban */
+.opts { display: flex; flex-direction: column; gap: 8px; margin: 4px 0 2px; }
+.opt {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  cursor: pointer;
+  border: 1.5px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  padding: 10px 13px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  transition: border-color 0.15s, background 0.15s;
+}
+.opt:hover { border-color: var(--ink); }
+.opt input { margin-top: 4px; flex: 0 0 auto; width: 17px; height: 17px; accent-color: var(--accent); }
+.opt b.l { flex: 0 0 auto; min-width: 1.1em; color: var(--text-muted); }
+.opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.opt.is-key { border-color: var(--green-deep); background: var(--green-soft); }
+.opt.is-wrong { border-color: var(--red-deep); background: var(--red-soft); }
+.hint { font-size: 0.8rem; color: var(--text-muted); margin-top: 8px; }
+
+/* Sembunyikan pembahasan sebelum diperiksa */
+.js body:not(.show-sol) details.sol,
+.js body:not(.show-sol) #kunci { display: none; }
+
+/* Sticky Timer Bar */
+.bar {
+  position: sticky;
+  top: 64px;
+  z-index: 40;
+  margin: 0 0 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface);
+  border: var(--bw) solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 10px 16px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.bar .timer { font-weight: 700; font-size: 1.05rem; color: var(--ink); }
+.bar .timer.low { color: var(--red-deep); }
+.bar button {
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 7px 14px;
+  border: 1.5px solid var(--ink);
+  border-radius: 8px;
+  background: var(--btn);
+  color: #ffffff;
+}
+.bar button.ghost { background: #ffffff; color: var(--ink); border-color: var(--border); }
+.bar button.ghost:hover { border-color: var(--ink); }
+
+.submit-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 34px 0; }
+.btn-big {
+  font-family: inherit;
+  font-size: 0.98rem;
+  font-weight: 700;
+  padding: 13px 26px;
+  cursor: pointer;
+  color: #ffffff;
+  background: var(--btn);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.1s;
+}
+.btn-big:hover { transform: translateY(-2px); }
+.btn-big.ghost { background: #ffffff; color: var(--ink); border-color: var(--border); }
+
+/* Hasil Skor */
+#hasil { display: none; margin: 10px 0 36px; }
+#hasil.on { display: block; }
+.score {
+  background: var(--ink);
+  color: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 26px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+.score .big { font-weight: 800; font-size: clamp(2.2rem, 8vw, 3.2rem); line-height: 1.1; }
+.score p { color: #cbd5e1; margin-top: 8px; }
+.qnav { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 8px; margin: 14px 0 6px; }
+.qnav a {
+  display: block;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 8px 0;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.qnav a.ok { background: var(--green-soft); color: var(--green-deep); border-color: var(--green-deep); }
+.qnav a.bad { background: var(--red-soft); color: var(--red-deep); border-color: var(--red-deep); }
+.qnav a.skip { background: var(--surface-2); color: var(--text-muted); }
+
+/* Wacana / Teks Bacaan */
+.wacana {
+  background: #ffffff;
+  border: var(--bw) solid var(--border);
+  border-left: 6px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  margin: 36px 0 22px;
+  box-shadow: var(--shadow-sm);
+}
+.wacana-tag {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.78rem;
+  background: var(--badge);
+  color: var(--gold-deep);
+  padding: 4px 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.wacana-body h3 { font-size: 1.12rem; text-align: center; margin: 2px 0 14px; color: var(--ink); }
+.wacana-body p { margin-bottom: 11px; text-align: justify; }
+.wacana-body p:last-child { margin-bottom: 0; }
+.wacana-ref { font-size: 0.84rem; font-weight: 700; color: var(--gold-deep); margin-bottom: 8px; }
+
+/* Tombol Kembali ke Atas */
+.scroll-top {
+  position: fixed;
+  bottom: 24px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #ffffff;
+  border: none;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.25s, transform 0.25s;
+  z-index: 98;
+  pointer-events: none;
+}
+.scroll-top.visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+.scroll-top:hover { background: var(--accent); }
+
+.pw-foot {
+  border-top: 1.5px solid var(--border);
+  background: var(--surface);
+  padding: 24px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 640px) {
+  .wrap { padding: 20px 15px 70px; }
+  .pw-hero, .q, .wacana { padding: 18px 16px; }
+  .pw-head { padding: 10px 16px; }
+}
+
+@media print {
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .pw-head, .bar, .scroll-top, #btnCheck, #btnReset, #btnPrint, .pw-index { display: none !important; }
+  body { background: #fff !important; }
+  .wrap { max-width: none !important; margin: 0 !important; padding: 0 10px !important; }
+  article.q, details.sol, .pw-note { break-inside: avoid; page-break-inside: avoid; }
+  details:not([open]) > * { display: revert !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="pw-head">
+  <a class="btn-kembali" href="../index.html">← Daftar Paket Soal</a>
+  <nav>
+    <a href="#petunjuk">Petunjuk</a>
+    <a href="#s1">Mulai Soal</a>
+    <a href="#kunci">Kunci Jawaban</a>
+  </nav>
+</header>
+
+<div class="wrap">
+
+  <section class="pw-hero">
+    <span class="pw-badge">Kurikulum Nasional · Latihan TKA SD Kelas 6</span>
+    <h1>Latihan TKA Bahasa Indonesia SD 2026 — Paket 2</h1>
+    <p>40 soal dalam 90 menit yang terdiri atas 33 soal Pilihan Ganda dan 7 soal Pilihan Ganda Kompleks dari 6 teks bacaan (Teks Informasi &amp; Teks Fiksi). Kerjakan langsung di halaman ini, lalu tekan <b>Periksa Jawaban</b> untuk melihat skor dan pembahasannya.</p>
+  </section>
+
+  <div class="pw-note" id="petunjuk">
+    <p><strong>Petunjuk Pengerjaan:</strong></p>
+    <ul style="margin:8px 0 0 20px">
+      <li><b>Pilihan Ganda (PG)</b> — pilih SATU jawaban yang paling tepat.</li>
+      <li><b>Pilihan Ganda Kompleks (PGK)</b> — pilih SEMUA pernyataan yang benar sesuai petunjuk soal (jawaban benar lebih dari satu).</li>
+      <li>Setiap soal bernilai 1 poin. Soal PGK dianggap benar penuh jika seluruh pilihan yang tepat dicentang dan tidak ada pilihan salah yang dicentang.</li>
+      <li>Tekan <b>Mulai 90 Menit</b> untuk simulasi waktu ujian. Jawaban akan diperiksa otomatis saat waktu habis.</li>
+    </ul>
+  </div>
+
+  <div class="pw-index">
+    <a href="#w-w1"><b>Teks 1 · Manfaat Tidur</b><span>Teks Informasi · Soal 1–7</span></a>
+    <a href="#w-w2"><b>Teks 2 · Payung Merah Sinta</b><span>Teks Fiksi · Soal 8–14</span></a>
+    <a href="#w-w3"><b>Teks 3 · Sampah Plastik</b><span>Teks Informasi · Soal 15–21</span></a>
+    <a href="#w-w4"><b>Teks 4 · Hadiah untuk Kak Rian</b><span>Teks Fiksi · Soal 22–28</span></a>
+    <a href="#w-w5"><b>Teks 5 · Mengenal Kelelawar</b><span>Teks Informasi · Soal 29–34</span></a>
+    <a href="#w-w6"><b>Teks 6 · Kejujuran Doni</b><span>Teks Fiksi · Soal 35–40</span></a>
+  </div>
+
+  <div class="bar" aria-live="polite">
+    <span class="timer" id="timer">⏱ 90:00</span>
+    <span class="answered" id="answered">Terjawab 0/40</span>
+    <span>
+      <button type="button" id="btnTimer">Mulai 90 Menit</button>
+      <button type="button" class="ghost" id="btnCheckTop">Periksa</button>
+      <button type="button" class="ghost" id="btnPrint" title="Cetak atau simpan sebagai PDF">🖨️ Cetak / PDF</button>
+    </span>
+  </div>
+
+  <form id="tka" onsubmit="return false">
+
+<!-- ==================== TEKS 1 ==================== -->
+<section class="wacana" id="w-w1">
+  <span class="wacana-tag">Teks 1 · Teks Informasi (Untuk Soal Nomor 1–7)</span>
+  <div class="wacana-body">
+    <h3>Manfaat Tidur yang Cukup bagi Anak</h3>
+    <p>Tidur adalah kebutuhan penting bagi tubuh manusia, terutama bagi anak-anak yang masih dalam masa pertumbuhan. Saat tidur, tubuh memperbaiki sel-sel yang rusak dan otak menyimpan informasi yang dipelajari sepanjang hari. Anak usia sekolah dasar disarankan tidur selama 9 hingga 11 jam setiap malam agar tubuh dan pikirannya berkembang dengan baik.</p>
+    <p>Kurang tidur dapat menimbulkan berbagai masalah. Anak yang kurang tidur biasanya sulit berkonsentrasi saat belajar, mudah marah, dan cepat lelah. Selain itu, kurang tidur dalam waktu lama dapat memengaruhi pertumbuhan tinggi badan karena hormon pertumbuhan sebagian besar diproduksi saat anak tidur nyenyak.</p>
+    <p>Agar tidur lebih berkualitas, ada beberapa kebiasaan baik yang bisa dilakukan. Pertama, tidur dan bangun pada jam yang sama setiap hari. Kedua, hindari bermain gawai sebelum tidur karena cahaya layar dapat membuat otak tetap terjaga. Ketiga, ciptakan kamar yang nyaman, tenang, dan tidak terlalu terang.</p>
+    <p>Dengan menerapkan kebiasaan tidur yang baik, anak-anak akan lebih bersemangat menjalani aktivitas di sekolah maupun di rumah.</p>
+  </div>
+</section>
+
+<article class="q" id="s1" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 1</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w1">Teks 1</a>.</p><p>Apa gagasan pokok paragraf pertama teks tersebut?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s1" value="A"><b class="l">A.</b><span>Anak-anak suka bermain gawai</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s1" value="B"><b class="l">B.</b><span>Tidur penting untuk perbaikan sel tubuh dan penyimpanan informasi otak</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s1" value="C"><b class="l">C.</b><span>Anak sekolah dasar sering begadang</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s1" value="D"><b class="l">D.</b><span>Tidur membuat anak menjadi malas</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Paragraf pertama menjelaskan bahwa tidur sangat penting bagi tubuh anak karena saat tidur tubuh memperbaiki sel-sel yang rusak dan otak menyimpan informasi yang dipelajari sepanjang hari.</p></div></details>
+</article>
+
+<article class="q" id="s2" data-type="pg" data-key="C" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 2</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w1">Teks 1</a>.</p><p>Berdasarkan teks, berapa lama waktu tidur yang disarankan bagi anak usia sekolah dasar?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s2" value="A"><b class="l">A.</b><span>6–8 jam</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s2" value="B"><b class="l">B.</b><span>7–8 jam</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s2" value="C"><b class="l">C.</b><span>9–11 jam</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s2" value="D"><b class="l">D.</b><span>12–14 jam</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Kalimat terakhir paragraf pertama secara tersurat menyatakan: “Anak usia sekolah dasar disarankan tidur selama <b>9 hingga 11 jam</b> setiap malam.”</p></div></details>
+</article>
+
+<article class="q" id="s3" data-type="mcma" data-key="A,B,D" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 3</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w1">Teks 1</a>.</p><p>Manakah pernyataan berikut yang merupakan akibat dari kurang tidur menurut teks?<br><em>(Pilihlah pernyataan yang benar! Jawaban benar lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s3" value="A"><b class="l">A.</b><span>Sulit berkonsentrasi saat belajar</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s3" value="B"><b class="l">B.</b><span>Mudah marah</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s3" value="C"><b class="l">C.</b><span>Tubuh menjadi lebih tinggi</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s3" value="D"><b class="l">D.</b><span>Cepat lelah</span></label>
+    <label class="opt" data-l="E"><input type="checkbox" name="s3" value="E"><b class="l">E.</b><span>Nafsu makan meningkat</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, D</span><p>Paragraf kedua menyebutkan: “Anak yang kurang tidur biasanya <b>sulit berkonsentrasi saat belajar</b> (A), <b>mudah marah</b> (B), dan <b>cepat lelah</b> (D).”</p></div></details>
+</article>
+
+<article class="q" id="s4" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 4</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w1">Teks 1</a>.</p><p>Kata <b>“menerapkan”</b> pada paragraf terakhir memiliki makna yang paling dekat dengan ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s4" value="A"><b class="l">A.</b><span>Menghindari</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s4" value="B"><b class="l">B.</b><span>Melaksanakan</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s4" value="C"><b class="l">C.</b><span>Melupakan</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s4" value="D"><b class="l">D.</b><span>Menunda</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Kata <em>menerapkan</em> bermakna mempraktikkan atau <b>melaksanakan</b> suatu aturan/kebiasaan dalam kehidupan sehari-hari.</p></div></details>
+</article>
+
+<article class="q" id="s5" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 5</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w1">Teks 1</a>.</p><p>Mengapa hormon pertumbuhan berkaitan erat dengan tidur nyenyak, berdasarkan teks?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s5" value="A"><b class="l">A.</b><span>Karena hormon pertumbuhan hanya diproduksi saat anak bermain</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s5" value="B"><b class="l">B.</b><span>Karena sebagian besar hormon pertumbuhan diproduksi ketika anak tidur nyenyak</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s5" value="C"><b class="l">C.</b><span>Karena tidur membuat anak tidak bisa tumbuh</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s5" value="D"><b class="l">D.</b><span>Karena hormon pertumbuhan tidak berhubungan dengan tidur</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Paragraf kedua menjelaskan bahwa kurang tidur dapat memengaruhi pertumbuhan tinggi badan “karena hormon pertumbuhan sebagian besar diproduksi saat anak tidur nyenyak.”</p></div></details>
+</article>
+
+<article class="q" id="s6" data-type="mcma" data-key="A,C,D" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 6</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w1">Teks 1</a>.</p><p>Pernyataan berikut manakah yang sesuai dengan isi teks?<br><em>(Pilihlah pernyataan yang SESUAI dengan isi teks! Jawaban benar lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s6" value="A"><b class="l">A.</b><span>Tidur membantu otak menyimpan informasi yang dipelajari sepanjang hari</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s6" value="B"><b class="l">B.</b><span>Anak yang kurang tidur akan lebih mudah berkonsentrasi</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s6" value="C"><b class="l">C.</b><span>Cahaya layar gawai dapat membuat otak tetap terjaga</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s6" value="D"><b class="l">D.</b><span>Kamar yang tenang dan tidak terlalu terang mendukung tidur berkualitas</span></label>
+    <label class="opt" data-l="E"><input type="checkbox" name="s6" value="E"><b class="l">E.</b><span>Hormon pertumbuhan tidak berkaitan dengan waktu tidur</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, C, D</span><p>Pernyataan <b>A</b> sesuai paragraf 1, sedangkan pernyataan <b>C</b> dan <b>D</b> sesuai dengan kebiasaan tidur berkualitas pada paragraf 3. Pernyataan B dan E bertentangan dengan teks.</p></div></details>
+</article>
+
+<article class="q" id="s7" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 7</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w1">Teks 1</a>.</p><p>Simpulan yang tepat berdasarkan seluruh isi teks tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s7" value="A"><b class="l">A.</b><span>Anak-anak tidak perlu memperhatikan waktu tidur karena tidak berpengaruh pada belajar</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s7" value="B"><b class="l">B.</b><span>Tidur yang cukup dan berkualitas penting bagi pertumbuhan dan aktivitas belajar anak</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s7" value="C"><b class="l">C.</b><span>Anak boleh tidur kapan saja asalkan bermain gawai terlebih dahulu</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s7" value="D"><b class="l">D.</b><span>Tidur hanya penting bagi orang dewasa, bukan anak-anak</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Keseluruhan teks merangkum pentingnya tidur cukup untuk pertumbuhan fisik maupun konsentrasi belajar anak, serta cara menjaga kualitas tidur.</p></div></details>
+</article>
+
+<!-- ==================== TEKS 2 ==================== -->
+<section class="wacana" id="w-w2">
+  <span class="wacana-tag">Teks 2 · Teks Fiksi (Untuk Soal Nomor 8–14)</span>
+  <div class="wacana-body">
+    <h3>Payung Merah Milik Sinta</h3>
+    <p>Hujan turun deras sore itu. Dani berdiri di teras sekolah sambil menunggu ibunya menjemput. Ia lupa membawa payung, padahal langit sudah mendung sejak siang. Teman-temannya satu per satu pulang diantar orang tua atau berlari kecil menembus hujan.</p>
+    <p>Tidak lama kemudian, Sinta, teman sekelas Dani, menghampirinya sambil membawa payung merah. “Dani, kamu belum dijemput? Yuk, pakai payungku bareng-bareng, rumah kita kan searah,” ajak Sinta.</p>
+    <p>Dani agak ragu. “Tapi payungnya kecil, nanti kamu basah, Sin.”</p>
+    <p>“Enggak apa-apa, sedikit basah enggak masalah. Daripada kamu kehujanan dan sakit,” jawab Sinta sambil tersenyum.</p>
+    <p>Mereka pun berjalan bersama di bawah payung merah itu. Meskipun harus berdesakan, Dani merasa senang karena tidak perlu menembus hujan sendirian. Sesampainya di persimpangan jalan, mereka berpisah. Dani mengucapkan terima kasih dengan tulus.</p>
+    <p>Sesampainya di rumah, Dani bercerita kepada ibunya tentang kebaikan Sinta. Ibunya tersenyum dan berkata, “Itulah gunanya berteman, saling membantu saat susah.”</p>
+  </div>
+</section>
+
+<article class="q" id="s8" data-type="pg" data-key="C" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 8</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w2">Teks 2</a>.</p><p>Siapa tokoh yang menawarkan bantuan kepada Dani dalam cerita tersebut?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s8" value="A"><b class="l">A.</b><span>Ibu Dani</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s8" value="B"><b class="l">B.</b><span>Guru kelas</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s8" value="C"><b class="l">C.</b><span>Sinta</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s8" value="D"><b class="l">D.</b><span>Teman sekelas lain</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Paragraf kedua menyebutkan bahwa <b>Sinta</b>, teman sekelas Dani, menghampiri Dani dan menawarkan berbagi payung merahnya.</p></div></details>
+</article>
+
+<article class="q" id="s9" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 9</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w2">Teks 2</a>.</p><p>Apa masalah yang dihadapi Dani pada awal cerita?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s9" value="A"><b class="l">A.</b><span>Dani sakit perut</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s9" value="B"><b class="l">B.</b><span>Dani lupa membawa payung saat hujan</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s9" value="C"><b class="l">C.</b><span>Dani tersesat di jalan</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s9" value="D"><b class="l">D.</b><span>Dani kehilangan tasnya</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Pada paragraf pertama diceritakan hujan turun deras sore itu sementara <b>Dani lupa membawa payung</b> dan belum dijemput ibunya.</p></div></details>
+</article>
+
+<article class="q" id="s10" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 10</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w2">Teks 2</a>.</p><p>Watak Sinta dalam cerita tersebut dapat digambarkan sebagai anak yang ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s10" value="A"><b class="l">A.</b><span>Sombong dan pelit</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s10" value="B"><b class="l">B.</b><span>Suka membantu dan peduli terhadap teman</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s10" value="C"><b class="l">C.</b><span>Pemarah dan cuek</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s10" value="D"><b class="l">D.</b><span>Penakut dan pendiam</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Sinta berinisiatif menawarkan payungnya agar Dani tidak kehujanan dan sakit, yang menunjukkan watak <b>suka membantu dan peduli terhadap teman</b>.</p></div></details>
+</article>
+
+<article class="q" id="s11" data-type="mcma" data-key="A,B,D" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 11</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w2">Teks 2</a>.</p><p>Bukti-bukti dalam teks yang menunjukkan bahwa Sinta memiliki sifat peduli terhadap temannya adalah ....<br><em>(Pilihlah bukti dalam teks yang benar! Jawaban benar lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s11" value="A"><b class="l">A.</b><span>Sinta menawarkan payungnya kepada Dani</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s11" value="B"><b class="l">B.</b><span>Sinta rela sedikit basah agar Dani tidak kehujanan</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s11" value="C"><b class="l">C.</b><span>Sinta meninggalkan Dani sendirian di teras sekolah</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s11" value="D"><b class="l">D.</b><span>Sinta mengajak Dani berjalan bersama menuju rumah</span></label>
+    <label class="opt" data-l="E"><input type="checkbox" name="s11" value="E"><b class="l">E.</b><span>Sinta memarahi Dani karena lupa membawa payung</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, D</span><p>Sinta menawarkan payungnya (<b>A</b>), rela sedikit basah demi Dani (<b>B</b>), dan mengajak Dani pulang bersama (<b>D</b>). Sinta sama sekali tidak meninggalkan maupun memarahi Dani.</p></div></details>
+</article>
+
+<article class="q" id="s12" data-type="pg" data-key="C" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 12</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w2">Teks 2</a>.</p><p>Apa pesan moral yang dapat diambil dari cerita tersebut?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s12" value="A"><b class="l">A.</b><span>Kita harus selalu membawa payung ke sekolah</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s12" value="B"><b class="l">B.</b><span>Sebaiknya kita tidak meminjamkan barang kepada teman</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s12" value="C"><b class="l">C.</b><span>Sikap saling membantu antarteman sangat berharga, terutama saat kesulitan</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s12" value="D"><b class="l">D.</b><span>Hujan selalu membawa masalah bagi semua orang</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Amanat cerita terlihat jelas dari perbuatan Sinta dan nasihat ibu Dani bahwa berteman berarti <b>saling membantu saat mengalami kesulitan</b>.</p></div></details>
+</article>
+
+<article class="q" id="s13" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 13</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w2">Teks 2</a>.</p><p>Kalimat <em>“Itulah gunanya berteman, saling membantu saat susah”</em> yang diucapkan ibu Dani menunjukkan bahwa ibu Dani merasa ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s13" value="A"><b class="l">A.</b><span>Kecewa terhadap sikap Sinta</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s13" value="B"><b class="l">B.</b><span>Bangga dan setuju dengan sikap Sinta</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s13" value="C"><b class="l">C.</b><span>Khawatir Dani akan sakit</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s13" value="D"><b class="l">D.</b><span>Marah karena Dani pulang kehujanan</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Ibu Dani tersenyum mendengar cerita anaknya dan membenarkan tindakan Sinta sebagai wujud pertemanan yang baik (<b>bangga dan setuju</b>).</p></div></details>
+</article>
+
+<article class="q" id="s14" data-type="pg" data-key="C" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 14</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w2">Teks 2</a>.</p><p>Latar tempat yang paling dominan dalam cerita tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s14" value="A"><b class="l">A.</b><span>Di dalam kelas</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s14" value="B"><b class="l">B.</b><span>Di halaman rumah Dani</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s14" value="C"><b class="l">C.</b><span>Di teras sekolah dan sepanjang perjalanan pulang</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s14" value="D"><b class="l">D.</b><span>Di dalam mobil jemputan</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Sebagian besar peristiwa cerita berlangsung saat Dani menunggu di <b>teras sekolah</b> lalu berjalan kaki bersama Sinta di <b>sepanjang perjalanan pulang</b> hingga persimpangan jalan.</p></div></details>
+</article>
+
+<!-- ==================== TEKS 3 ==================== -->
+<section class="wacana" id="w-w3">
+  <span class="wacana-tag">Teks 3 · Teks Informasi (Untuk Soal Nomor 15–21)</span>
+  <div class="wacana-body">
+    <h3>Sampah Plastik dan Dampaknya bagi Lingkungan</h3>
+    <p>Plastik merupakan salah satu jenis sampah yang paling banyak ditemukan di lingkungan, mulai dari sungai, laut, hingga tempat pembuangan akhir. Sampah plastik sulit terurai secara alami. Sebagian jenis plastik membutuhkan waktu ratusan tahun untuk terurai sempurna di alam.</p>
+    <p>Dampak sampah plastik sangat luas. Di laut, banyak hewan seperti penyu dan burung laut yang mengira plastik sebagai makanan, sehingga dapat menyebabkan mereka sakit bahkan mati. Selain itu, sampah plastik yang menumpuk di sungai dapat menyumbat aliran air dan menyebabkan banjir saat musim hujan tiba.</p>
+    <p>Untuk mengurangi dampak buruk sampah plastik, masyarakat dapat melakukan beberapa langkah sederhana. Membawa kantong belanja sendiri saat berbelanja adalah salah satu cara mengurangi penggunaan kantong plastik sekali pakai. Menggunakan botol minum yang dapat diisi ulang juga membantu mengurangi sampah plastik dari botol minuman kemasan.</p>
+    <p>Selain mengurangi penggunaan, memilah sampah plastik agar dapat didaur ulang juga menjadi langkah penting. Dengan daur ulang, plastik bekas dapat diolah kembali menjadi barang yang bermanfaat, sehingga jumlah sampah yang dibuang ke lingkungan dapat berkurang.</p>
+  </div>
+</section>
+
+<article class="q" id="s15" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 15</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w3">Teks 3</a>.</p><p>Topik utama yang dibahas dalam teks tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s15" value="A"><b class="l">A.</b><span>Cara membuat kerajinan dari plastik</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s15" value="B"><b class="l">B.</b><span>Sampah plastik, dampaknya bagi lingkungan, dan cara menguranginya</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s15" value="C"><b class="l">C.</b><span>Jenis-jenis hewan laut</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s15" value="D"><b class="l">D.</b><span>Sejarah penemuan plastik</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Teks membahas sifat sampah plastik (paragraf 1), dampaknya bagi hewan laut dan sungai (paragraf 2), serta langkah mengurangi dan mendaur ulangnya (paragraf 3–4).</p></div></details>
+</article>
+
+<article class="q" id="s16" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 16</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w3">Teks 3</a>.</p><p>Mengapa sampah plastik dapat membahayakan hewan laut seperti penyu?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s16" value="A"><b class="l">A.</b><span>Karena penyu suka bermain dengan plastik</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s16" value="B"><b class="l">B.</b><span>Karena penyu mengira plastik sebagai makanan sehingga bisa sakit atau mati</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s16" value="C"><b class="l">C.</b><span>Karena plastik membuat air laut menjadi hangat</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s16" value="D"><b class="l">D.</b><span>Karena penyu takut dengan warna plastik</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Paragraf kedua menyebutkan secara langsung: “Di laut, banyak hewan seperti penyu dan burung laut yang <b>mengira plastik sebagai makanan, sehingga dapat menyebabkan mereka sakit bahkan mati</b>.”</p></div></details>
+</article>
+
+<article class="q" id="s17" data-type="mcma" data-key="A,C,D" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 17</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w3">Teks 3</a>.</p><p>Berikut ini manakah cara mengurangi dampak sampah plastik yang disebutkan dalam teks?<br><em>(Pilihlah cara-cara yang disebutkan dalam teks! Jawaban benar lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s17" value="A"><b class="l">A.</b><span>Membawa kantong belanja sendiri</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s17" value="B"><b class="l">B.</b><span>Membakar semua sampah plastik di halaman rumah</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s17" value="C"><b class="l">C.</b><span>Menggunakan botol minum isi ulang</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s17" value="D"><b class="l">D.</b><span>Memilah sampah plastik agar dapat didaur ulang</span></label>
+    <label class="opt" data-l="E"><input type="checkbox" name="s17" value="E"><b class="l">E.</b><span>Membuang plastik ke sungai agar cepat hanyut</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, C, D</span><p>Paragraf 3 dan 4 menyebutkan tiga langkah: <b>membawa kantong belanja sendiri</b> (A), <b>menggunakan botol minum isi ulang</b> (C), dan <b>memilah sampah plastik agar dapat didaur ulang</b> (D).</p></div></details>
+</article>
+
+<article class="q" id="s18" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 18</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w3">Teks 3</a>.</p><p>Kata <b>“terurai”</b> pada paragraf pertama berarti ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s18" value="A"><b class="l">A.</b><span>Terbakar habis</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s18" value="B"><b class="l">B.</b><span>Terpecah dan hancur secara alami</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s18" value="C"><b class="l">C.</b><span>Bertambah banyak</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s18" value="D"><b class="l">D.</b><span>Berubah warna</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Dalam konteks lingkungan, <em>terurai</em> berarti <b>terpecah dan hancur secara alami</b> menjadi bagian-bagian kecil menyatu kembali dengan tanah/alam.</p></div></details>
+</article>
+
+<article class="q" id="s19" data-type="pg" data-key="C" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 19</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w3">Teks 3</a>.</p><p>Apa yang dapat terjadi jika sampah plastik menumpuk di sungai, berdasarkan teks?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s19" value="A"><b class="l">A.</b><span>Sungai menjadi lebih dalam</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s19" value="B"><b class="l">B.</b><span>Air sungai menjadi lebih jernih</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s19" value="C"><b class="l">C.</b><span>Aliran air tersumbat dan dapat menyebabkan banjir</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s19" value="D"><b class="l">D.</b><span>Ikan di sungai bertambah banyak</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Paragraf kedua menyebutkan: “sampah plastik yang menumpuk di sungai dapat <b>menyumbat aliran air dan menyebabkan banjir</b> saat musim hujan tiba.”</p></div></details>
+</article>
+
+<article class="q" id="s20" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 20</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w3">Teks 3</a>.</p><p>Simpulan yang tepat untuk teks tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s20" value="A"><b class="l">A.</b><span>Sampah plastik tidak berbahaya bagi lingkungan</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s20" value="B"><b class="l">B.</b><span>Sampah plastik berdampak buruk bagi lingkungan, tetapi dampaknya dapat dikurangi dengan langkah-langkah sederhana</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s20" value="C"><b class="l">C.</b><span>Plastik harus digunakan sebanyak-banyaknya karena praktis</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s20" value="D"><b class="l">D.</b><span>Daur ulang plastik tidak memberikan manfaat apa pun</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Pilihan B merangkum dua gagasan inti bacaan secara utuh: bahaya sampah plastik bagi alam dan upaya sederhana masyarakat untuk menguranginya.</p></div></details>
+</article>
+
+<article class="q" id="s21" data-type="pg" data-key="C" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 21</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w3">Teks 3</a>.</p><p>Sikap yang tepat untuk diterapkan setelah membaca teks tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s21" value="A"><b class="l">A.</b><span>Tetap menggunakan kantong plastik sekali pakai setiap berbelanja</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s21" value="B"><b class="l">B.</b><span>Membuang sampah plastik sembarangan karena akan terurai sendiri</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s21" value="C"><b class="l">C.</b><span>Mulai membiasakan diri membawa kantong belanja dan botol minum sendiri</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s21" value="D"><b class="l">D.</b><span>Membakar sampah plastik agar cepat hilang</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Tindakan nyata yang disarankan dalam bacaan adalah <b>membiasakan diri membawa kantong belanja dan botol minum isi ulang sendiri</b>.</p></div></details>
+</article>
+
+<!-- ==================== TEKS 4 ==================== -->
+<section class="wacana" id="w-w4">
+  <span class="wacana-tag">Teks 4 · Teks Fiksi (Untuk Soal Nomor 22–28)</span>
+  <div class="wacana-body">
+    <h3>Hadiah untuk Kak Rian</h3>
+    <p>Made menabung uang jajannya selama dua bulan. Ia ingin membelikan hadiah ulang tahun untuk kakaknya, Rian, yang akan berulang tahun minggu depan. Setiap hari, Made hanya menyisihkan sedikit uang jajan dan memasukkannya ke dalam celengan tanah liat berbentuk kucing.</p>
+    <p>Suatu sore, adik bungsu mereka, Wayan, tidak sengaja menyenggol celengan itu hingga jatuh dan pecah. Uang logam berserakan di lantai. Made terkejut dan hampir menangis melihat celengannya pecah.</p>
+    <p>“Maaf, Kak Made, aku enggak sengaja,” kata Wayan dengan wajah takut.</p>
+    <p>Made menarik napas panjang. Ia melihat wajah Wayan yang ketakutan, lalu memeluknya. “Enggak apa-apa, Wayan. Yang penting uangnya masih ada, kok. Celengannya saja yang pecah.”</p>
+    <p>Made kemudian mengumpulkan uang logam yang berserakan dan menghitungnya kembali. Ternyata jumlahnya cukup untuk membeli buku gambar kesukaan Rian. Made pun tersenyum lega.</p>
+    <p>Hari ulang tahun Rian tiba. Made memberikan buku gambar itu dengan bangga. Rian sangat senang menerima hadiah dari uang tabungan adiknya sendiri.</p>
+  </div>
+</section>
+
+<article class="q" id="s22" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 22</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w4">Teks 4</a>.</p><p>Apa tujuan Made menabung uang jajannya?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s22" value="A"><b class="l">A.</b><span>Untuk membeli mainan baru</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s22" value="B"><b class="l">B.</b><span>Untuk membelikan hadiah ulang tahun kakaknya</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s22" value="C"><b class="l">C.</b><span>Untuk membayar buku sekolah</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s22" value="D"><b class="l">D.</b><span>Untuk ditabung di bank</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Paragraf pertama menyatakan bahwa Made menabung karena “ingin <b>membelikan hadiah ulang tahun untuk kakaknya</b>, Rian.”</p></div></details>
+</article>
+
+<article class="q" id="s23" data-type="pg" data-key="C" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 23</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w4">Teks 4</a>.</p><p>Peristiwa apa yang menyebabkan celengan Made pecah?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s23" value="A"><b class="l">A.</b><span>Made sengaja memecahkannya</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s23" value="B"><b class="l">B.</b><span>Celengan jatuh dari lemari</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s23" value="C"><b class="l">C.</b><span>Wayan tidak sengaja menyenggol celengan</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s23" value="D"><b class="l">D.</b><span>Celengan sudah lama dan rapuh</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Paragraf kedua menyebutkan: “adik bungsu mereka, <b>Wayan, tidak sengaja menyenggol celengan itu</b> hingga jatuh dan pecah.”</p></div></details>
+</article>
+
+<article class="q" id="s24" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 24</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w4">Teks 4</a>.</p><p>Bagaimana reaksi Made saat mengetahui celengannya pecah?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s24" value="A"><b class="l">A.</b><span>Ia langsung marah kepada Wayan</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s24" value="B"><b class="l">B.</b><span>Ia terkejut dan hampir menangis, tetapi kemudian tetap bersikap baik</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s24" value="C"><b class="l">C.</b><span>Ia mengabaikan Wayan begitu saja</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s24" value="D"><b class="l">D.</b><span>Ia menyalahkan Rian atas kejadian itu</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Awalnya Made <b>terkejut dan hampir menangis</b>, namun setelah menarik napas panjang dan melihat Wayan ketakutan, ia memeluk adiknya dan memaafkannya.</p></div></details>
+</article>
+
+<article class="q" id="s25" data-type="mcma" data-key="A,B,D" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 25</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w4">Teks 4</a>.</p><p>Sifat-sifat yang dimiliki Made berdasarkan cerita tersebut adalah ....<br><em>(Pilihlah sifat-sifat yang dimiliki Made! Jawaban benar lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s25" value="A"><b class="l">A.</b><span>Penyayang terhadap adiknya</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s25" value="B"><b class="l">B.</b><span>Pemaaf</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s25" value="C"><b class="l">C.</b><span>Pemarah dan suka membentak</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s25" value="D"><b class="l">D.</b><span>Rajin menabung</span></label>
+    <label class="opt" data-l="E"><input type="checkbox" name="s25" value="E"><b class="l">E.</b><span>Tidak peduli terhadap perasaan orang lain</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, D</span><p>Made memeluk adiknya yang ketakutan (<b>Penyayang - A</b>), langsung memaafkan ketidaksengajaan Wayan (<b>Pemaaf - B</b>), dan menyisihkan uang jajan setiap hari selama dua bulan (<b>Rajin menabung - D</b>).</p></div></details>
+</article>
+
+<article class="q" id="s26" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 26</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w4">Teks 4</a>.</p><p>Kalimat <em>“Yang penting uangnya masih ada, kok. Celengannya saja yang pecah”</em> menunjukkan bahwa Made adalah anak yang ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s26" value="A"><b class="l">A.</b><span>Mudah putus asa</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s26" value="B"><b class="l">B.</b><span>Bijaksana dalam menghadapi masalah</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s26" value="C"><b class="l">C.</b><span>Tidak peduli dengan uangnya</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s26" value="D"><b class="l">D.</b><span>Suka menyalahkan orang lain</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Made mampu menenangkan diri, melihat inti persoalan bahwa uang tabungannya tidak hilang, dan menjaga perasaan adiknya. Sikap ini mencerminkan anak yang <b>bijaksana</b>.</p></div></details>
+</article>
+
+<article class="q" id="s27" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 27</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w4">Teks 4</a>.</p><p>Amanat yang dapat dipetik dari cerita tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s27" value="A"><b class="l">A.</b><span>Jangan pernah menabung karena uangnya bisa hilang</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s27" value="B"><b class="l">B.</b><span>Kita harus memaafkan kesalahan orang lain dan tetap berusaha mencapai tujuan baik</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s27" value="C"><b class="l">C.</b><span>Adik selalu menjadi penyebab masalah dalam keluarga</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s27" value="D"><b class="l">D.</b><span>Hadiah ulang tahun harus selalu berupa buku</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Pesan utama cerita mengajarkan ketulusan memaafkan ketidaksengajaan saudara serta ketekunan mewujudkan niat baik untuk membahagiakan kakak.</p></div></details>
+</article>
+
+<article class="q" id="s28" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 28</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w4">Teks 4</a>.</p><p>Latar waktu peristiwa pecahnya celengan Made terjadi pada ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s28" value="A"><b class="l">A.</b><span>Pagi hari</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s28" value="B"><b class="l">B.</b><span>Sore hari</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s28" value="C"><b class="l">C.</b><span>Malam hari</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s28" value="D"><b class="l">D.</b><span>Saat hari ulang tahun Rian</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Kalimat pertama paragraf kedua berbunyi: “<b>Suatu sore</b>, adik bungsu mereka, Wayan, tidak sengaja menyenggol celengan itu hingga jatuh dan pecah.”</p></div></details>
+</article>
+
+<!-- ==================== TEKS 5 ==================== -->
+<section class="wacana" id="w-w5">
+  <span class="wacana-tag">Teks 5 · Teks Informasi (Untuk Soal Nomor 29–34)</span>
+  <div class="wacana-body">
+    <h3>Mengenal Kelelawar, Satu-satunya Mamalia yang Bisa Terbang</h3>
+    <p>Kelelawar adalah satu-satunya kelompok mamalia yang mampu terbang sesungguhnya, bukan sekadar melayang. Sayap kelelawar sebenarnya adalah selaput kulit tipis yang menghubungkan jari-jari tangannya yang panjang, mirip seperti struktur tangan manusia yang dilapisi selaput.</p>
+    <p>Sebagian besar kelelawar aktif pada malam hari dan beristirahat pada siang hari dengan cara bergantung terbalik di gua, pohon, atau bangunan tua. Untuk menemukan mangsa dan menghindari rintangan dalam kegelapan, banyak jenis kelelawar menggunakan kemampuan ekolokasi, yaitu memancarkan gelombang suara dan mendengarkan pantulannya untuk mengetahui letak benda di sekitarnya.</p>
+    <p>Makanan kelelawar sangat beragam tergantung jenisnya. Ada kelelawar pemakan serangga yang membantu petani mengendalikan hama, ada pula kelelawar pemakan buah yang berperan penting dalam penyebaran biji dan penyerbukan bunga di hutan. Oleh karena itu, keberadaan kelelawar sebenarnya sangat bermanfaat bagi ekosistem, meskipun banyak orang masih menganggapnya menyeramkan.</p>
+  </div>
+</section>
+
+<article class="q" id="s29" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 29</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w5">Teks 5</a>.</p><p>Apa keistimewaan kelelawar dibandingkan mamalia lain, berdasarkan teks?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s29" value="A"><b class="l">A.</b><span>Kelelawar dapat berenang dengan cepat</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s29" value="B"><b class="l">B.</b><span>Kelelawar adalah satu-satunya mamalia yang bisa terbang sesungguhnya</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s29" value="C"><b class="l">C.</b><span>Kelelawar memiliki bulu seperti burung</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s29" value="D"><b class="l">D.</b><span>Kelelawar hidup di dalam air</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Kalimat pertama teks menyebutkan: “Kelelawar adalah <b>satu-satunya kelompok mamalia yang mampu terbang sesungguhnya</b>, bukan sekadar melayang.”</p></div></details>
+</article>
+
+<article class="q" id="s30" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 30</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w5">Teks 5</a>.</p><p>Apa yang dimaksud dengan <b>ekolokasi</b> berdasarkan teks tersebut?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s30" value="A"><b class="l">A.</b><span>Kemampuan kelelawar melihat dalam gelap dengan mata tajam</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s30" value="B"><b class="l">B.</b><span>Kemampuan memancarkan gelombang suara dan mendengarkan pantulannya untuk mengetahui letak benda</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s30" value="C"><b class="l">C.</b><span>Kemampuan kelelawar mencium bau mangsa dari jauh</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s30" value="D"><b class="l">D.</b><span>Kemampuan kelelawar berkomunikasi dengan sesamanya</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Paragraf kedua menjelaskan pengertian ekolokasi secara langsung sebagai kemampuan <b>memancarkan gelombang suara dan mendengarkan pantulannya untuk mengetahui letak benda di sekitarnya</b>.</p></div></details>
+</article>
+
+<article class="q" id="s31" data-type="mcma" data-key="A,B,C" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 31</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w5">Teks 5</a>.</p><p>Manfaat kelelawar bagi ekosistem yang disebutkan dalam teks meliputi ....<br><em>(Pilihlah manfaat kelelawar yang disebutkan dalam teks! Jawaban benar lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s31" value="A"><b class="l">A.</b><span>Membantu mengendalikan hama serangga</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s31" value="B"><b class="l">B.</b><span>Membantu penyebaran biji tumbuhan</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s31" value="C"><b class="l">C.</b><span>Membantu penyerbukan bunga</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s31" value="D"><b class="l">D.</b><span>Merusak tanaman petani</span></label>
+    <label class="opt" data-l="E"><input type="checkbox" name="s31" value="E"><b class="l">E.</b><span>Menyebarkan penyakit ke seluruh hutan</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, C</span><p>Paragraf ketiga menyebutkan kelelawar membantu petani <b>mengendalikan hama serangga</b> (A), serta berperan dalam <b>penyebaran biji</b> (B) dan <b>penyerbukan bunga</b> (C).</p></div></details>
+</article>
+
+<article class="q" id="s32" data-type="pg" data-key="C" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 32</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w5">Teks 5</a>.</p><p>Berdasarkan teks, kapan sebagian besar kelelawar beraktivitas mencari makan?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s32" value="A"><b class="l">A.</b><span>Pagi hari</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s32" value="B"><b class="l">B.</b><span>Siang hari</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s32" value="C"><b class="l">C.</b><span>Malam hari</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s32" value="D"><b class="l">D.</b><span>Sepanjang hari tanpa istirahat</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Paragraf kedua menyebutkan: “Sebagian besar kelelawar aktif pada <b>malam hari</b> dan beristirahat pada siang hari.”</p></div></details>
+</article>
+
+<article class="q" id="s33" data-type="pg" data-key="A" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 33</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w5">Teks 5</a>.</p><p>Kalimat utama paragraf pertama terletak pada ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s33" value="A"><b class="l">A.</b><span>Awal paragraf</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s33" value="B"><b class="l">B.</b><span>Tengah paragraf</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s33" value="C"><b class="l">C.</b><span>Akhir paragraf</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s33" value="D"><b class="l">D.</b><span>Tidak ada kalimat utama</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A</span><p>Paragraf pertama merupakan paragraf deduktif dengan kalimat utama di <b>awal paragraf</b> (“Kelelawar adalah satu-satunya kelompok mamalia yang mampu terbang sesungguhnya...”), lalu diikuti kalimat penjelas tentang bentuk sayapnya.</p></div></details>
+</article>
+
+<article class="q" id="s34" data-type="pg" data-key="B" data-el="Teks Informasi">
+  <span class="q-mark"></span><span class="q-num">Soal 34</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w5">Teks 5</a>.</p><p>Sikap yang sebaiknya kita miliki terhadap kelelawar setelah membaca teks ini adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s34" value="A"><b class="l">A.</b><span>Tetap takut dan berusaha membasmi semua kelelawar</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s34" value="B"><b class="l">B.</b><span>Memahami bahwa kelelawar bermanfaat bagi ekosistem meski tampak menyeramkan</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s34" value="C"><b class="l">C.</b><span>Mengabaikan keberadaan kelelawar karena tidak penting</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s34" value="D"><b class="l">D.</b><span>Menganggap kelelawar sebagai hewan yang tidak berguna</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Kalimat penutup teks menegaskan bahwa keberadaan kelelawar <b>sangat bermanfaat bagi ekosistem, meskipun banyak orang masih menganggapnya menyeramkan</b>.</p></div></details>
+</article>
+
+<!-- ==================== TEKS 6 ==================== -->
+<section class="wacana" id="w-w6">
+  <span class="wacana-tag">Teks 6 · Teks Fiksi (Untuk Soal Nomor 35–40)</span>
+  <div class="wacana-body">
+    <h3>Kejujuran Doni</h3>
+    <p>Saat pulang sekolah, Doni menemukan sebuah dompet tergeletak di dekat gerbang. Ia membukanya dan mendapati sejumlah uang serta kartu identitas atas nama Pak Hendra, guru olahraga di sekolahnya. Doni sempat berpikir untuk menyimpan uang itu karena ia sedang ingin membeli sepatu bola baru.</p>
+    <p>Namun, Doni teringat nasihat ayahnya bahwa mengambil barang milik orang lain tanpa izin adalah perbuatan tidak terpuji, sekecil apa pun alasannya. Doni pun bergegas kembali ke ruang guru dan menyerahkan dompet itu kepada Pak Hendra.</p>
+    <p>“Terima kasih, Doni. Kamu anak yang jujur,” kata Pak Hendra sambil tersenyum. Ia lalu memberikan sedikit uang sebagai ucapan terima kasih, tetapi Doni menolaknya dengan sopan.</p>
+    <p>“Enggak usah, Pak. Saya senang bisa mengembalikannya,” jawab Doni.</p>
+    <p>Keesokan harinya, Pak Hendra menceritakan kejadian itu di depan kelas. Teman-teman Doni pun kagum dan semakin menghormatinya.</p>
+  </div>
+</section>
+
+<article class="q" id="s35" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 35</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w6">Teks 6</a>.</p><p>Apa yang ditemukan Doni di dekat gerbang sekolah?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s35" value="A"><b class="l">A.</b><span>Buku pelajaran</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s35" value="B"><b class="l">B.</b><span>Dompet milik Pak Hendra</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s35" value="C"><b class="l">C.</b><span>Kunci sepeda</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s35" value="D"><b class="l">D.</b><span>Tas sekolah</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Paragraf pertama menyebutkan Doni menemukan sebuah <b>dompet</b> berisi uang dan kartu identitas atas nama <b>Pak Hendra</b>.</p></div></details>
+</article>
+
+<article class="q" id="s36" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 36</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w6">Teks 6</a>.</p><p>Konflik batin yang dialami Doni dalam cerita tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s36" value="A"><b class="l">A.</b><span>Bingung memilih ekstrakurikuler</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s36" value="B"><b class="l">B.</b><span>Ragu antara menyimpan uang atau mengembalikan dompet</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s36" value="C"><b class="l">C.</b><span>Takut dimarahi guru</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s36" value="D"><b class="l">D.</b><span>Bingung memilih sepatu bola</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Doni sempat tergoda untuk menyimpan uang itu demi membeli sepatu bola baru, tetapi di sisi lain ia teringat nasihat ayahnya untuk jujur dan mengembalikannya.</p></div></details>
+</article>
+
+<article class="q" id="s37" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 37</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w6">Teks 6</a>.</p><p>Apa yang membuat Doni akhirnya memutuskan mengembalikan dompet tersebut?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s37" value="A"><b class="l">A.</b><span>Diperintah oleh temannya</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s37" value="B"><b class="l">B.</b><span>Ia teringat nasihat ayahnya tentang kejujuran</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s37" value="C"><b class="l">C.</b><span>Ia takut ketahuan oleh guru</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s37" value="D"><b class="l">D.</b><span>Ia tidak membutuhkan uang</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Paragraf kedua menyebutkan Doni <b>teringat nasihat ayahnya</b> bahwa mengambil barang milik orang lain tanpa izin adalah perbuatan tidak terpuji.</p></div></details>
+</article>
+
+<article class="q" id="s38" data-type="mcma" data-key="A,B,D" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 38</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w6">Teks 6</a>.</p><p>Nilai-nilai baik yang dapat ditemukan dalam sikap Doni pada cerita tersebut adalah ....<br><em>(Pilihlah nilai-nilai baik yang tampak dalam sikap Doni! Jawaban benar lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s38" value="A"><b class="l">A.</b><span>Kejujuran</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s38" value="B"><b class="l">B.</b><span>Kerendahan hati saat menolak imbalan</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s38" value="C"><b class="l">C.</b><span>Keserakahan</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s38" value="D"><b class="l">D.</b><span>Keberanian mengembalikan barang yang bukan miliknya</span></label>
+    <label class="opt" data-l="E"><input type="checkbox" name="s38" value="E"><b class="l">E.</b><span>Sikap suka berbohong</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, D</span><p>Doni bersikap <b>jujur</b> (A), berani melawan godaan untuk <b>mengembalikan barang yang bukan miliknya</b> (D), serta <b>rendah hati</b> saat menolak pemberian uang terima kasih dari Pak Hendra (B).</p></div></details>
+</article>
+
+<article class="q" id="s39" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 39</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w6">Teks 6</a>.</p><p>Amanat yang dapat dipetik dari cerita “Kejujuran Doni” adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s39" value="A"><b class="l">A.</b><span>Barang yang ditemukan boleh disimpan jika tidak ada yang tahu</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s39" value="B"><b class="l">B.</b><span>Kejujuran adalah sikap yang patut dijunjung meskipun ada godaan</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s39" value="C"><b class="l">C.</b><span>Guru selalu memberi hadiah kepada murid yang jujur</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s39" value="D"><b class="l">D.</b><span>Sepatu bola lebih penting daripada kejujuran</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Pesan utama cerita adalah kita harus tetap menjunjung tinggi <b>kejujuran</b> dan mengembalikan hak orang lain walaupun sedang ada keinginan atau godaan pribadi.</p></div></details>
+</article>
+
+<article class="q" id="s40" data-type="pg" data-key="B" data-el="Teks Fiksi">
+  <span class="q-mark"></span><span class="q-num">Soal 40</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p class="wacana-ref">Bacalah <a href="#w-w6">Teks 6</a>.</p><p>Bagaimana tanggapan teman-teman Doni setelah mengetahui kejadian tersebut?</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s40" value="A"><b class="l">A.</b><span>Mereka mengejek Doni</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s40" value="B"><b class="l">B.</b><span>Mereka kagum dan semakin menghormati Doni</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s40" value="C"><b class="l">C.</b><span>Mereka merasa iri kepada Doni</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s40" value="D"><b class="l">D.</b><span>Mereka tidak peduli dengan cerita tersebut</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Kalimat terakhir cerita menyebutkan: “Teman-teman Doni pun <b>kagum dan semakin menghormatinya</b>.”</p></div></details>
+</article>
+
+  </form>
+
+  <div class="submit-row">
+    <button type="button" class="btn-big" id="btnCheck">Periksa Jawaban</button>
+    <button type="button" class="btn-big ghost" id="btnReset">Ulangi dari Awal</button>
+  </div>
+
+  <section id="hasil" aria-live="polite"></section>
+
+  <section id="kunci">
+    <h2 style="font-size:1.3rem;margin:10px 0 6px">Kunci Jawaban</h2>
+    <div class="keywrap">
+      <table class="key">
+        <tbody>
+          <tr><th>No</th><th>Teks</th><th>Bentuk</th><th>Kunci</th></tr>
+          <tr><td>1</td><td>Teks 1 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>2</td><td>Teks 1 (Informasi)</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>3</td><td>Teks 1 (Informasi)</td><td>PG Kompleks</td><td>A, B, D</td></tr>
+          <tr><td>4</td><td>Teks 1 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>5</td><td>Teks 1 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>6</td><td>Teks 1 (Informasi)</td><td>PG Kompleks</td><td>A, C, D</td></tr>
+          <tr><td>7</td><td>Teks 1 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>8</td><td>Teks 2 (Fiksi)</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>9</td><td>Teks 2 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>10</td><td>Teks 2 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>11</td><td>Teks 2 (Fiksi)</td><td>PG Kompleks</td><td>A, B, D</td></tr>
+          <tr><td>12</td><td>Teks 2 (Fiksi)</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>13</td><td>Teks 2 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>14</td><td>Teks 2 (Fiksi)</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>15</td><td>Teks 3 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>16</td><td>Teks 3 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>17</td><td>Teks 3 (Informasi)</td><td>PG Kompleks</td><td>A, C, D</td></tr>
+          <tr><td>18</td><td>Teks 3 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>19</td><td>Teks 3 (Informasi)</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>20</td><td>Teks 3 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>21</td><td>Teks 3 (Informasi)</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>22</td><td>Teks 4 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>23</td><td>Teks 4 (Fiksi)</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>24</td><td>Teks 4 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>25</td><td>Teks 4 (Fiksi)</td><td>PG Kompleks</td><td>A, B, D</td></tr>
+          <tr><td>26</td><td>Teks 4 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>27</td><td>Teks 4 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>28</td><td>Teks 4 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>29</td><td>Teks 5 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>30</td><td>Teks 5 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>31</td><td>Teks 5 (Informasi)</td><td>PG Kompleks</td><td>A, B, C</td></tr>
+          <tr><td>32</td><td>Teks 5 (Informasi)</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>33</td><td>Teks 5 (Informasi)</td><td>Pilihan Ganda</td><td>A</td></tr>
+          <tr><td>34</td><td>Teks 5 (Informasi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>35</td><td>Teks 6 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>36</td><td>Teks 6 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>37</td><td>Teks 6 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>38</td><td>Teks 6 (Fiksi)</td><td>PG Kompleks</td><td>A, B, D</td></tr>
+          <tr><td>39</td><td>Teks 6 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>40</td><td>Teks 6 (Fiksi)</td><td>Pilihan Ganda</td><td>B</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="pw-note" style="margin-top:36px">
+    <p><strong>Tips Belajar:</strong> Perhatikan hasil rekap per jenis teks di atas. Untuk soal Pilihan Ganda Kompleks (nomor 3, 6, 11, 17, 25, 31, dan 38), pastikan kamu memeriksa setiap pilihan satu per satu dengan mencocokkannya kembali ke isi bacaan.</p>
+  </div>
+
+</div>
+
+<footer class="pw-foot">
+  <p><b>Latihan Mandiri TKA Bahasa Indonesia SD Kelas 6</b> — Disusun mengacu pada kisi-kisi resmi TKA SD/MI 2026 Pusmendik Kemendikdasmen.</p>
+</footer>
+
+<button class="scroll-top" id="scrollTopBtn" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
+
+<script>
+(function () {
+  var form = document.getElementById('tka');
+  var qs = Array.prototype.slice.call(document.querySelectorAll('.q[data-type]'));
+  var body = document.body;
+  var checked = false, timerId = null, endAt = 0;
+
+  function sel(q, s) { return Array.prototype.slice.call(q.querySelectorAll(s)); }
+
+  function state(q) {
+    var key = q.dataset.key;
+    var picked = sel(q, 'input:checked').map(function (i) { return i.value; });
+    var want = key.split(',');
+    var ok = picked.length === want.length && want.every(function (k) { return picked.indexOf(k) >= 0; });
+    return { answered: picked.length > 0, ok: ok };
+  }
+
+  function countAnswered() {
+    var n = qs.filter(function (q) { return state(q).answered; }).length;
+    document.getElementById('answered').textContent = 'Terjawab ' + n + '/' + qs.length;
+  }
+
+  function mark(q) {
+    var want = q.dataset.key.split(',');
+    sel(q, '.opt').forEach(function (o) {
+      var isKey = want.indexOf(o.dataset.l) >= 0, on = o.querySelector('input').checked;
+      o.classList.toggle('is-key', isKey);
+      o.classList.toggle('is-wrong', on && !isKey);
+    });
+  }
+
+  function check(auto) {
+    checked = true;
+    stopTimer();
+    var score = 0, skipped = 0, per = {}, cells = [];
+    qs.forEach(function (q, i) {
+      var s = state(q), el = q.dataset.el;
+      per[el] = per[el] || [0, 0];
+      per[el][1]++;
+      if (s.ok) { score++; per[el][0]++; }
+      if (!s.answered) skipped++;
+      q.classList.toggle('q-ok', s.ok);
+      q.classList.toggle('q-bad', !s.ok);
+      q.querySelector('.q-mark').textContent = s.ok ? '✓ Benar' : (s.answered ? '✗ Salah' : '— Kosong');
+      mark(q);
+      cells.push('<a href="#' + q.id + '" class="' + (s.ok ? 'ok' : (s.answered ? 'bad' : 'skip')) + '">' + (i + 1) + '</a>');
+    });
+    var nilai = Math.round(score / qs.length * 100);
+    var rows = Object.keys(per).map(function (e) {
+      return '<tr><td>' + e + '</td><td>' + per[e][0] + ' / ' + per[e][1] + '</td></tr>';
+    }).join('');
+    var h = document.getElementById('hasil');
+    h.innerHTML =
+      '<div class="score"><div class="big">' + score + ' / ' + qs.length + '</div>' +
+      '<p>Nilai ' + nilai + (skipped ? ' · ' + skipped + ' soal tidak dijawab' : '') +
+      (auto ? ' · waktu habis, jawaban diperiksa otomatis' : '') + '</p></div>' +
+      '<h3>Rekap per Jenis Teks</h3><div class="keywrap"><table class="key"><tr><th>Jenis Teks</th><th>Benar</th></tr>' + rows + '</table></div>' +
+      '<h3 style="margin-top:18px">Lompat ke Soal</h3><div class="qnav">' + cells.join('') + '</div>' +
+      '<p class="hint">Hijau = benar, merah = salah, abu-abu = tidak dijawab. Buka “Kunci &amp; Pembahasan” di bawah setiap soal.</p>';
+    h.classList.add('on');
+    body.classList.add('show-sol');
+    h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function reset() {
+    form.reset();
+    checked = false;
+    stopTimer();
+    document.getElementById('timer').textContent = '⏱ 90:00';
+    document.getElementById('timer').classList.remove('low');
+    document.getElementById('btnTimer').textContent = 'Mulai 90 Menit';
+    qs.forEach(function (q) {
+      q.classList.remove('q-ok', 'q-bad');
+      sel(q, '.is-key,.is-wrong').forEach(function (e) { e.classList.remove('is-key', 'is-wrong'); });
+      sel(q, 'details.sol').forEach(function (d) { d.open = false; });
+    });
+    var h = document.getElementById('hasil');
+    h.classList.remove('on');
+    h.innerHTML = '';
+    body.classList.remove('show-sol');
+    countAnswered();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function tick() {
+    var left = Math.max(0, Math.round((endAt - Date.now()) / 1000));
+    var m = Math.floor(left / 60), s = left % 60;
+    var el = document.getElementById('timer');
+    el.textContent = '⏱ ' + (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+    el.classList.toggle('low', left <= 300);
+    if (left === 0) check(true);
+  }
+
+  function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
+
+  document.getElementById('btnTimer').addEventListener('click', function () {
+    if (timerId) return;
+    if (checked) reset();
+    endAt = Date.now() + 90 * 60 * 1000;
+    this.textContent = 'Timer berjalan';
+    tick();
+    timerId = setInterval(tick, 1000);
+  });
+
+  form.addEventListener('change', countAnswered);
+  document.getElementById('btnCheck').addEventListener('click', function () { check(false); });
+  document.getElementById('btnCheckTop').addEventListener('click', function () { check(false); });
+  document.getElementById('btnReset').addEventListener('click', reset);
+
+  // Tombol Cetak / PDF bebas akses
+  document.getElementById('btnPrint').addEventListener('click', function () {
+    var open = document.querySelectorAll('details');
+    for (var i = 0; i < open.length; i++) open[i].open = true;
+    setTimeout(function () { window.print(); }, 150);
+  });
+
+  // Tombol Kembali ke Atas
+  var b = document.getElementById('scrollTopBtn');
+  b.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  function upd() { b.classList.toggle('visible', window.scrollY > 300); }
+  window.addEventListener('scroll', upd, { passive: true });
+  upd();
+
+  countAnswered();
+})();
+</script>
+</body>
+</html>

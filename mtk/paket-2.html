@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="id" class="js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latihan TKA Matematika SD 2026 — Paket 2 (40 Soal + Pembahasan)</title>
+<style>
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --ink: #0f2942;
+  --border: #dbe4f0;
+  --border-soft: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-dark: #0f2942;
+  --accent-soft: #eef4ff;
+  --badge: #e0f2fe;
+  --btn: #0f2942;
+  --gold: #0284c7;
+  --gold-deep: #0369a1;
+  --gold-soft: #e0f2fe;
+  --green-deep: #15803D;
+  --green-soft: #E9F7EE;
+  --red-deep: #B91C1C;
+  --red-soft: #FDECEC;
+  --text: #1e293b;
+  --text-muted: #64748b;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --bw: 1.5px;
+  --shadow: 0 4px 12px rgba(15, 41, 66, 0.06);
+  --shadow-sm: 0 2px 6px rgba(15, 41, 66, 0.04);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+h1, h2, h3, h4 { font-weight: 700; line-height: 1.3; }
+a { color: var(--accent-dark); text-decoration: none; border-bottom: 2px solid var(--gold); }
+a:hover { background: var(--gold-soft); }
+
+/* Header */
+.pw-head {
+  background: #ffffff;
+  border-bottom: 1.5px solid #dbe4f0;
+  box-shadow: 0 2px 6px rgba(15, 41, 66, 0.04);
+  min-height: 64px;
+  padding: 10px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+.pw-head .btn-kembali {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  color: #0f2942;
+  border: 1.5px solid #dbe4f0;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+.pw-head .btn-kembali:hover {
+  background: #0f2942;
+  color: #ffffff;
+  border-color: #0f2942;
+}
+.pw-head nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+.pw-head nav a {
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #0f2942;
+  border: 0;
+  background: none;
+}
+.pw-head nav a:hover { color: #1d4ed8; }
+
+.wrap { max-width: 820px; margin: 0 auto; padding: 24px 22px 90px; }
+
+/* Hero */
+.pw-hero {
+  background: #ffffff;
+  color: #0f2942;
+  border: var(--bw) solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 30px;
+  margin-bottom: 28px;
+}
+.pw-hero h1 { font-size: 1.5rem; color: #0f2942; margin-bottom: 10px; }
+.pw-hero p { color: #64748b; max-width: 65ch; }
+.pw-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin-bottom: 12px;
+}
+
+.pw-note {
+  background: var(--accent-soft);
+  border: var(--bw) solid var(--border);
+  border-left: 6px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 22px 0;
+  font-size: 0.93rem;
+}
+.pw-note strong { color: var(--accent-dark); }
+
+.pw-index {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin: 24px 0 32px;
+}
+.pw-index a {
+  display: block;
+  background: var(--surface);
+  border: var(--bw) solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 16px 18px;
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.pw-index a:hover { transform: translateY(-2px); box-shadow: var(--shadow); background: var(--surface); }
+.pw-index a b { display: block; font-size: 0.95rem; color: var(--ink); margin-bottom: 3px; }
+.pw-index a span { font-size: 0.82rem; color: var(--text-muted); }
+
+/* Bagian / Bab */
+.pw-module {
+  margin: 42px 0 20px;
+  padding: 18px 22px;
+  background: var(--surface);
+  border: var(--bw) solid var(--border);
+  border-left: 6px solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.pw-module h2 { font-size: 1.2rem; color: var(--ink); }
+.pw-module p { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; }
+
+/* Soal & Kartu */
+.q {
+  background: var(--surface);
+  border: var(--bw) solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 22px 24px;
+  margin-bottom: 22px;
+}
+.q-num {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.82rem;
+  background: var(--ink);
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 12px;
+}
+.q-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  background: var(--gold-soft);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin: 0 0 12px 8px;
+}
+.q-body p { margin-bottom: 12px; }
+.q-mark {
+  display: none;
+  float: right;
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid currentColor;
+}
+.q.q-ok .q-mark { display: inline-block; color: var(--green-deep); background: var(--green-soft); }
+.q.q-bad .q-mark { display: inline-block; color: var(--red-deep); background: var(--red-soft); }
+.q.q-ok { border-color: var(--green-deep); }
+.q.q-bad { border-color: var(--red-deep); }
+
+/* Tabel Data dalam Soal */
+.q-table-wrap { overflow-x: auto; margin: 12px 0 16px; }
+table.q-table { border-collapse: collapse; margin: 0 auto; font-size: 0.92rem; background: var(--surface); min-width: 320px; }
+table.q-table th, table.q-table td { border: 1.5px solid var(--border); padding: 8px 14px; text-align: center; }
+table.q-table th { background: var(--accent-soft); color: var(--ink); font-weight: 700; }
+table.q-table td:first-child { font-weight: 600; background: var(--surface-2); text-align: left; }
+
+details.sol {
+  margin-top: 16px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  overflow: hidden;
+}
+details.sol > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 11px 16px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  background: #e0f2fe;
+  color: #0f2942;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.sol > summary::-webkit-details-marker { display: none; }
+details.sol > summary::before { content: "▸"; font-size: 0.95rem; transition: transform 0.15s; }
+details.sol[open] > summary::before { transform: rotate(90deg); }
+details.sol > summary:hover { background: #bae6fd; }
+.sol-body { padding: 16px 18px; font-size: 0.93rem; background: var(--surface); }
+.sol-body p { margin-bottom: 10px; }
+.sol-body p:last-child { margin-bottom: 0; }
+.ans {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.85rem;
+  background: var(--green-soft);
+  color: var(--green-deep);
+  border: 1.5px solid var(--green-deep);
+  border-radius: 6px;
+  padding: 3px 10px;
+  margin-bottom: 10px;
+}
+
+.keywrap { overflow-x: auto; margin: 18px 0; }
+table.key { border-collapse: collapse; width: 100%; font-size: 0.86rem; background: var(--surface); }
+table.key th, table.key td { border: 1.5px solid var(--border-soft); padding: 8px 10px; text-align: center; }
+table.key th { background: var(--ink); color: #fff; font-size: 0.78rem; text-transform: uppercase; }
+table.key td:first-child { font-weight: 700; background: var(--surface-2); }
+
+/* Opsi Jawaban */
+.opts { display: flex; flex-direction: column; gap: 8px; margin: 4px 0 2px; }
+.opt {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  cursor: pointer;
+  border: 1.5px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  padding: 10px 13px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  transition: border-color 0.15s, background 0.15s;
+}
+.opt:hover { border-color: var(--ink); }
+.opt input { margin-top: 4px; flex: 0 0 auto; width: 17px; height: 17px; accent-color: var(--accent); }
+.opt b.l { flex: 0 0 auto; min-width: 1.1em; color: var(--text-muted); }
+.opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.opt.is-key { border-color: var(--green-deep); background: var(--green-soft); }
+.opt.is-wrong { border-color: var(--red-deep); background: var(--red-soft); }
+.hint { font-size: 0.8rem; color: var(--text-muted); margin-top: 8px; }
+
+/* Sembunyikan pembahasan sebelum diperiksa */
+.js body:not(.show-sol) details.sol,
+.js body:not(.show-sol) #kunci { display: none; }
+
+/* Sticky Timer Bar */
+.bar {
+  position: sticky;
+  top: 64px;
+  z-index: 40;
+  margin: 0 0 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface);
+  border: var(--bw) solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 10px 16px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.bar .timer { font-weight: 700; font-size: 1.05rem; color: var(--ink); }
+.bar .timer.low { color: var(--red-deep); }
+.bar button {
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 7px 14px;
+  border: 1.5px solid var(--ink);
+  border-radius: 8px;
+  background: var(--btn);
+  color: #ffffff;
+}
+.bar button.ghost { background: #ffffff; color: var(--ink); border-color: var(--border); }
+.bar button.ghost:hover { border-color: var(--ink); }
+
+.submit-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 34px 0; }
+.btn-big {
+  font-family: inherit;
+  font-size: 0.98rem;
+  font-weight: 700;
+  padding: 13px 26px;
+  cursor: pointer;
+  color: #ffffff;
+  background: var(--btn);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.1s;
+}
+.btn-big:hover { transform: translateY(-2px); }
+.btn-big.ghost { background: #ffffff; color: var(--ink); border-color: var(--border); }
+
+/* Hasil Skor */
+#hasil { display: none; margin: 10px 0 36px; }
+#hasil.on { display: block; }
+.score {
+  background: var(--ink);
+  color: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 26px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+.score .big { font-weight: 800; font-size: clamp(2.2rem, 8vw, 3.2rem); line-height: 1.1; }
+.score p { color: #cbd5e1; margin-top: 8px; }
+.qnav { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 8px; margin: 14px 0 6px; }
+.qnav a {
+  display: block;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 8px 0;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.qnav a.ok { background: var(--green-soft); color: var(--green-deep); border-color: var(--green-deep); }
+.qnav a.bad { background: var(--red-soft); color: var(--red-deep); border-color: var(--red-deep); }
+.qnav a.skip { background: var(--surface-2); color: var(--text-muted); }
+
+/* Pecahan Rapi */
+.frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.85em; line-height: 1.1; margin: 0 2px; }
+.frac > span:first-child { border-bottom: 1.5px solid currentColor; padding: 0 3px; }
+.frac > span:last-child { padding: 0 3px; }
+
+/* Tombol Kembali ke Atas */
+.scroll-top {
+  position: fixed;
+  bottom: 24px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #ffffff;
+  border: none;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.25s, transform 0.25s;
+  z-index: 98;
+  pointer-events: none;
+}
+.scroll-top.visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+.scroll-top:hover { background: var(--accent); }
+
+.pw-foot {
+  border-top: 1.5px solid var(--border);
+  background: var(--surface);
+  padding: 24px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 640px) {
+  .wrap { padding: 20px 15px 70px; }
+  .pw-hero, .q, .pw-module { padding: 18px 16px; }
+  .pw-head { padding: 10px 16px; }
+}
+
+@media print {
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .pw-head, .bar, .scroll-top, #btnCheck, #btnReset, #btnPrint, .pw-index { display: none !important; }
+  body { background: #fff !important; }
+  .wrap { max-width: none !important; margin: 0 !important; padding: 0 10px !important; }
+  article.q, details.sol, .pw-note, .pw-module { break-inside: avoid; page-break-inside: avoid; }
+  details:not([open]) > * { display: revert !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="pw-head">
+  <a class="btn-kembali" href="../index.html">← Daftar Paket Soal</a>
+  <nav>
+    <a href="#petunjuk">Petunjuk</a>
+    <a href="#s1">Mulai Soal</a>
+    <a href="#kunci">Kunci Jawaban</a>
+  </nav>
+</header>
+
+<div class="wrap">
+
+  <section class="pw-hero">
+    <span class="pw-badge">Kurikulum Nasional · Latihan TKA SD Kelas 6</span>
+    <h1>Latihan TKA Matematika SD 2026 — Paket 2</h1>
+    <p>40 soal dalam 90 menit yang mencakup materi Bilangan, Geometri dan Pengukuran, serta Data dan Statistika. Kerjakan langsung di halaman ini, lalu tekan <b>Periksa Jawaban</b> untuk melihat skor dan pembahasannya.</p>
+  </section>
+
+  <div class="pw-note" id="petunjuk">
+    <p><strong>Petunjuk Pengerjaan:</strong></p>
+    <ul style="margin:8px 0 0 20px">
+      <li><b>Pilihan Ganda (PG)</b> — pilih SATU jawaban yang paling tepat.</li>
+      <li><b>Pilihan Ganda Kompleks (PG Kompleks)</b> — pilih SEMUA pernyataan yang benar (jawaban benar bisa lebih dari satu).</li>
+      <li>Setiap soal bernilai 1 poin. Soal PG Kompleks dianggap benar penuh jika seluruh pernyataan benar dicentang dan tidak ada pilihan salah yang dicentang.</li>
+      <li>Tekan <b>Mulai 90 Menit</b> untuk simulasi waktu ujian. Jawaban diperiksa otomatis saat waktu habis.</li>
+    </ul>
+  </div>
+
+  <div class="pw-index">
+    <a href="#bag-a"><b>A. Bilangan</b><span>14 soal (Nomor 1–14)</span></a>
+    <a href="#bag-b"><b>B. Geometri dan Pengukuran</b><span>14 soal (Nomor 15–28)</span></a>
+    <a href="#bag-c"><b>C. Data dan Statistika</b><span>12 soal (Nomor 29–40)</span></a>
+  </div>
+
+  <div class="bar" aria-live="polite">
+    <span class="timer" id="timer">⏱ 90:00</span>
+    <span class="answered" id="answered">Terjawab 0/40</span>
+    <span>
+      <button type="button" id="btnTimer">Mulai 90 Menit</button>
+      <button type="button" class="ghost" id="btnCheckTop">Periksa</button>
+      <button type="button" class="ghost" id="btnPrint" title="Cetak atau simpan sebagai PDF">🖨️ Cetak / PDF</button>
+    </span>
+  </div>
+
+  <form id="tka" onsubmit="return false">
+
+<!-- ==================== BAGIAN A: BILANGAN ==================== -->
+<div class="pw-module" id="bag-a">
+  <h2>A. Bilangan</h2>
+  <p>Operasi hitung bilangan bulat, pecahan, desimal, persen, KPK, FPB, dan skala (Soal 1–14).</p>
+</div>
+
+<article class="q" id="s1" data-type="pg" data-key="C" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 1</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah toko menjual 48 kotak pensil. Setiap kotak berisi 12 pensil. Jumlah seluruh pensil yang dijual toko tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s1" value="A"><b class="l">A.</b><span>486 pensil</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s1" value="B"><b class="l">B.</b><span>516 pensil</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s1" value="C"><b class="l">C.</b><span>576 pensil</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s1" value="D"><b class="l">D.</b><span>600 pensil</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Jumlah seluruh pensil = 48 × 12 = <b>576 pensil</b>.</p></div></details>
+</article>
+
+<article class="q" id="s2" data-type="pg" data-key="B" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 2</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Ibu membeli <span class="frac"><span>3</span><span>4</span></span> kg gula, kemudian menggunakan <span class="frac"><span>1</span><span>2</span></span> kg untuk membuat kue. Sisa gula ibu sekarang adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s2" value="A"><b class="l">A.</b><span><span class="frac"><span>1</span><span>8</span></span> kg</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s2" value="B"><b class="l">B.</b><span><span class="frac"><span>1</span><span>4</span></span> kg</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s2" value="C"><b class="l">C.</b><span><span class="frac"><span>1</span><span>2</span></span> kg</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s2" value="D"><b class="l">D.</b><span><span class="frac"><span>3</span><span>8</span></span> kg</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Samakan penyebutnya menjadi 4:<br><span class="frac"><span>3</span><span>4</span></span> − <span class="frac"><span>1</span><span>2</span></span> = <span class="frac"><span>3</span><span>4</span></span> − <span class="frac"><span>2</span><span>4</span></span> = <b><span class="frac"><span>1</span><span>4</span></span> kg</b>.</p></div></details>
+</article>
+
+<article class="q" id="s3" data-type="pg" data-key="C" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 3</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah tangki berisi 2.500 liter air. Jika digunakan 875 liter untuk menyiram tanaman, sisa air dalam tangki adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s3" value="A"><b class="l">A.</b><span>1.425 liter</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s3" value="B"><b class="l">B.</b><span>1.500 liter</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s3" value="C"><b class="l">C.</b><span>1.625 liter</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s3" value="D"><b class="l">D.</b><span>1.725 liter</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Sisa air = 2.500 − 875 = <b>1.625 liter</b>.</p></div></details>
+</article>
+
+<article class="q" id="s4" data-type="pg" data-key="C" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 4</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Bel A berbunyi setiap 12 menit dan bel B berbunyi setiap 18 menit. Jika kedua bel dibunyikan bersamaan pukul 07.00, kedua bel akan berbunyi bersamaan lagi pada pukul ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s4" value="A"><b class="l">A.</b><span>07.24</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s4" value="B"><b class="l">B.</b><span>07.30</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s4" value="C"><b class="l">C.</b><span>07.36</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s4" value="D"><b class="l">D.</b><span>07.42</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Cari KPK dari 12 dan 18:<br>Kelipatan 12: 12, 24, <b>36</b>, 48...<br>Kelipatan 18: 18, <b>36</b>, 54...<br>KPK = 36 menit. Jadi pukul 07.00 + 36 menit = <b>07.36</b>.</p></div></details>
+</article>
+
+<article class="q" id="s5" data-type="pg" data-key="C" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 5</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>FPB dari 24 dan 36 adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s5" value="A"><b class="l">A.</b><span>6</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s5" value="B"><b class="l">B.</b><span>8</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s5" value="C"><b class="l">C.</b><span>12</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s5" value="D"><b class="l">D.</b><span>18</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Faktor dari 24 = 1, 2, 3, 4, 6, 8, <b>12</b>, 24.<br>Faktor dari 36 = 1, 2, 3, 4, 6, 9, <b>12</b>, 18, 36.<br>Faktor persekutuan terbesarnya adalah <b>12</b>.</p></div></details>
+</article>
+
+<article class="q" id="s6" data-type="mcma" data-key="A,B,D" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 6</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p>Perhatikan operasi hitung berikut: <b>0,75 + <span class="frac"><span>1</span><span>4</span></span> = 1</b>.</p><p>Pernyataan yang sesuai dengan hasil operasi tersebut adalah ....<br><em>(Pilih SEMUA pernyataan yang BENAR. Jawaban benar bisa lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s6" value="A"><b class="l">A.</b><span>Nilai 0,75 setara dengan pecahan <span class="frac"><span>3</span><span>4</span></span></span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s6" value="B"><b class="l">B.</b><span>Hasil penjumlahan tersebut adalah bilangan bulat</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s6" value="C"><b class="l">C.</b><span><span class="frac"><span>1</span><span>4</span></span> setara dengan 0,4</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s6" value="D"><b class="l">D.</b><span>Jika ditulis dalam bentuk persen, hasilnya adalah 100%</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, D</span><p>0,75 = <span class="frac"><span>75</span><span>100</span></span> = <span class="frac"><span>3</span><span>4</span></span> (<b>A Benar</b>).<br>Hasil penjumlahan adalah 1 yang merupakan bilangan bulat (<b>B Benar</b>).<br><span class="frac"><span>1</span><span>4</span></span> = 0,25 bukan 0,4 (<b>C Salah</b>).<br>Angka 1 dalam bentuk persen adalah 1 × 100% = 100% (<b>D Benar</b>).</p></div></details>
+</article>
+
+<article class="q" id="s7" data-type="pg" data-key="C" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 7</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah toko memberikan diskon 15% untuk baju seharga Rp200.000,00. Besar potongan harga yang diperoleh pembeli adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s7" value="A"><b class="l">A.</b><span>Rp15.000,00</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s7" value="B"><b class="l">B.</b><span>Rp20.000,00</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s7" value="C"><b class="l">C.</b><span>Rp30.000,00</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s7" value="D"><b class="l">D.</b><span>Rp35.000,00</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Potongan harga = 15% × Rp200.000,00 = <span class="frac"><span>15</span><span>100</span></span> × 200.000 = <b>Rp30.000,00</b>.</p></div></details>
+</article>
+
+<article class="q" id="s8" data-type="pg" data-key="B" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 8</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Hasil dari <span class="frac"><span>2</span><span>3</span></span> × 9 adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s8" value="A"><b class="l">A.</b><span>4</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s8" value="B"><b class="l">B.</b><span>6</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s8" value="C"><b class="l">C.</b><span>8</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s8" value="D"><b class="l">D.</b><span>9</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p><span class="frac"><span>2</span><span>3</span></span> × 9 = <span class="frac"><span>18</span><span>3</span></span> = <b>6</b>.</p></div></details>
+</article>
+
+<article class="q" id="s9" data-type="pg" data-key="A" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 9</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Hasil dari <span class="frac"><span>3</span><span>4</span></span> : <span class="frac"><span>1</span><span>2</span></span> adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s9" value="A"><b class="l">A.</b><span>1 <span class="frac"><span>1</span><span>2</span></span></span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s9" value="B"><b class="l">B.</b><span>1 <span class="frac"><span>1</span><span>4</span></span></span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s9" value="C"><b class="l">C.</b><span><span class="frac"><span>3</span><span>8</span></span></span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s9" value="D"><b class="l">D.</b><span><span class="frac"><span>2</span><span>3</span></span></span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A</span><p><span class="frac"><span>3</span><span>4</span></span> : <span class="frac"><span>1</span><span>2</span></span> = <span class="frac"><span>3</span><span>4</span></span> × <span class="frac"><span>2</span><span>1</span></span> = <span class="frac"><span>6</span><span>4</span></span> = <span class="frac"><span>3</span><span>2</span></span> = <b>1 <span class="frac"><span>1</span><span>2</span></span></b>.</p></div></details>
+</article>
+
+<article class="q" id="s10" data-type="mcma" data-key="A,B,D" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 10</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p>Perhatikan bilangan <b>12</b> dan <b>18</b>. Pernyataan yang benar mengenai kedua bilangan tersebut adalah ....<br><em>(Pilih SEMUA pernyataan yang BENAR. Jawaban benar bisa lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s10" value="A"><b class="l">A.</b><span>KPK dari 12 dan 18 adalah 36</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s10" value="B"><b class="l">B.</b><span>FPB dari 12 dan 18 adalah 6</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s10" value="C"><b class="l">C.</b><span>12 dan 18 sama-sama habis dibagi 4</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s10" value="D"><b class="l">D.</b><span>36 merupakan kelipatan persekutuan dari 12 dan 18</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, D</span><p>KPK(12, 18) = 36 (<b>A Benar</b>) dan 36 adalah kelipatan persekutuan terkecilnya (<b>D Benar</b>).<br>FPB(12, 18) = 6 (<b>B Benar</b>).<br>Bilangan 18 tidak habis dibagi 4 (<b>C Salah</b>).</p></div></details>
+</article>
+
+<article class="q" id="s11" data-type="pg" data-key="C" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 11</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Suhu di dalam sebuah lemari pendingin menunjukkan −5 °C. Karena pintu terbuka cukup lama, suhu naik 8 °C. Suhu lemari pendingin sekarang adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s11" value="A"><b class="l">A.</b><span>−13 °C</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s11" value="B"><b class="l">B.</b><span>−3 °C</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s11" value="C"><b class="l">C.</b><span>3 °C</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s11" value="D"><b class="l">D.</b><span>13 °C</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Suhu naik berarti ditambah: −5 + 8 = <b>3 °C</b>.</p></div></details>
+</article>
+
+<article class="q" id="s12" data-type="pg" data-key="A" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 12</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Urutan pecahan <span class="frac"><span>1</span><span>2</span></span>, <span class="frac"><span>2</span><span>5</span></span>, <span class="frac"><span>3</span><span>4</span></span>, dan <span class="frac"><span>1</span><span>4</span></span> dari yang terkecil ke terbesar adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s12" value="A"><b class="l">A.</b><span><span class="frac"><span>1</span><span>4</span></span>, <span class="frac"><span>2</span><span>5</span></span>, <span class="frac"><span>1</span><span>2</span></span>, <span class="frac"><span>3</span><span>4</span></span></span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s12" value="B"><b class="l">B.</b><span><span class="frac"><span>1</span><span>4</span></span>, <span class="frac"><span>1</span><span>2</span></span>, <span class="frac"><span>2</span><span>5</span></span>, <span class="frac"><span>3</span><span>4</span></span></span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s12" value="C"><b class="l">C.</b><span><span class="frac"><span>2</span><span>5</span></span>, <span class="frac"><span>1</span><span>4</span></span>, <span class="frac"><span>1</span><span>2</span></span>, <span class="frac"><span>3</span><span>4</span></span></span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s12" value="D"><b class="l">D.</b><span><span class="frac"><span>1</span><span>2</span></span>, <span class="frac"><span>2</span><span>5</span></span>, <span class="frac"><span>3</span><span>4</span></span>, <span class="frac"><span>1</span><span>4</span></span></span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A</span><p>Ubah ke bentuk desimal agar mudah dibandingkan:<br>• <span class="frac"><span>1</span><span>4</span></span> = 0,25<br>• <span class="frac"><span>2</span><span>5</span></span> = 0,40<br>• <span class="frac"><span>1</span><span>2</span></span> = 0,50<br>• <span class="frac"><span>3</span><span>4</span></span> = 0,75<br>Urutan dari terkecil: <b><span class="frac"><span>1</span><span>4</span></span>, <span class="frac"><span>2</span><span>5</span></span>, <span class="frac"><span>1</span><span>2</span></span>, <span class="frac"><span>3</span><span>4</span></span></b>.</p></div></details>
+</article>
+
+<article class="q" id="s13" data-type="mcma" data-key="A,B,D" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 13</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p>Perhatikan kumpulan bilangan berikut: <b>12, 15, 18, 20, 24, 30</b>.</p><p>Bilangan pada pilihan di bawah ini yang merupakan kelipatan 6 adalah ....<br><em>(Pilih SEMUA pernyataan yang BENAR. Jawaban benar bisa lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s13" value="A"><b class="l">A.</b><span>12</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s13" value="B"><b class="l">B.</b><span>18</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s13" value="C"><b class="l">C.</b><span>20</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s13" value="D"><b class="l">D.</b><span>24</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, D</span><p>Kelipatan 6 adalah bilangan yang habis dibagi 6:<br>• 12 : 6 = 2 (<b>Benar</b>)<br>• 18 : 6 = 3 (<b>Benar</b>)<br>• 20 tidak habis dibagi 6 (<b>Salah</b>)<br>• 24 : 6 = 4 (<b>Benar</b>)</p></div></details>
+</article>
+
+<article class="q" id="s14" data-type="pg" data-key="B" data-el="Bilangan">
+  <span class="q-mark"></span><span class="q-num">Soal 14</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah peta memiliki skala 1 : 100.000. Jika jarak dua kota pada peta adalah 5 cm, jarak sebenarnya kedua kota tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s14" value="A"><b class="l">A.</b><span>0,5 km</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s14" value="B"><b class="l">B.</b><span>5 km</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s14" value="C"><b class="l">C.</b><span>50 km</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s14" value="D"><b class="l">D.</b><span>500 km</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Jarak sebenarnya = 5 cm × 100.000 = 500.000 cm.<br>Ubah ke km (dibagi 100.000): 500.000 : 100.000 = <b>5 km</b>.</p></div></details>
+</article>
+
+<!-- ==================== BAGIAN B: GEOMETRI DAN PENGUKURAN ==================== -->
+<div class="pw-module" id="bag-b">
+  <h2>B. Geometri dan Pengukuran</h2>
+  <p>Keliling, luas, volume, sifat bangun datar dan bangun ruang, sudut, serta konversi satuan (Soal 15–28).</p>
+</div>
+
+<article class="q" id="s15" data-type="pg" data-key="C" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 15</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah taman berbentuk persegi dengan panjang sisi 15 meter. Keliling taman tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s15" value="A"><b class="l">A.</b><span>30 m</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s15" value="B"><b class="l">B.</b><span>45 m</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s15" value="C"><b class="l">C.</b><span>60 m</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s15" value="D"><b class="l">D.</b><span>225 m</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Keliling persegi = 4 × sisi = 4 × 15 m = <b>60 m</b>.</p></div></details>
+</article>
+
+<article class="q" id="s16" data-type="pg" data-key="C" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 16</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah ruang kelas berbentuk persegi panjang dengan panjang 12 m dan lebar 8 m. Luas ruang kelas tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s16" value="A"><b class="l">A.</b><span>20 m²</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s16" value="B"><b class="l">B.</b><span>40 m²</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s16" value="C"><b class="l">C.</b><span>96 m²</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s16" value="D"><b class="l">D.</b><span>192 m²</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Luas persegi panjang = panjang × lebar = 12 m × 8 m = <b>96 m²</b>.</p></div></details>
+</article>
+
+<article class="q" id="s17" data-type="pg" data-key="D" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 17</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah bak mandi berbentuk kubus dengan panjang sisi 5 dm. Volume bak mandi tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s17" value="A"><b class="l">A.</b><span>25 dm³</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s17" value="B"><b class="l">B.</b><span>75 dm³</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s17" value="C"><b class="l">C.</b><span>100 dm³</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s17" value="D"><b class="l">D.</b><span>125 dm³</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: D</span><p>Volume kubus = sisi × sisi × sisi = 5 × 5 × 5 = <b>125 dm³</b>.</p></div></details>
+</article>
+
+<article class="q" id="s18" data-type="pg" data-key="D" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 18</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah kotak kayu berbentuk balok memiliki panjang 10 cm, lebar 5 cm, dan tinggi 4 cm. Volume kotak tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s18" value="A"><b class="l">A.</b><span>19 cm³</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s18" value="B"><b class="l">B.</b><span>150 cm³</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s18" value="C"><b class="l">C.</b><span>190 cm³</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s18" value="D"><b class="l">D.</b><span>200 cm³</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: D</span><p>Volume balok = panjang × lebar × tinggi = 10 × 5 × 4 = <b>200 cm³</b>.</p></div></details>
+</article>
+
+<article class="q" id="s19" data-type="pg" data-key="C" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 19</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah papan tulis berbentuk segitiga dengan alas 10 cm dan tinggi 8 cm. Luas papan tulis tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s19" value="A"><b class="l">A.</b><span>18 cm²</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s19" value="B"><b class="l">B.</b><span>36 cm²</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s19" value="C"><b class="l">C.</b><span>40 cm²</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s19" value="D"><b class="l">D.</b><span>80 cm²</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Luas segitiga = <span class="frac"><span>1</span><span>2</span></span> × alas × tinggi = <span class="frac"><span>1</span><span>2</span></span> × 10 × 8 = <b>40 cm²</b>.</p></div></details>
+</article>
+
+<article class="q" id="s20" data-type="mcma" data-key="A,B,D" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 20</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p>Perhatikan bangun datar <b>persegi</b> dan <b>persegi panjang</b>. Pernyataan yang benar mengenai kedua bangun tersebut adalah ....<br><em>(Pilih SEMUA pernyataan yang BENAR. Jawaban benar bisa lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s20" value="A"><b class="l">A.</b><span>Persegi memiliki empat sisi yang sama panjang</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s20" value="B"><b class="l">B.</b><span>Persegi panjang memiliki empat sudut siku-siku</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s20" value="C"><b class="l">C.</b><span>Semua persegi panjang termasuk persegi</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s20" value="D"><b class="l">D.</b><span>Persegi memiliki dua pasang sisi sejajar</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, D</span><p>Persegi bersisi sama panjang (<b>A Benar</b>) dan memiliki dua pasang sisi sejajar (<b>D Benar</b>). Persegi panjang memiliki empat sudut siku-siku (<b>B Benar</b>). Tidak semua persegi panjang termasuk persegi karena panjang dan lebarnya bisa berbeda (<b>C Salah</b>).</p></div></details>
+</article>
+
+<article class="q" id="s21" data-type="pg" data-key="B" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 21</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah jaring-jaring kubus tersusun dari beberapa bangun datar yang sama. Jumlah dan bentuk bangun datar penyusun jaring-jaring kubus adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s21" value="A"><b class="l">A.</b><span>4 buah persegi</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s21" value="B"><b class="l">B.</b><span>6 buah persegi</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s21" value="C"><b class="l">C.</b><span>6 buah persegi panjang</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s21" value="D"><b class="l">D.</b><span>8 buah segitiga</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Kubus memiliki 6 sisi yang semuanya berbentuk persegi sama besar, sehingga jaring-jaringnya tersusun dari <b>6 buah persegi</b>.</p></div></details>
+</article>
+
+<article class="q" id="s22" data-type="pg" data-key="B" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 22</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Jarak rumah Dita ke sekolah adalah 3,5 km. Jarak tersebut jika diubah ke satuan meter menjadi ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s22" value="A"><b class="l">A.</b><span>350 m</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s22" value="B"><b class="l">B.</b><span>3.500 m</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s22" value="C"><b class="l">C.</b><span>35.000 m</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s22" value="D"><b class="l">D.</b><span>350.000 m</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>1 km = 1.000 m.<br>3,5 km × 1.000 = <b>3.500 m</b>.</p></div></details>
+</article>
+
+<article class="q" id="s23" data-type="pg" data-key="B" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 23</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah karung beras memiliki berat 2.500 gram. Berat karung beras tersebut jika diubah ke satuan kilogram menjadi ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s23" value="A"><b class="l">A.</b><span>0,25 kg</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s23" value="B"><b class="l">B.</b><span>2,5 kg</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s23" value="C"><b class="l">C.</b><span>25 kg</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s23" value="D"><b class="l">D.</b><span>250 kg</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>1 kg = 1.000 gram.<br>2.500 gram : 1.000 = <b>2,5 kg</b>.</p></div></details>
+</article>
+
+<article class="q" id="s24" data-type="pg" data-key="B" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 24</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Andi berlatih sepak bola selama 2 jam 15 menit. Lama latihan Andi jika diubah ke satuan menit menjadi ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s24" value="A"><b class="l">A.</b><span>125 menit</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s24" value="B"><b class="l">B.</b><span>135 menit</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s24" value="C"><b class="l">C.</b><span>145 menit</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s24" value="D"><b class="l">D.</b><span>150 menit</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>2 jam = 2 × 60 menit = 120 menit.<br>Total = 120 + 15 = <b>135 menit</b>.</p></div></details>
+</article>
+
+<article class="q" id="s25" data-type="mcma" data-key="A,B,C" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 25</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p>Perhatikan bangun ruang berikut: <b>kubus, tabung, balok, kerucut, prisma segitiga, dan bola</b>.</p><p>Bangun ruang pada pilihan di bawah ini yang seluruh sisinya berbentuk bidang datar adalah ....<br><em>(Pilih SEMUA pernyataan yang BENAR. Jawaban benar bisa lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s25" value="A"><b class="l">A.</b><span>Kubus</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s25" value="B"><b class="l">B.</b><span>Balok</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s25" value="C"><b class="l">C.</b><span>Prisma segitiga</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s25" value="D"><b class="l">D.</b><span>Tabung</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, C</span><p>Kubus, balok, dan prisma segitiga seluruh sisinya berupa bangun datar/bidang datar (<b>A, B, C Benar</b>). Tabung memiliki selimut berbentuk sisi lengkung (<b>D Salah</b>).</p></div></details>
+</article>
+
+<article class="q" id="s26" data-type="pg" data-key="D" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 26</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah dadu berbentuk kubus memiliki panjang sisi 4 cm. Luas permukaan dadu tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s26" value="A"><b class="l">A.</b><span>16 cm²</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s26" value="B"><b class="l">B.</b><span>64 cm²</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s26" value="C"><b class="l">C.</b><span>80 cm²</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s26" value="D"><b class="l">D.</b><span>96 cm²</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: D</span><p>Luas permukaan kubus = 6 × sisi × sisi = 6 × 4 × 4 = 6 × 16 = <b>96 cm²</b>.</p></div></details>
+</article>
+
+<article class="q" id="s27" data-type="pg" data-key="C" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 27</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah segitiga memiliki dua sudut yang besarnya 50° dan 70°. Besar sudut ketiga segitiga tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s27" value="A"><b class="l">A.</b><span>40°</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s27" value="B"><b class="l">B.</b><span>50°</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s27" value="C"><b class="l">C.</b><span>60°</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s27" value="D"><b class="l">D.</b><span>70°</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Jumlah ketiga sudut dalam segitiga adalah 180°.<br>Sudut ketiga = 180° − (50° + 70°) = 180° − 120° = <b>60°</b>.</p></div></details>
+</article>
+
+<article class="q" id="s28" data-type="pg" data-key="B" data-el="Geometri dan Pengukuran">
+  <span class="q-mark"></span><span class="q-num">Soal 28</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah balok diletakkan di atas meja dengan alas berbentuk persegi panjang. Jika balok tersebut dilihat tepat dari arah atas, bentuk bidang yang tampak adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s28" value="A"><b class="l">A.</b><span>Persegi</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s28" value="B"><b class="l">B.</b><span>Persegi panjang</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s28" value="C"><b class="l">C.</b><span>Segitiga</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s28" value="D"><b class="l">D.</b><span>Lingkaran</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Sisi atas (tutup) balok sama bentuk dan ukurannya dengan sisi alasnya, yaitu berbentuk <b>persegi panjang</b>.</p></div></details>
+</article>
+
+<!-- ==================== BAGIAN C: DATA DAN STATISTIKA ==================== -->
+<div class="pw-module" id="bag-c">
+  <h2>C. Data dan Statistika</h2>
+  <p>Membaca tabel, diagram batang, diagram garis, diagram lingkaran, serta menghitung modus, median, dan rata-rata (Soal 29–40).</p>
+</div>
+
+<div class="pw-note" id="tabel-nilai">
+  <p><strong>Perhatikan tabel nilai ulangan Matematika 20 siswa kelas 6 berikut untuk menjawab soal nomor 29, 30, dan 33:</strong></p>
+  <div class="q-table-wrap">
+    <table class="q-table">
+      <tr><th>Nilai</th><td>60</td><td>70</td><td>80</td><td>90</td><td>100</td></tr>
+      <tr><th>Jumlah Siswa</th><td>2</td><td>5</td><td>8</td><td>3</td><td>2</td></tr>
+    </table>
+  </div>
+</div>
+
+<article class="q" id="s29" data-type="pg" data-key="B" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 29</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Berdasarkan <a href="#tabel-nilai">tabel nilai ulangan di atas</a>, nilai yang paling banyak diperoleh siswa (modus) pada data tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s29" value="A"><b class="l">A.</b><span>70</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s29" value="B"><b class="l">B.</b><span>80</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s29" value="C"><b class="l">C.</b><span>90</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s29" value="D"><b class="l">D.</b><span>100</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Frekuensi terbanyak adalah 8 siswa, yaitu pada nilai <b>80</b>.</p></div></details>
+</article>
+
+<article class="q" id="s30" data-type="pg" data-key="D" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 30</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Berdasarkan <a href="#tabel-nilai">tabel nilai ulangan di atas</a>, rata-rata (mean) nilai ulangan Matematika 20 siswa tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s30" value="A"><b class="l">A.</b><span>76</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s30" value="B"><b class="l">B.</b><span>77</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s30" value="C"><b class="l">C.</b><span>78</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s30" value="D"><b class="l">D.</b><span>79</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: D</span><p>Total nilai = (60×2) + (70×5) + (80×8) + (90×3) + (100×2)<br>= 120 + 350 + 640 + 270 + 200 = 1.580.<br>Rata-rata = 1.580 : 20 = <b>79</b>.</p></div></details>
+</article>
+
+<article class="q" id="s31" data-type="pg" data-key="C" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 31</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Diagram batang berikut menunjukkan jumlah buku yang dibaca 5 siswa dalam sebulan: <b>Andi 8 buku, Budi 5 buku, Citra 10 buku, Dewi 6 buku, dan Eka 4 buku</b>.</p><p>Selisih jumlah buku antara siswa yang membaca paling banyak dan paling sedikit adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s31" value="A"><b class="l">A.</b><span>4 buku</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s31" value="B"><b class="l">B.</b><span>5 buku</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s31" value="C"><b class="l">C.</b><span>6 buku</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s31" value="D"><b class="l">D.</b><span>8 buku</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Paling banyak: Citra (10 buku).<br>Paling sedikit: Eka (4 buku).<br>Selisih = 10 − 4 = <b>6 buku</b>.</p></div></details>
+</article>
+
+<article class="q" id="s32" data-type="pg" data-key="C" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 32</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Dari 200 siswa di suatu sekolah, sebuah diagram lingkaran menunjukkan bahwa 25% siswa gemar pelajaran IPA. Jumlah siswa yang gemar pelajaran IPA adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s32" value="A"><b class="l">A.</b><span>25 siswa</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s32" value="B"><b class="l">B.</b><span>40 siswa</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s32" value="C"><b class="l">C.</b><span>50 siswa</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s32" value="D"><b class="l">D.</b><span>75 siswa</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Jumlah siswa gemar IPA = 25% × 200 = <span class="frac"><span>25</span><span>100</span></span> × 200 = <b>50 siswa</b>.</p></div></details>
+</article>
+
+<article class="q" id="s33" data-type="mcma" data-key="A,B,C" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 33</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p>Berdasarkan <a href="#tabel-nilai">tabel nilai ulangan Matematika 20 siswa di atas</a>, pernyataan yang benar adalah ....<br><em>(Pilih SEMUA pernyataan yang BENAR. Jawaban benar bisa lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s33" value="A"><b class="l">A.</b><span>Modus data tersebut adalah 80</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s33" value="B"><b class="l">B.</b><span>Jumlah siswa yang mendapat nilai di atas 80 adalah 5 orang</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s33" value="C"><b class="l">C.</b><span>Rata-rata nilai ulangan adalah 79</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s33" value="D"><b class="l">D.</b><span>Siswa yang mendapat nilai 60 sebanyak 3 orang</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, C</span><p>Modus = 80 (<b>A Benar</b>).<br>Nilai di atas 80 adalah nilai 90 (3 siswa) + nilai 100 (2 siswa) = 5 siswa (<b>B Benar</b>).<br>Rata-rata = 79 (<b>C Benar</b>).<br>Siswa yang mendapat nilai 60 berjumlah 2 orang, bukan 3 orang (<b>D Salah</b>).</p></div></details>
+</article>
+
+<article class="q" id="s34" data-type="pg" data-key="B" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 34</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Data nilai ulangan IPA 5 siswa adalah sebagai berikut: <b>75, 65, 90, 80, 70</b>. Median (nilai tengah) dari data tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s34" value="A"><b class="l">A.</b><span>70</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s34" value="B"><b class="l">B.</b><span>75</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s34" value="C"><b class="l">C.</b><span>80</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s34" value="D"><b class="l">D.</b><span>90</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Urutkan data dari yang terkecil: 65, 70, <b>75</b>, 80, 90.<br>Nilai tengah (data ke-3) adalah <b>75</b>.</p></div></details>
+</article>
+
+<article class="q" id="s35" data-type="pg" data-key="C" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 35</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Sebuah diagram garis mencatat suhu di suatu kota selama 5 hari: <b>Senin 28 °C, Selasa 30 °C, Rabu 27 °C, Kamis 32 °C, dan Jumat 29 °C</b>. Kenaikan suhu paling tinggi terjadi antara hari ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s35" value="A"><b class="l">A.</b><span>Senin ke Selasa</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s35" value="B"><b class="l">B.</b><span>Selasa ke Rabu</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s35" value="C"><b class="l">C.</b><span>Rabu ke Kamis</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s35" value="D"><b class="l">D.</b><span>Kamis ke Jumat</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>• Senin ke Selasa: naik 2 °C (28° ke 30°)<br>• Selasa ke Rabu: turun 3 °C (30° ke 27°)<br>• <b>Rabu ke Kamis: naik 5 °C (27° ke 32°)</b><br>• Kamis ke Jumat: turun 3 °C (32° ke 29°)<br>Kenaikan tertinggi terjadi antara hari <b>Rabu ke Kamis</b>.</p></div></details>
+</article>
+
+<article class="q" id="s36" data-type="pg" data-key="B" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 36</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Tabel berikut menunjukkan buah favorit siswa kelas 6: <b>Apel 6 siswa, Jeruk 9 siswa, Mangga 5 siswa, dan Pisang 10 siswa</b>. Jumlah seluruh siswa yang disurvei adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s36" value="A"><b class="l">A.</b><span>28 siswa</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s36" value="B"><b class="l">B.</b><span>30 siswa</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s36" value="C"><b class="l">C.</b><span>32 siswa</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s36" value="D"><b class="l">D.</b><span>34 siswa</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Total siswa = 6 + 9 + 5 + 10 = <b>30 siswa</b>.</p></div></details>
+</article>
+
+<article class="q" id="s37" data-type="mcma" data-key="A,C" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 37</span><span class="q-tag">Pilihan Ganda Kompleks</span>
+  <div class="q-body"><p>Berdasarkan data buah favorit siswa pada soal nomor 36 (<b>Apel 6, Jeruk 9, Mangga 5, Pisang 10</b>), pernyataan yang benar adalah ....<br><em>(Pilih SEMUA pernyataan yang BENAR. Jawaban benar bisa lebih dari satu.)</em></p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="checkbox" name="s37" value="A"><b class="l">A.</b><span>Buah favorit terbanyak adalah pisang</span></label>
+    <label class="opt" data-l="B"><input type="checkbox" name="s37" value="B"><b class="l">B.</b><span>Jumlah siswa yang menyukai apel dan mangga sama dengan siswa yang menyukai jeruk</span></label>
+    <label class="opt" data-l="C"><input type="checkbox" name="s37" value="C"><b class="l">C.</b><span>Selisih siswa yang menyukai pisang dan mangga adalah 5 siswa</span></label>
+    <label class="opt" data-l="D"><input type="checkbox" name="s37" value="D"><b class="l">D.</b><span>Total siswa yang disurvei adalah 32 siswa</span></label>
+  </div>
+  <p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, C</span><p>Pisang disukai 10 siswa (paling banyak, <b>A Benar</b>).<br>Apel + Mangga = 6 + 5 = 11 siswa, tidak sama dengan Jeruk yaitu 9 siswa (<b>B Salah</b>).<br>Selisih Pisang − Mangga = 10 − 5 = 5 siswa (<b>C Benar</b>).<br>Total siswa adalah 30, bukan 32 (<b>D Salah</b>).</p></div></details>
+</article>
+
+<article class="q" id="s38" data-type="pg" data-key="A" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 38</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Data ukuran sepatu 10 siswa adalah sebagai berikut: <b>36, 37, 36, 38, 37, 36, 39, 37, 36, 38</b>. Modus dari data ukuran sepatu tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s38" value="A"><b class="l">A.</b><span>36</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s38" value="B"><b class="l">B.</b><span>37</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s38" value="C"><b class="l">C.</b><span>38</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s38" value="D"><b class="l">D.</b><span>39</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A</span><p>Hitung kemunculan masing-masing ukuran:<br>• <b>36 muncul 4 kali</b><br>• 37 muncul 3 kali<br>• 38 muncul 2 kali<br>• 39 muncul 1 kali<br>Jadi modusnya adalah <b>36</b>.</p></div></details>
+</article>
+
+<article class="q" id="s39" data-type="pg" data-key="C" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 39</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Data suhu 5 kota tercatat sebagai berikut: <b>Jakarta 32 °C, Bandung 24 °C, Surabaya 33 °C, Medan 30 °C, dan Malang 22 °C</b>. Selisih suhu tertinggi dan terendah dari data tersebut adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s39" value="A"><b class="l">A.</b><span>9 °C</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s39" value="B"><b class="l">B.</b><span>10 °C</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s39" value="C"><b class="l">C.</b><span>11 °C</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s39" value="D"><b class="l">D.</b><span>12 °C</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Suhu tertinggi: Surabaya (33 °C).<br>Suhu terendah: Malang (22 °C).<br>Selisih = 33 °C − 22 °C = <b>11 °C</b>.</p></div></details>
+</article>
+
+<article class="q" id="s40" data-type="pg" data-key="C" data-el="Data dan Statistika">
+  <span class="q-mark"></span><span class="q-num">Soal 40</span><span class="q-tag">Pilihan Ganda</span>
+  <div class="q-body"><p>Perhatikan jadwal piket kelas berikut: <b>Senin (Andi, Budi), Selasa (Citra), Rabu (Dewi, Eka), Kamis (Fajar), Jumat (Gita, Hana)</b>. Siswa yang bertugas piket pada hari Rabu adalah ....</p></div>
+  <div class="opts">
+    <label class="opt" data-l="A"><input type="radio" name="s40" value="A"><b class="l">A.</b><span>Andi dan Budi</span></label>
+    <label class="opt" data-l="B"><input type="radio" name="s40" value="B"><b class="l">B.</b><span>Citra</span></label>
+    <label class="opt" data-l="C"><input type="radio" name="s40" value="C"><b class="l">C.</b><span>Dewi dan Eka</span></label>
+    <label class="opt" data-l="D"><input type="radio" name="s40" value="D"><b class="l">D.</b><span>Fajar</span></label>
+  </div>
+  <details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Berdasarkan jadwal yang tertera, petugas piket pada hari Rabu adalah <b>Dewi dan Eka</b>.</p></div></details>
+</article>
+
+  </form>
+
+  <div class="submit-row">
+    <button type="button" class="btn-big" id="btnCheck">Periksa Jawaban</button>
+    <button type="button" class="btn-big ghost" id="btnReset">Ulangi dari Awal</button>
+  </div>
+
+  <section id="hasil" aria-live="polite"></section>
+
+  <section id="kunci">
+    <h2 style="font-size:1.3rem;margin:10px 0 6px">Kunci Jawaban</h2>
+    <div class="keywrap">
+      <table class="key">
+        <tbody>
+          <tr><th>No</th><th>Elemen</th><th>Bentuk</th><th>Kunci</th></tr>
+          <tr><td>1</td><td>Bilangan</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>2</td><td>Bilangan</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>3</td><td>Bilangan</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>4</td><td>Bilangan</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>5</td><td>Bilangan</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>6</td><td>Bilangan</td><td>PG Kompleks</td><td>A, B, D</td></tr>
+          <tr><td>7</td><td>Bilangan</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>8</td><td>Bilangan</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>9</td><td>Bilangan</td><td>Pilihan Ganda</td><td>A</td></tr>
+          <tr><td>10</td><td>Bilangan</td><td>PG Kompleks</td><td>A, B, D</td></tr>
+          <tr><td>11</td><td>Bilangan</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>12</td><td>Bilangan</td><td>Pilihan Ganda</td><td>A</td></tr>
+          <tr><td>13</td><td>Bilangan</td><td>PG Kompleks</td><td>A, B, D</td></tr>
+          <tr><td>14</td><td>Bilangan</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>15</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>16</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>17</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>D</td></tr>
+          <tr><td>18</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>D</td></tr>
+          <tr><td>19</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>20</td><td>Geometri dan Pengukuran</td><td>PG Kompleks</td><td>A, B, D</td></tr>
+          <tr><td>21</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>22</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>23</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>24</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>25</td><td>Geometri dan Pengukuran</td><td>PG Kompleks</td><td>A, B, C</td></tr>
+          <tr><td>26</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>D</td></tr>
+          <tr><td>27</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>28</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>29</td><td>Data dan Statistika</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>30</td><td>Data dan Statistika</td><td>Pilihan Ganda</td><td>D</td></tr>
+          <tr><td>31</td><td>Data dan Statistika</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>32</td><td>Data dan Statistika</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>33</td><td>Data dan Statistika</td><td>PG Kompleks</td><td>A, B, C</td></tr>
+          <tr><td>34</td><td>Data dan Statistika</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>35</td><td>Data dan Statistika</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>36</td><td>Data dan Statistika</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>37</td><td>Data dan Statistika</td><td>PG Kompleks</td><td>A, C</td></tr>
+          <tr><td>38</td><td>Data dan Statistika</td><td>Pilihan Ganda</td><td>A</td></tr>
+          <tr><td>39</td><td>Data dan Statistika</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>40</td><td>Data dan Statistika</td><td>Pilihan Ganda</td><td>C</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="pw-note" style="margin-top:36px">
+    <p><strong>Tips Belajar:</strong> Lihat rekap skor per bagian di atas. Jika ada beberapa kesalahan pada salah satu topik (Bilangan, Geometri, atau Statistika), ulangi kembali latihan pada bagian tersebut dan baca langkah penyelesaiannya secara bertahap.</p>
+  </div>
+
+</div>
+
+<footer class="pw-foot">
+  <p><b>Latihan Mandiri TKA Matematika SD Kelas 6</b> — Disusun berdasarkan kisi-kisi TKA SD 2026 Pusmendik Kemendikdasmen.</p>
+</footer>
+
+<button class="scroll-top" id="scrollTopBtn" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
+
+<script>
+(function () {
+  var form = document.getElementById('tka');
+  var qs = Array.prototype.slice.call(document.querySelectorAll('.q[data-type]'));
+  var body = document.body;
+  var checked = false, timerId = null, endAt = 0;
+
+  function sel(q, s) { return Array.prototype.slice.call(q.querySelectorAll(s)); }
+
+  function state(q) {
+    var key = q.dataset.key;
+    var picked = sel(q, 'input:checked').map(function (i) { return i.value; });
+    var want = key.split(',');
+    var ok = picked.length === want.length && want.every(function (k) { return picked.indexOf(k) >= 0; });
+    return { answered: picked.length > 0, ok: ok };
+  }
+
+  function countAnswered() {
+    var n = qs.filter(function (q) { return state(q).answered; }).length;
+    document.getElementById('answered').textContent = 'Terjawab ' + n + '/' + qs.length;
+  }
+
+  function mark(q) {
+    var want = q.dataset.key.split(',');
+    sel(q, '.opt').forEach(function (o) {
+      var isKey = want.indexOf(o.dataset.l) >= 0, on = o.querySelector('input').checked;
+      o.classList.toggle('is-key', isKey);
+      o.classList.toggle('is-wrong', on && !isKey);
+    });
+  }
+
+  function check(auto) {
+    checked = true;
+    stopTimer();
+    var score = 0, skipped = 0, per = {}, cells = [];
+    qs.forEach(function (q, i) {
+      var s = state(q), el = q.dataset.el;
+      per[el] = per[el] || [0, 0];
+      per[el][1]++;
+      if (s.ok) { score++; per[el][0]++; }
+      if (!s.answered) skipped++;
+      q.classList.toggle('q-ok', s.ok);
+      q.classList.toggle('q-bad', !s.ok);
+      q.querySelector('.q-mark').textContent = s.ok ? '✓ Benar' : (s.answered ? '✗ Salah' : '— Kosong');
+      mark(q);
+      cells.push('<a href="#' + q.id + '" class="' + (s.ok ? 'ok' : (s.answered ? 'bad' : 'skip')) + '">' + (i + 1) + '</a>');
+    });
+    var nilai = Math.round(score / qs.length * 100);
+    var rows = Object.keys(per).map(function (e) {
+      return '<tr><td>' + e + '</td><td>' + per[e][0] + ' / ' + per[e][1] + '</td></tr>';
+    }).join('');
+    var h = document.getElementById('hasil');
+    h.innerHTML =
+      '<div class="score"><div class="big">' + score + ' / ' + qs.length + '</div>' +
+      '<p>Nilai ' + nilai + (skipped ? ' · ' + skipped + ' soal tidak dijawab' : '') +
+      (auto ? ' · waktu habis, jawaban diperiksa otomatis' : '') + '</p></div>' +
+      '<h3>Rekap per Materi</h3><div class="keywrap"><table class="key"><tr><th>Materi</th><th>Benar</th></tr>' + rows + '</table></div>' +
+      '<h3 style="margin-top:18px">Lompat ke Soal</h3><div class="qnav">' + cells.join('') + '</div>' +
+      '<p class="hint">Hijau = benar, merah = salah, abu-abu = tidak dijawab. Buka “Kunci &amp; Pembahasan” di bawah setiap soal.</p>';
+    h.classList.add('on');
+    body.classList.add('show-sol');
+    h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function reset() {
+    form.reset();
+    checked = false;
+    stopTimer();
+    document.getElementById('timer').textContent = '⏱ 90:00';
+    document.getElementById('timer').classList.remove('low');
+    document.getElementById('btnTimer').textContent = 'Mulai 90 Menit';
+    qs.forEach(function (q) {
+      q.classList.remove('q-ok', 'q-bad');
+      sel(q, '.is-key,.is-wrong').forEach(function (e) { e.classList.remove('is-key', 'is-wrong'); });
+      sel(q, 'details.sol').forEach(function (d) { d.open = false; });
+    });
+    var h = document.getElementById('hasil');
+    h.classList.remove('on');
+    h.innerHTML = '';
+    body.classList.remove('show-sol');
+    countAnswered();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function tick() {
+    var left = Math.max(0, Math.round((endAt - Date.now()) / 1000));
+    var m = Math.floor(left / 60), s = left % 60;
+    var el = document.getElementById('timer');
+    el.textContent = '⏱ ' + (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+    el.classList.toggle('low', left <= 300);
+    if (left === 0) check(true);
+  }
+
+  function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
+
+  document.getElementById('btnTimer').addEventListener('click', function () {
+    if (timerId) return;
+    if (checked) reset();
+    endAt = Date.now() + 90 * 60 * 1000;
+    this.textContent = 'Timer berjalan';
+    tick();
+    timerId = setInterval(tick, 1000);
+  });
+
+  form.addEventListener('change', countAnswered);
+  document.getElementById('btnCheck').addEventListener('click', function () { check(false); });
+  document.getElementById('btnCheckTop').addEventListener('click', function () { check(false); });
+  document.getElementById('btnReset').addEventListener('click', reset);
+
+  // Tombol Cetak / PDF bebas akses
+  document.getElementById('btnPrint').addEventListener('click', function () {
+    var open = document.querySelectorAll('details');
+    for (var i = 0; i < open.length; i++) open[i].open = true;
+    setTimeout(function () { window.print(); }, 150);
+  });
+
+  // Tombol Kembali ke Atas
+  var b = document.getElementById('scrollTopBtn');
+  b.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  function upd() { b.classList.toggle('visible', window.scrollY > 300); }
+  window.addEventListener('scroll', upd, { passive: true });
+  upd();
+
+  countAnswered();
+})();
+</script>
+</body>
+</html>

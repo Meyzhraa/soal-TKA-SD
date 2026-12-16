@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="id" class="js">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latihan TKA Matematika SD 2026 — Paket 1 (30 Soal + Pembahasan)</title>
+<style>
+:root{
+  --bg:#f4f7fb; --surface:#ffffff; --surface-2:#f8fafc;
+  --ink:#0f2942; --border:#dbe4f0; --border-soft:#e2e8f0;
+  --accent:#1d4ed8; --accent-dark:#0f2942; --accent-soft:#eef4ff;
+  --badge:#e0f2fe; --btn:#0f2942; --gold:#0284c7; --gold-deep:#0369a1; --gold-soft:#e0f2fe;
+  --green-deep:#15803D; --green-soft:#E9F7EE;
+  --red-deep:#B91C1C; --red-soft:#FDECEC;
+  --text:#1e293b; --text-muted:#64748b;
+  --radius:14px; --radius-sm:10px; --bw:1.5px;
+  --shadow:0 4px 12px rgba(15, 41, 66, 0.06); --shadow-sm:0 2px 6px rgba(15, 41, 66, 0.04);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+  background-color:var(--bg);
+  color:var(--text); line-height:1.65; font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+h1,h2{font-family:'Segoe UI',system-ui,sans-serif;line-height:1.25}
+h3,h4{font-family:'Segoe UI',system-ui,sans-serif;font-weight:700;line-height:1.3}
+a{color:var(--accent-dark);text-decoration:none;border-bottom:2px solid var(--gold)}
+a:hover{background:var(--gold-soft)}
+
+.pw-head{
+  background:#ffffff; border-bottom:1.5px solid #dbe4f0;
+  box-shadow:0 2px 6px rgba(15, 41, 66, 0.04);
+  min-height:64px; padding:10px 24px; position:sticky; top:0; z-index:50;
+  display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between;
+}
+.pw-head .btn-kembali{
+  display:inline-flex; align-items:center; gap:6px;
+  background:#ffffff; color:#0f2942;
+  border:1.5px solid #dbe4f0; border-radius:10px;
+  padding:8px 14px; font-weight:700; font-size:0.88rem;
+}
+.pw-head .btn-kembali:hover{
+  background:#0f2942; color:#ffffff; border-color:#0f2942;
+}
+.pw-head nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
+.pw-head nav a{
+  font-size:.85rem; font-weight:600; white-space:nowrap;
+  color:#0f2942; border:0; background:none;
+}
+.pw-head nav a:hover{color:#1d4ed8;background:none}
+
+.wrap{max-width:820px;margin:0 auto;padding:24px 22px 90px}
+
+.pw-hero{
+  background:#ffffff; color:#0f2942; border:var(--bw) solid var(--border);
+  border-radius:var(--radius); box-shadow:var(--shadow);
+  padding:30px 28px; margin-bottom:26px;
+}
+.pw-hero h1{font-size:1.55rem;color:#0f2942;margin-bottom:10px}
+.pw-hero p{color:#64748b;max-width:65ch}
+.pw-badge{
+  display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.04em;
+  text-transform:uppercase; padding:5px 11px; border-radius:999px;
+  background:var(--badge); color:var(--gold-deep);
+  margin-bottom:12px;
+}
+
+.pw-note{
+  background:var(--gold-soft); border:var(--bw) solid var(--border);
+  border-left:6px solid var(--gold); border-radius:var(--radius);
+  padding:18px 22px; margin:20px 0; font-size:.93rem;
+}
+.pw-note strong{color:var(--gold-deep)}
+.pw-note.info{background:var(--accent-soft);border-left-color:var(--accent)}
+.pw-note.info strong{color:var(--accent-dark)}
+
+.pw-index{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin:24px 0 32px;
+}
+.pw-index a{
+  display:block; background:var(--surface); border:var(--bw) solid var(--border);
+  border-radius:var(--radius); box-shadow:var(--shadow-sm); padding:16px 18px;
+  transition:transform .12s,box-shadow .12s;
+}
+.pw-index a:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.pw-index a b{display:block;font-size:.95rem;margin-bottom:3px;color:var(--ink)}
+.pw-index a span{font-size:.82rem;color:var(--text-muted)}
+
+.q{
+  background:var(--surface); border:var(--bw) solid var(--border);
+  border-radius:var(--radius); box-shadow:var(--shadow-sm);
+  padding:22px 24px; margin-bottom:22px;
+}
+.q-num{
+  display:inline-block; font-weight:700; font-size:.82rem;
+  background:var(--ink); color:#fff; padding:4px 11px; border-radius:var(--radius-sm);
+  margin-bottom:12px;
+}
+.q-tag{
+  display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.03em;
+  text-transform:uppercase; color:var(--gold-deep); background:var(--gold-soft);
+  border:1.5px solid var(--border-soft); padding:3px 9px; border-radius:999px;
+  margin:0 0 12px 8px; vertical-align:1px;
+}
+.q-eq{
+  text-align:center; margin:16px 0; padding:12px;
+  background:var(--surface-2); border-radius:var(--radius-sm); overflow-x:auto;
+}
+
+details.sol{
+  margin-top:16px; border:var(--bw) solid var(--border); border-radius:var(--radius);
+  background:var(--surface-2); overflow:hidden;
+}
+details.sol > summary{
+  cursor:pointer; list-style:none; padding:12px 18px;
+  font-weight:700; font-size:.88rem;
+  background:#e0f2fe; color:#0f2942;
+  display:flex; align-items:center; gap:9px; user-select:none;
+}
+details.sol > summary::-webkit-details-marker{display:none}
+details.sol > summary::before{content:"\25B8";font-size:.95rem;transition:transform .15s}
+details.sol[open] > summary::before{transform:rotate(90deg)}
+details.sol > summary:hover{background:#bae6fd}
+.sol-body{padding:18px 20px;font-size:.93rem;background:var(--surface)}
+.sol-body p{margin-bottom:10px}
+.sol-body p:last-child{margin-bottom:0}
+.ans{
+  display:inline-block; font-weight:700; font-size:.85rem;
+  background:var(--green-soft); color:var(--green-deep);
+  border:1.5px solid var(--green-deep); border-radius:var(--radius-sm);
+  padding:4px 12px; margin-bottom:12px;
+}
+.why{
+  border-left:4px solid var(--red-deep); background:var(--red-soft);
+  padding:9px 14px; border-radius:var(--radius-sm); margin-top:12px; font-size:.88rem;
+}
+.why b{color:var(--red-deep)}
+.tip{
+  border-left:4px solid var(--accent); background:var(--accent-soft);
+  padding:9px 14px; border-radius:var(--radius-sm); margin-top:12px; font-size:.88rem;
+}
+.tip b{color:var(--accent-dark)}
+
+.keywrap{overflow-x:auto;margin:18px 0}
+table.key{border-collapse:collapse;width:100%;font-size:.85rem;background:var(--surface)}
+table.key th,table.key td{border:1.5px solid var(--border-soft);padding:8px 10px;text-align:center}
+table.key th{background:var(--ink);color:#fff;font-size:.78rem;text-transform:uppercase}
+table.key td:first-child{font-weight:700;background:var(--surface-2)}
+
+@media (max-width:640px){
+  .wrap{padding:20px 15px 70px}
+  .pw-hero{padding:22px 18px}
+  .q{padding:18px 16px}
+  .sol-body{padding:15px}
+  .pw-head{padding:10px 16px}
+}
+
+.q-fig{margin:6px 0 16px}
+.q-fig svg{display:block;width:100%;height:auto;margin:0 auto}
+.q-table-wrap{overflow-x:auto;margin:6px 0 16px}
+table.q-table{border-collapse:collapse;margin:0 auto;font-size:.88rem;background:var(--surface)}
+table.q-table caption{font-weight:700;font-size:.88rem;margin-bottom:7px;color:var(--text)}
+.q-table th,.q-table td{border:1.5px solid var(--border-soft);padding:7px 12px;text-align:center}
+.q-table thead th{background:var(--surface-2);font-weight:700;font-size:.82rem}
+.q-table tbody th{font-weight:600;text-align:left;background:#FBF9F4}
+
+.q-body p{margin-bottom:12px}
+.q-lvl{
+  display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.03em;
+  text-transform:uppercase; color:var(--accent); background:var(--accent-soft);
+  border:1.5px solid var(--border-soft); padding:3px 9px; border-radius:999px;
+  margin:0 0 12px 6px; vertical-align:1px;
+}
+.q-mark{display:none;float:right;font-weight:700;font-size:.8rem;padding:4px 10px;border-radius:var(--radius-sm);border:1.5px solid currentColor}
+.q.q-ok .q-mark{display:inline-block;color:var(--green-deep);background:var(--green-soft)}
+.q.q-bad .q-mark{display:inline-block;color:var(--red-deep);background:var(--red-soft)}
+.q.q-ok{border-color:var(--green-deep)}
+.q.q-bad{border-color:var(--red-deep)}
+
+details.hi{margin:0 0 14px;border:1.5px solid var(--border-soft);border-radius:var(--radius-sm);background:#F8FAFC}
+details.hi > summary{cursor:pointer;padding:7px 12px;font-size:.8rem;font-weight:700;color:var(--accent-dark)}
+dl.hi-grid{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;padding:4px 12px 12px;font-size:.84rem}
+dl.hi-grid dt{font-weight:700;color:var(--text-muted)}
+dl.hi-grid dd{min-width:0;overflow-wrap:anywhere}
+
+.opts{display:flex;flex-direction:column;gap:8px;margin:4px 0 2px}
+.opt{
+  display:flex; gap:11px; align-items:flex-start; cursor:pointer;
+  border:1.5px solid var(--border-soft); border-radius:var(--radius-sm);
+  background:#FBF9F4; padding:10px 13px; font-size:.95rem; line-height:1.5;
+}
+.opt:hover{border-color:var(--ink)}
+.opt input{margin-top:4px;flex:0 0 auto;width:17px;height:17px;accent-color:var(--accent)}
+.opt b.l{flex:0 0 auto;min-width:1.1em;color:var(--text-muted)}
+.opt:has(input:checked){border-color:var(--ink);background:var(--accent-soft)}
+.opt.is-key{border-color:var(--green-deep);background:var(--green-soft)}
+.opt.is-wrong{border-color:var(--red-deep);background:var(--red-soft)}
+.hint{font-size:.8rem;color:var(--text-muted);margin-top:6px}
+
+.kat-wrap{overflow-x:auto;margin:4px 0 2px}
+table.kat{border-collapse:collapse;width:100%;font-size:.92rem;background:var(--surface)}
+table.kat th,table.kat td{border:1.5px solid var(--border-soft);padding:9px 10px;vertical-align:middle}
+table.kat thead th{background:var(--accent-soft);color:var(--accent-dark);font-size:.8rem;text-align:center}
+table.kat thead th:first-child{text-align:left}
+table.kat td.c{text-align:center;width:4.6rem}
+table.kat td.c label{display:block;cursor:pointer;padding:4px 0}
+table.kat input{width:18px;height:18px;accent-color:var(--accent)}
+table.kat td.c.is-wrong{background:var(--red-soft)}
+table.kat td.c.is-key{background:var(--green-soft)}
+table.kat td.c .k{display:none;font-size:.7rem;font-weight:700;color:var(--green-deep)}
+table.kat td.c.is-key .k{display:block}
+
+body:not(.show-sol) details.sol,
+body:not(.show-sol) #kunci{display:none}
+
+.bar{
+  position:sticky; top:62px; z-index:40; margin:0 0 26px;
+  display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; justify-content:space-between;
+  background:var(--surface); border:var(--bw) solid var(--border); border-radius:var(--radius);
+  box-shadow:var(--shadow-sm); padding:10px 14px; font-size:.88rem; font-weight:600;
+}
+.bar .timer{font-weight:700;font-size:1rem}
+.bar .timer.low{color:var(--red-deep)}
+.bar button{
+  font-family:inherit; font-size:.82rem; font-weight:700; cursor:pointer;
+  padding:7px 14px; border:1.5px solid var(--ink); border-radius:var(--radius-sm);
+  background:var(--btn); color:#ffffff;
+}
+.bar button.ghost{background:#ffffff;color:var(--ink);border-color:var(--border)}
+
+.submit-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:34px 0}
+.btn-big{
+  font-family:inherit; font-size:1rem; font-weight:700;
+  padding:13px 26px; cursor:pointer; color:#ffffff; background:var(--btn);
+  border:1.5px solid var(--ink); border-radius:var(--radius); box-shadow:var(--shadow);
+  transition:transform .1s,box-shadow .1s;
+}
+.btn-big:hover{transform:translateY(-2px)}
+.btn-big.ghost{background:#ffffff;color:var(--ink);border-color:var(--border)}
+
+#hasil{display:none;margin:10px 0 40px}
+#hasil.on{display:block}
+.score{
+  background:var(--ink); color:#fff; border-radius:var(--radius); box-shadow:var(--shadow);
+  padding:26px; text-align:center; margin-bottom:18px;
+}
+.score .big{font-weight:800;font-size:clamp(2.2rem,9vw,3.2rem);line-height:1}
+.score p{color:#cbd5e1;margin-top:8px}
+.qnav{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:8px;margin:14px 0 6px}
+.qnav a{
+  display:block; text-align:center; font-weight:700; font-size:.85rem; padding:8px 0;
+  border:1.5px solid var(--border); border-radius:var(--radius-sm); background:var(--surface);
+}
+.qnav a.ok{background:var(--green-soft);color:var(--green-deep);border-color:var(--green-deep)}
+.qnav a.bad{background:var(--red-soft);color:var(--red-deep);border-color:var(--red-deep)}
+.qnav a.skip{background:var(--surface-2);color:var(--text-muted)}
+.bar .answered{white-space:nowrap}
+
+.wacana{background:#ffffff;border:var(--bw) solid var(--border);border-left:6px solid var(--gold);border-radius:var(--radius);
+  padding:20px 22px;margin:34px 0 22px;box-shadow:var(--shadow-sm)}
+.wacana-tag{display:inline-block;font-weight:700;font-size:.75rem;
+  background:var(--badge);color:var(--gold-deep);padding:4px 11px;border-radius:var(--radius-sm);margin-bottom:12px}
+.wacana-body h3{font-size:1.05rem;text-align:center;margin:2px 0 10px}
+.wacana-body p{margin-bottom:10px}
+.wacana-ref{font-size:.84rem;font-weight:700;color:var(--gold-deep);margin-bottom:8px}
+
+.opt-fig{display:block;width:100%;max-width:210px}
+.opt-fig svg{display:block;width:100%;height:auto}
+
+.scroll-top{position:fixed;bottom:24px;right:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#ffffff;font-weight:700;
+  border:none;box-shadow:var(--shadow);
+  cursor:pointer;font-size:1.2rem;line-height:1;display:flex;align-items:center;justify-content:center;
+  opacity:0;transform:translateY(12px);transition:opacity .3s ease,transform .3s ease;z-index:98;pointer-events:none}
+.scroll-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.scroll-top:hover{background:var(--accent)}
+
+@media print{
+  .pw-head, .bar, .scroll-top, #btnCheck, #btnPrint, #btnReset, .pw-index{ display:none !important; }
+  body{ background:#fff !important; }
+  .wrap{ max-width:none !important; width:auto !important; margin:0 !important; padding:0 10px !important; }
+  article.q, details.sol, details.hi, .pw-note, figure{ break-inside:avoid; page-break-inside:avoid; }
+  details:not([open]) > *{ display:revert !important; }
+  figure svg, .q-fig svg{ max-width:100% !important; height:auto !important; }
+}
+</style>
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre'] }
+};
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+<header class="pw-head">
+  <a class="btn-kembali" href="../index.html">← Daftar Paket Soal</a>
+  <nav>
+    <a href="#petunjuk">Petunjuk</a>
+    <a href="#s1">Mulai Soal</a>
+    <a href="#kunci">Kunci Jawaban</a>
+  </nav>
+</header>
+
+<div class="wrap">
+
+  <section class="pw-hero">
+    <span class="pw-badge">Kurikulum Nasional · TKA SD 2026</span>
+    <h1>Latihan TKA Matematika SD 2026 — Paket 1</h1>
+    <p>30 soal dalam 75 menit, disusun mengikuti kerangka asesmen TKA Matematika SD/MI: bilangan (pecahan, desimal, persen, KPK dan FPB), geometri dan pengukuran, serta data, dengan tiga bentuk soal seperti TKA SD. Kerjakan langsung di halaman ini seperti ujian berbasis komputer, lalu tekan <b>Periksa Jawaban</b> untuk melihat skor dan pembahasannya.</p>
+  </section>
+
+  <div class="pw-note info" id="petunjuk">
+    <p><strong>Petunjuk pengerjaan:</strong></p>
+    <ul style="margin:8px 0 0 20px">
+      <li><b>Pilihan Ganda</b> — pilih satu dari empat jawaban yang paling tepat.</li>
+      <li><b>Pilihan Ganda Kompleks – MCMA</b> — jawaban benar lebih dari satu; centang semuanya.</li>
+      <li><b>Pilihan Ganda Kompleks – Kategori</b> — pilih satu kategori (misalnya Benar/Salah) untuk <em>setiap</em> baris pernyataan.</li>
+      <li>Setiap soal bernilai 1. Soal PGK dianggap benar hanya jika seluruh isiannya benar.</li>
+      <li>Tekan <b>Mulai 75 Menit</b> untuk simulasi waktu. Jawaban diperiksa otomatis ketika waktu habis.</li>
+    </ul>
+  </div>
+
+  <div class="pw-index">
+    <a href="#s1"><b>Bilangan</b><span>10 soal · nomor 1–10</span></a>
+    <a href="#s11"><b>Geometri dan Pengukuran</b><span>15 soal · nomor 11–25</span></a>
+    <a href="#s26"><b>Data</b><span>5 soal · nomor 26–30</span></a>
+  </div>
+
+  <div class="bar" aria-live="polite">
+    <span class="timer" id="timer">⏱ 75:00</span>
+    <span class="answered" id="answered">Terjawab 0/30</span>
+    <span>
+      <button type="button" id="btnTimer">Mulai 75 Menit</button>
+      <button type="button" class="ghost" id="btnCheckTop">Periksa</button>
+      <button type="button" class="ghost" id="btnPrint" title="Cetak atau simpan sebagai PDF">🖨️ Cetak / PDF</button>
+    </span>
+  </div>
+
+  <form id="tka" onsubmit="return false">
+
+<article class="q" id="s1" data-type="pg" data-key="B" data-el="Bilangan">
+<span class="q-mark"></span><span class="q-num">Soal 1</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 1 · Pengetahuan &amp; Pemahaman</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Bilangan</dd><dt>Subelemen</dt><dd>Bilangan Rasional</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pecahan senilai menggunakan gambar dan simbol matematika</dd><dt>Indikator</dt><dd>Menentukan pecahan senilai dari bagian yang diarsir pada gambar.</dd><dt>Konteks</dt><dd>Keseharian — personal</dd></dl></details>
+<div class="q-body"><p>Kadek membeli sebatang cokelat yang terdiri atas 12 potong sama besar. Potong yang berwarna gelap sudah ia makan.</p><figure class="q-fig"><svg viewBox="0 0 300 200" width="300" height="200" style="max-width:345px" role="img" aria-label="Cokelat batang 3 baris kali 4 kolom, 12 potong. 8 potong berwarna gelap (sudah dimakan): 4 di baris atas, 3 di baris tengah, 1 di baris bawah." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="14" y="10" width="260" height="150" fill="#C9A27E" stroke="#131C31" stroke-width="2.5" rx="8"></rect><rect x="22" y="18" width="58" height="42" fill="#6B3F22" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="84" y="18" width="58" height="42" fill="#6B3F22" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="146" y="18" width="58" height="42" fill="#6B3F22" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="208" y="18" width="58" height="42" fill="#6B3F22" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="22" y="64" width="58" height="42" fill="#6B3F22" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="84" y="64" width="58" height="42" fill="#6B3F22" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="146" y="64" width="58" height="42" fill="#6B3F22" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="208" y="64" width="58" height="42" fill="#EBD7BC" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="22" y="110" width="58" height="42" fill="#6B3F22" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="84" y="110" width="58" height="42" fill="#EBD7BC" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="146" y="110" width="58" height="42" fill="#EBD7BC" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="208" y="110" width="58" height="42" fill="#EBD7BC" stroke="#131C31" stroke-width="1.5" rx="4"></rect><rect x="24" y="175" width="18" height="16" fill="#6B3F22" stroke="#131C31" stroke-width="1.5" rx="3"></rect><text x="50" y="188" font-size="13">sudah dimakan</text><rect x="170" y="175" width="18" height="16" fill="#EBD7BC" stroke="#131C31" stroke-width="1.5" rx="3"></rect><text x="196" y="188" font-size="13">belum dimakan</text></svg></figure><p>Pecahan yang <b>senilai</b> dengan bagian cokelat yang sudah dimakan Kadek adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s1" value="A"><b class="l">A.</b><span>\(\frac{3}{4}\)</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s1" value="B"><b class="l">B.</b><span>\(\frac{2}{3}\)</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s1" value="C"><b class="l">C.</b><span>\(\frac{1}{3}\)</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s1" value="D"><b class="l">D.</b><span>\(\frac{4}{5}\)</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Ada 8 potong gelap dari 12 potong, jadi bagian yang dimakan adalah \(\frac{8}{12}\).</p><div class="q-eq">\[\frac{8}{12} = \frac{8 \div 4}{12 \div 4} = \frac{2}{3}\]</div><div class="why"><b>Jebakan:</b> \(\frac{1}{3}\) adalah bagian yang <em>belum</em> dimakan (4 dari 12). \(\frac{3}{4}\) muncul jika hanya menghitung baris atas yang penuh.</div></div></details>
+</article>
+
+<article class="q" id="s2" data-type="pg" data-key="C" data-el="Bilangan">
+<span class="q-mark"></span><span class="q-num">Soal 2</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Bilangan</dd><dt>Subelemen</dt><dd>Bilangan Rasional</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait perbandingan dan pengurutan bilangan pecahan</dd><dt>Indikator</dt><dd>Mengurutkan beberapa bilangan dalam bentuk pecahan biasa, desimal dan persen.</dd><dt>Konteks</dt><dd>Keseharian — keluarga</dd></dl></details>
+<div class="q-body"><p>Empat bersaudara masing-masing mendapat sebotol jus berukuran 1 liter. Made menghabiskan \(\frac{3}{4}\) liter, Nyoman 0,7 liter, Wayan \(\frac{5}{8}\) liter, dan Ketut menghabiskan 72% isi botolnya.</p><p>Urutan anak dari yang menghabiskan jus <b>paling banyak</b> adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s2" value="A"><b class="l">A.</b><span>Made, Nyoman, Ketut, Wayan</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s2" value="B"><b class="l">B.</b><span>Ketut, Made, Nyoman, Wayan</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s2" value="C"><b class="l">C.</b><span>Made, Ketut, Nyoman, Wayan</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s2" value="D"><b class="l">D.</b><span>Wayan, Nyoman, Ketut, Made</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Ubah semuanya ke bentuk desimal: Made \(\frac{3}{4} = 0,75\); Nyoman \(0,7 = 0,70\); Wayan \(\frac{5}{8} = 0,625\); Ketut \(72\% = 0,72\).</p><p>Urutan dari yang terbesar: \(0,75 > 0,72 > 0,70 > 0,625\), yaitu Made, Ketut, Nyoman, Wayan.</p><div class="why"><b>Jebakan:</b> 0,7 terlihat “lebih pendek” dari 0,72, tetapi \(0,7 = 0,70 < 0,72\). Pilihan D adalah urutan dari yang paling sedikit.</div></div></details>
+</article>
+
+<article class="q" id="s3" data-type="mcma" data-key="A,C" data-el="Bilangan">
+<span class="q-mark"></span><span class="q-num">Soal 3</span><span class="q-tag">Pilihan Ganda Kompleks – MCMA</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Bilangan</dd><dt>Subelemen</dt><dd>Bilangan Rasional</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait relasi berbagai bentuk pecahan (pecahan sederhana, desimal, persen)</dd><dt>Indikator</dt><dd>Menggunakan hubungan pecahan, desimal dan persen untuk menentukan banyak anggota suatu kelompok.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Di kelas 6 SD Taman Sari ada 40 murid. Setiap murid memilih tepat satu ekstrakurikuler. Sebanyak \(\frac{3}{8}\) dari seluruh murid memilih pramuka, 0,25 bagian memilih tari Bali, dan sisanya memilih menggambar.</p><p>Pilihlah pernyataan yang benar! <em>Jawaban benar lebih dari satu.</em></p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="checkbox" name="s3" value="A"><b class="l">A.</b><span>Murid yang memilih pramuka ada 15 orang.</span></label>
+<label class="opt" data-l="B"><input type="checkbox" name="s3" value="B"><b class="l">B.</b><span>Murid yang memilih menggambar lebih banyak daripada murid yang memilih pramuka.</span></label>
+<label class="opt" data-l="C"><input type="checkbox" name="s3" value="C"><b class="l">C.</b><span>Murid yang memilih tari Bali sebanyak 25% dari seluruh murid kelas 6.</span></label>
+</div>
+<p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, C</span><p>Pramuka: \(\frac{3}{8} \times 40 = 15\) murid. Tari Bali: \(0,25 \times 40 = 10\) murid. Menggambar: \(40 - 15 - 10 = 15\) murid.</p><p><b>A benar</b> (15 murid). <b>C benar</b>: \(0,25 = \frac{25}{100} = 25\%\).</p><div class="why"><b>B salah:</b> yang memilih menggambar juga 15 murid, sama banyak dengan pramuka, bukan lebih banyak.</div></div></details>
+</article>
+
+<article class="q" id="s4" data-type="pg" data-key="B" data-el="Bilangan">
+<span class="q-mark"></span><span class="q-num">Soal 4</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Bilangan</dd><dt>Subelemen</dt><dd>Bilangan Rasional</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah</dd><dt>Indikator</dt><dd>Menyelesaikan masalah kontekstual yang melibatkan beberapa operasi bilangan cacah dan pembagian bersisa.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Sekolah akan membagikan buku tulis kepada murid kelas 4, 5 dan 6. Banyak murid kelas 4 ada 32 orang, kelas 5 ada 29 orang, dan kelas 6 ada 35 orang. Setiap murid mendapat 3 buku tulis. Buku tulis dijual dalam pak, dan setiap pak berisi 20 buku.</p><p>Paling sedikit berapa pak buku tulis yang harus dibeli sekolah?</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s4" value="A"><b class="l">A.</b><span>14 pak</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s4" value="B"><b class="l">B.</b><span>15 pak</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s4" value="C"><b class="l">C.</b><span>16 pak</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s4" value="D"><b class="l">D.</b><span>29 pak</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Banyak murid: \(32 + 29 + 35 = 96\). Banyak buku: \(96 \times 3 = 288\) buku.</p><p>\(288 : 20 = 14\) sisa \(8\). Dengan 14 pak baru ada 280 buku, masih kurang 8 buku, jadi harus dibeli 1 pak lagi: <b>15 pak</b>.</p><div class="why"><b>Jebakan:</b> 14 pak adalah hasil bagi tanpa sisa. Dalam soal “paling sedikit harus membeli”, sisa pembagian berarti perlu satu pak tambahan.</div></div></details>
+</article>
+
+<article class="q" id="s5" data-type="kat" data-key="Benar|Benar|Salah" data-el="Bilangan">
+<span class="q-mark"></span><span class="q-num">Soal 5</span><span class="q-tag">Pilihan Ganda Kompleks – Kategori</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Bilangan</dd><dt>Subelemen</dt><dd>Bilangan Rasional</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi penjumlahan dan pengurangan bilangan pecahan, serta operasi perkalian dan pembagian bilangan pecahan dengan bilangan asli</dd><dt>Indikator</dt><dd>Menjumlahkan dan mengurangkan pecahan campuran berpenyebut berbeda dalam konteks resep.</dd><dt>Konteks</dt><dd>Keseharian — keluarga</dd></dl></details>
+<div class="q-body"><p>Ibu mempunyai \(2\frac{1}{2}\) kg tepung terigu. Ibu memakai \(\frac{3}{4}\) kg tepung untuk membuat kue dan \(1\frac{1}{3}\) kg tepung untuk membuat roti.</p><p>Tentukan <b>Benar</b> atau <b>Salah</b> untuk setiap pernyataan berikut!</p></div>
+<div class="kat-wrap"><table class="kat"><thead><tr><th>Pernyataan</th><th>Benar</th><th>Salah</th></tr></thead><tbody>
+<tr><td><b>A.</b> Tepung yang dipakai ibu seluruhnya \(2\frac{1}{12}\) kg.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s5-0" value="Benar" aria-label="A: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s5-0" value="Salah" aria-label="A: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>B.</b> Sisa tepung ibu \(\frac{5}{12}\) kg.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s5-1" value="Benar" aria-label="B: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s5-1" value="Salah" aria-label="B: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>C.</b> Jika ibu membeli \(\frac{1}{2}\) kg tepung lagi, tepung ibu menjadi lebih dari 1 kg.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s5-2" value="Benar" aria-label="C: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s5-2" value="Salah" aria-label="C: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+</tbody></table></div><p class="hint">Skor penuh hanya jika semua baris dijawab dengan benar.</p>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A Benar; B Benar; C Salah</span><p>Samakan penyebut menjadi 12: \(\frac{3}{4} = \frac{9}{12}\) dan \(1\frac{1}{3} = \frac{4}{3} = \frac{16}{12}\).</p><p><b>A Benar:</b> \(\frac{9}{12} + \frac{16}{12} = \frac{25}{12} = 2\frac{1}{12}\) kg.</p><p><b>B Benar:</b> \(2\frac{1}{2} = \frac{30}{12}\), sisa \(\frac{30}{12} - \frac{25}{12} = \frac{5}{12}\) kg.</p><p><b>C Salah:</b> \(\frac{5}{12} + \frac{6}{12} = \frac{11}{12}\) kg, masih kurang dari 1 kg.</p></div></details>
+</article>
+
+<article class="q" id="s6" data-type="pg" data-key="A" data-el="Bilangan">
+<span class="q-mark"></span><span class="q-num">Soal 6</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 1 · Pengetahuan &amp; Pemahaman</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Bilangan</dd><dt>Subelemen</dt><dd>Bilangan Rasional</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi penjumlahan dan pengurangan bilangan pecahan, serta operasi perkalian dan pembagian bilangan pecahan dengan bilangan asli</dd><dt>Indikator</dt><dd>Membagi pecahan dengan bilangan asli.</dd><dt>Konteks</dt><dd>Keseharian — keluarga</dd></dl></details>
+<div class="q-body"><p>Nenek membuat \(\frac{2}{3}\) liter sirup kunyit asam. Sirup itu dituang sama banyak ke dalam 4 gelas.</p><p>Banyak sirup dalam setiap gelas adalah .... liter.</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s6" value="A"><b class="l">A.</b><span>\(\frac{1}{6}\)</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s6" value="B"><b class="l">B.</b><span>\(\frac{8}{3}\)</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s6" value="C"><b class="l">C.</b><span>\(\frac{1}{12}\)</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s6" value="D"><b class="l">D.</b><span>\(\frac{2}{7}\)</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A</span><div class="q-eq">\[\frac{2}{3} : 4 = \frac{2}{3} \times \frac{1}{4} = \frac{2}{12} = \frac{1}{6}\]</div><div class="why"><b>Jebakan:</b> \(\frac{8}{3}\) adalah hasil <em>perkalian</em> \(\frac{2}{3} \times 4\), padahal sirup dibagi sehingga isi setiap gelas harus lebih sedikit dari \(\frac{2}{3}\) liter.</div></div></details>
+</article>
+
+<article class="q" id="s7" data-type="pg" data-key="A" data-el="Bilangan">
+<span class="q-mark"></span><span class="q-num">Soal 7</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 3 · Penalaran</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Bilangan</dd><dt>Subelemen</dt><dd>Bilangan Rasional</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi penjumlahan dan pengurangan bilangan pecahan, serta operasi perkalian dan pembagian bilangan pecahan dengan bilangan asli</dd><dt>Indikator</dt><dd>Menyelesaikan masalah pecahan bertahap (pecahan dari sisa).</dd><dt>Konteks</dt><dd>Keseharian — personal</dd></dl></details>
+<div class="q-body"><p>Uang saku Putu selama seminggu Rp60.000,00. Sebanyak \(\frac{1}{3}\) dari uang itu ia tabung. Lalu \(\frac{1}{4}\) dari <b>sisanya</b> ia pakai untuk membeli buku cerita. Uang yang masih tersisa ia pakai untuk jajan.</p><p>Uang yang dipakai Putu untuk jajan adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s7" value="A"><b class="l">A.</b><span>Rp30.000,00</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s7" value="B"><b class="l">B.</b><span>Rp25.000,00</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s7" value="C"><b class="l">C.</b><span>Rp35.000,00</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s7" value="D"><b class="l">D.</b><span>Rp20.000,00</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A</span><p>Ditabung: \(\frac{1}{3} \times 60.000 = 20.000\). Sisa: \(60.000 - 20.000 = 40.000\).</p><p>Buku: \(\frac{1}{4} \times 40.000 = 10.000\). Jajan: \(40.000 - 10.000 = \mathbf{Rp30.000,00}\).</p><div class="why"><b>Jebakan:</b> Rp25.000,00 muncul jika \(\frac{1}{4}\) dihitung dari seluruh uang (\(60.000 - 20.000 - 15.000\)). Kata “dari sisanya” berarti pecahan kedua dihitung dari 40.000.</div></div></details>
+</article>
+
+<article class="q" id="s8" data-type="pg" data-key="C" data-el="Bilangan">
+<span class="q-mark"></span><span class="q-num">Soal 8</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Bilangan</dd><dt>Subelemen</dt><dd>Bilangan Rasional</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait kelipatan, faktor, KPK, dan FPB bilangan asli</dd><dt>Indikator</dt><dd>Menggunakan FPB untuk membagi dua jenis benda sama rata ke sebanyak-banyaknya kelompok.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Bu Komang mempunyai 36 buah salak dan 48 buah jeruk. Semua buah akan dibuat parsel untuk tetangga. Setiap parsel harus berisi salak dan jeruk dengan jumlah yang sama, dan tidak boleh ada buah yang tersisa.</p><p>Paling banyak berapa parsel yang dapat dibuat, dan apa isi setiap parsel?</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s8" value="A"><b class="l">A.</b><span>6 parsel, masing-masing 6 salak dan 8 jeruk</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s8" value="B"><b class="l">B.</b><span>8 parsel, masing-masing 4 salak dan 6 jeruk</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s8" value="C"><b class="l">C.</b><span>12 parsel, masing-masing 3 salak dan 4 jeruk</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s8" value="D"><b class="l">D.</b><span>12 parsel, masing-masing 4 salak dan 3 jeruk</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Banyak parsel harus membagi habis 36 dan 48, dan dicari yang terbesar: FPB(36, 48).</p><div class="q-eq">\[36 = 2^2 \times 3^2 \qquad 48 = 2^4 \times 3\]</div><div class="q-eq">\[\text{FPB} = 2^2 \times 3 = 12\]</div><p>Setiap parsel berisi \(36 : 12 = 3\) salak dan \(48 : 12 = 4\) jeruk.</p><div class="why"><b>A salah:</b> 6 parsel memang bisa, tetapi bukan yang paling banyak. <b>B salah:</b> 36 tidak habis dibagi 8. <b>D salah:</b> isinya tertukar.</div></div></details>
+</article>
+
+<article class="q" id="s9" data-type="kat" data-key="Benar|Salah|Benar" data-el="Bilangan">
+<span class="q-mark"></span><span class="q-num">Soal 9</span><span class="q-tag">Pilihan Ganda Kompleks – Kategori</span><span class="q-lvl">Level 3 · Penalaran</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Bilangan</dd><dt>Subelemen</dt><dd>Bilangan Rasional</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait kelipatan, faktor, KPK, dan FPB bilangan asli</dd><dt>Indikator</dt><dd>Menggunakan KPK untuk menentukan kejadian yang berulang bersamaan.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Di taman desa ada tiga lampu hias. Lampu merah berkedip setiap 4 detik, lampu kuning setiap 6 detik, dan lampu hijau setiap 10 detik. Tepat pukul 19.00.00 ketiga lampu berkedip bersamaan.</p><p>Tentukan <b>Benar</b> atau <b>Salah</b> untuk setiap pernyataan berikut!</p></div>
+<div class="kat-wrap"><table class="kat"><thead><tr><th>Pernyataan</th><th>Benar</th><th>Salah</th></tr></thead><tbody>
+<tr><td><b>A.</b> Ketiga lampu berkedip bersamaan lagi 1 menit kemudian.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s9-0" value="Benar" aria-label="A: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s9-0" value="Salah" aria-label="A: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>B.</b> Lampu merah dan lampu kuning selalu berkedip bersamaan setiap 24 detik.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s9-1" value="Benar" aria-label="B: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s9-1" value="Salah" aria-label="B: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>C.</b> Dari pukul 19.00.00 sampai 19.05.00, ketiga lampu berkedip bersamaan sebanyak 6 kali (termasuk pukul 19.00.00).</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s9-2" value="Benar" aria-label="C: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s9-2" value="Salah" aria-label="C: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+</tbody></table></div><p class="hint">Skor penuh hanya jika semua baris dijawab dengan benar.</p>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A Benar; B Salah; C Benar</span><p>KPK(4, 6, 10): \(4 = 2^2\), \(6 = 2 \times 3\), \(10 = 2 \times 5\), sehingga KPK \(= 2^2 \times 3 \times 5 = 60\) detik.</p><p><b>A Benar:</b> 60 detik = 1 menit.</p><p><b>B Salah:</b> KPK(4, 6) = 12. Lampu merah dan kuning berkedip bersamaan setiap 12 detik. Angka 24 hanyalah hasil kali \(4 \times 6\).</p><p><b>C Benar:</b> 5 menit = 300 detik. Kedipan bersama terjadi pada detik ke-0, 60, 120, 180, 240 dan 300, yaitu 6 kali.</p></div></details>
+</article>
+
+<article class="q" id="s10" data-type="pg" data-key="D" data-el="Bilangan">
+<span class="q-mark"></span><span class="q-num">Soal 10</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Bilangan</dd><dt>Subelemen</dt><dd>Bilangan Rasional</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait relasi berbagai bentuk pecahan (pecahan sederhana, desimal, persen)</dd><dt>Indikator</dt><dd>Menghitung harga setelah diskon persen dan uang kembalian.</dd><dt>Konteks</dt><dd>Keseharian — personal</dd></dl></details>
+<div class="q-body"><p>Sebuah toko memberi diskon 20% untuk semua tas. Ayu membeli sebuah tas seharga Rp150.000,00 dan sebuah buku seharga Rp18.500,00. Buku tidak mendapat diskon. Ayu membayar dengan uang Rp150.000,00.</p><p>Uang kembalian yang diterima Ayu adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s10" value="A"><b class="l">A.</b><span>Rp15.200,00</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s10" value="B"><b class="l">B.</b><span>Rp30.000,00</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s10" value="C"><b class="l">C.</b><span>Rp18.500,00</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s10" value="D"><b class="l">D.</b><span>Rp11.500,00</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: D</span><p>Diskon tas: \(20\% \times 150.000 = \frac{20}{100} \times 150.000 = 30.000\). Harga tas: \(150.000 - 30.000 = 120.000\).</p><p>Total belanja: \(120.000 + 18.500 = 138.500\). Kembalian: \(150.000 - 138.500 = \mathbf{Rp11.500,00}\).</p><div class="why"><b>Jebakan:</b> Rp15.200,00 muncul jika buku ikut didiskon. Rp30.000,00 adalah besar diskonnya saja, dan buku terlupa.</div></div></details>
+</article>
+
+<article class="q" id="s11" data-type="pg" data-key="B" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 11</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 1 · Pengetahuan &amp; Pemahaman</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Objek Geometri</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait bentuk bangun datar</dd><dt>Indikator</dt><dd>Mengidentifikasi bangun datar berdasarkan sifat sisi sejajar dan sudut siku-siku.</dd><dt>Konteks</dt><dd>Matematika</dd></dl></details>
+<div class="q-body"><p>Perhatikan empat bangun datar pada kertas bertitik berikut.</p><figure class="q-fig"><svg viewBox="0 0 360 300" width="360" height="300" style="max-width:414px" role="img" aria-label="Empat bangun datar pada kertas bertitik. P: jajargenjang. Q: trapesium dengan sisi kiri tegak, sisi atas dan bawah sejajar. R: layang-layang. S: trapesium sama kaki." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="6" y="6" width="168" height="138" fill="#fff" stroke="#E3DCCD" stroke-width="1.5" rx="6"></rect><circle cx="30" cy="125" r="2" fill="#B9B2A3"></circle><circle cx="30" cy="95" r="2" fill="#B9B2A3"></circle><circle cx="30" cy="65" r="2" fill="#B9B2A3"></circle><circle cx="30" cy="35" r="2" fill="#B9B2A3"></circle><circle cx="60" cy="125" r="2" fill="#B9B2A3"></circle><circle cx="60" cy="95" r="2" fill="#B9B2A3"></circle><circle cx="60" cy="65" r="2" fill="#B9B2A3"></circle><circle cx="60" cy="35" r="2" fill="#B9B2A3"></circle><circle cx="90" cy="125" r="2" fill="#B9B2A3"></circle><circle cx="90" cy="95" r="2" fill="#B9B2A3"></circle><circle cx="90" cy="65" r="2" fill="#B9B2A3"></circle><circle cx="90" cy="35" r="2" fill="#B9B2A3"></circle><circle cx="120" cy="125" r="2" fill="#B9B2A3"></circle><circle cx="120" cy="95" r="2" fill="#B9B2A3"></circle><circle cx="120" cy="65" r="2" fill="#B9B2A3"></circle><circle cx="120" cy="35" r="2" fill="#B9B2A3"></circle><circle cx="150" cy="125" r="2" fill="#B9B2A3"></circle><circle cx="150" cy="95" r="2" fill="#B9B2A3"></circle><circle cx="150" cy="65" r="2" fill="#B9B2A3"></circle><circle cx="150" cy="35" r="2" fill="#B9B2A3"></circle><polygon points="30,125 120,125 150,65 60,65" fill="#E8EEFF" stroke="#2a78d6" stroke-width="2.4" stroke-linejoin="round"></polygon><text x="18" y="26" font-size="16" font-weight="700">P</text><rect x="186" y="6" width="168" height="138" fill="#fff" stroke="#E3DCCD" stroke-width="1.5" rx="6"></rect><circle cx="210" cy="125" r="2" fill="#B9B2A3"></circle><circle cx="210" cy="95" r="2" fill="#B9B2A3"></circle><circle cx="210" cy="65" r="2" fill="#B9B2A3"></circle><circle cx="210" cy="35" r="2" fill="#B9B2A3"></circle><circle cx="240" cy="125" r="2" fill="#B9B2A3"></circle><circle cx="240" cy="95" r="2" fill="#B9B2A3"></circle><circle cx="240" cy="65" r="2" fill="#B9B2A3"></circle><circle cx="240" cy="35" r="2" fill="#B9B2A3"></circle><circle cx="270" cy="125" r="2" fill="#B9B2A3"></circle><circle cx="270" cy="95" r="2" fill="#B9B2A3"></circle><circle cx="270" cy="65" r="2" fill="#B9B2A3"></circle><circle cx="270" cy="35" r="2" fill="#B9B2A3"></circle><circle cx="300" cy="125" r="2" fill="#B9B2A3"></circle><circle cx="300" cy="95" r="2" fill="#B9B2A3"></circle><circle cx="300" cy="65" r="2" fill="#B9B2A3"></circle><circle cx="300" cy="35" r="2" fill="#B9B2A3"></circle><circle cx="330" cy="125" r="2" fill="#B9B2A3"></circle><circle cx="330" cy="95" r="2" fill="#B9B2A3"></circle><circle cx="330" cy="65" r="2" fill="#B9B2A3"></circle><circle cx="330" cy="35" r="2" fill="#B9B2A3"></circle><polygon points="210,125 330,125 270,65 210,65" fill="#E8EEFF" stroke="#2a78d6" stroke-width="2.4" stroke-linejoin="round"></polygon><text x="198" y="26" font-size="16" font-weight="700">Q</text><rect x="6" y="156" width="168" height="138" fill="#fff" stroke="#E3DCCD" stroke-width="1.5" rx="6"></rect><circle cx="30" cy="275" r="2" fill="#B9B2A3"></circle><circle cx="30" cy="245" r="2" fill="#B9B2A3"></circle><circle cx="30" cy="215" r="2" fill="#B9B2A3"></circle><circle cx="30" cy="185" r="2" fill="#B9B2A3"></circle><circle cx="60" cy="275" r="2" fill="#B9B2A3"></circle><circle cx="60" cy="245" r="2" fill="#B9B2A3"></circle><circle cx="60" cy="215" r="2" fill="#B9B2A3"></circle><circle cx="60" cy="185" r="2" fill="#B9B2A3"></circle><circle cx="90" cy="275" r="2" fill="#B9B2A3"></circle><circle cx="90" cy="245" r="2" fill="#B9B2A3"></circle><circle cx="90" cy="215" r="2" fill="#B9B2A3"></circle><circle cx="90" cy="185" r="2" fill="#B9B2A3"></circle><circle cx="120" cy="275" r="2" fill="#B9B2A3"></circle><circle cx="120" cy="245" r="2" fill="#B9B2A3"></circle><circle cx="120" cy="215" r="2" fill="#B9B2A3"></circle><circle cx="120" cy="185" r="2" fill="#B9B2A3"></circle><circle cx="150" cy="275" r="2" fill="#B9B2A3"></circle><circle cx="150" cy="245" r="2" fill="#B9B2A3"></circle><circle cx="150" cy="215" r="2" fill="#B9B2A3"></circle><circle cx="150" cy="185" r="2" fill="#B9B2A3"></circle><polygon points="90,275 120,215 90,185 60,215" fill="#E8EEFF" stroke="#2a78d6" stroke-width="2.4" stroke-linejoin="round"></polygon><text x="18" y="176" font-size="16" font-weight="700">R</text><rect x="186" y="156" width="168" height="138" fill="#fff" stroke="#E3DCCD" stroke-width="1.5" rx="6"></rect><circle cx="210" cy="275" r="2" fill="#B9B2A3"></circle><circle cx="210" cy="245" r="2" fill="#B9B2A3"></circle><circle cx="210" cy="215" r="2" fill="#B9B2A3"></circle><circle cx="210" cy="185" r="2" fill="#B9B2A3"></circle><circle cx="240" cy="275" r="2" fill="#B9B2A3"></circle><circle cx="240" cy="245" r="2" fill="#B9B2A3"></circle><circle cx="240" cy="215" r="2" fill="#B9B2A3"></circle><circle cx="240" cy="185" r="2" fill="#B9B2A3"></circle><circle cx="270" cy="275" r="2" fill="#B9B2A3"></circle><circle cx="270" cy="245" r="2" fill="#B9B2A3"></circle><circle cx="270" cy="215" r="2" fill="#B9B2A3"></circle><circle cx="270" cy="185" r="2" fill="#B9B2A3"></circle><circle cx="300" cy="275" r="2" fill="#B9B2A3"></circle><circle cx="300" cy="245" r="2" fill="#B9B2A3"></circle><circle cx="300" cy="215" r="2" fill="#B9B2A3"></circle><circle cx="300" cy="185" r="2" fill="#B9B2A3"></circle><circle cx="330" cy="275" r="2" fill="#B9B2A3"></circle><circle cx="330" cy="245" r="2" fill="#B9B2A3"></circle><circle cx="330" cy="215" r="2" fill="#B9B2A3"></circle><circle cx="330" cy="185" r="2" fill="#B9B2A3"></circle><polygon points="210,275 330,275 300,215 240,215" fill="#E8EEFF" stroke="#2a78d6" stroke-width="2.4" stroke-linejoin="round"></polygon><text x="198" y="176" font-size="16" font-weight="700">S</text></svg></figure><p>Bangun yang memiliki <b>tepat sepasang</b> sisi sejajar dan <b>dua</b> sudut siku-siku adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s11" value="A"><b class="l">A.</b><span>P</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s11" value="B"><b class="l">B.</b><span>Q</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s11" value="C"><b class="l">C.</b><span>R</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s11" value="D"><b class="l">D.</b><span>S</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Q adalah trapesium siku-siku: sisi atas dan bawah sejajar, sisi kiri tegak sehingga membentuk dua sudut siku-siku dengan sisi atas dan bawah.</p><div class="why"><b>P</b> (jajargenjang) punya dua pasang sisi sejajar. <b>R</b> (layang-layang) tidak punya sisi sejajar. <b>S</b> (trapesium sama kaki) punya sepasang sisi sejajar tetapi tidak punya sudut siku-siku.</div></div></details>
+</article>
+
+<article class="q" id="s12" data-type="mcma" data-key="B,C" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 12</span><span class="q-tag">Pilihan Ganda Kompleks – MCMA</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Objek Geometri</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait bentuk bangun datar</dd><dt>Indikator</dt><dd>Menganalisis sifat segi enam beraturan: simetri, keliling dan penyusunnya.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Lantai teras rumah Pak Nyoman dipasang ubin berbentuk segi enam beraturan seperti gambar berikut.</p><figure class="q-fig"><svg viewBox="0 0 240 215" width="240" height="215" style="max-width:276px" role="img" aria-label="Ubin berbentuk segi enam beraturan dengan panjang sisi 10 cm." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><polygon points="202,105 161,176 79,176 38,105 79,34 161,34" fill="#FFF3DC" stroke="#131C31" stroke-width="2.5" stroke-linejoin="round"></polygon><text x="120" y="200" text-anchor="middle" font-size="14" font-weight="700">10 cm</text></svg></figure><p>Pilihlah pernyataan yang benar tentang satu ubin tersebut! <em>Jawaban benar lebih dari satu.</em></p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="checkbox" name="s12" value="A"><b class="l">A.</b><span>Keliling ubin 50 cm.</span></label>
+<label class="opt" data-l="B"><input type="checkbox" name="s12" value="B"><b class="l">B.</b><span>Ubin memiliki 6 sumbu simetri.</span></label>
+<label class="opt" data-l="C"><input type="checkbox" name="s12" value="C"><b class="l">C.</b><span>Ubin dapat dibagi menjadi 6 segitiga sama sisi yang sama besar.</span></label>
+</div>
+<p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B, C</span><div class="why"><b>A salah:</b> segi enam punya 6 sisi, jadi kelilingnya \(6 \times 10\text{ cm} = 60\text{ cm}\), bukan 50 cm.</div><p><b>B benar:</b> segi enam beraturan punya 3 sumbu simetri yang melalui dua titik sudut berhadapan dan 3 sumbu yang melalui titik tengah dua sisi berhadapan, seluruhnya 6.</p><p><b>C benar:</b> tarik garis dari titik pusat ke keenam titik sudut. Terbentuk 6 segitiga yang semua sisinya 10 cm.</p></div></details>
+</article>
+
+<article class="q" id="s13" data-type="pg" data-key="D" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 13</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Objek Geometri</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait konstruksi bangun ruang dan visualisasi spasial (bagian depan, atas, dan samping)</dd><dt>Indikator</dt><dd>Menentukan tampak atas susunan kubus satuan.</dd><dt>Konteks</dt><dd>Matematika</dd></dl></details>
+<div class="q-body"><p>Dayu menyusun 6 kubus satuan seperti gambar berikut. Panah menunjukkan arah depan.</p><figure class="q-fig"><svg viewBox="0 0 340 268" width="340" height="268" style="max-width:391px" role="img" aria-label="Susunan 6 kubus satuan. Baris belakang: 2 kubus bertumpuk di kiri, lalu 1 kubus dan 1 kubus. Di depan kubus kiri belakang ada 1 kubus, dan di depannya lagi 1 kubus. Panah menunjukkan arah depan." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><defs><marker id="q13a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#131C31"></path></marker></defs><polygon points="185,92 223.1,114 185,136 146.9,114" fill="#F4F1EA" stroke="#C9C2B2" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"></polygon><polygon points="223.1,114 261.2,136 223.1,158 185,136" fill="#F4F1EA" stroke="#C9C2B2" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"></polygon><polygon points="261.2,136 299.3,158 261.2,180 223.1,158" fill="#F4F1EA" stroke="#C9C2B2" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"></polygon><polygon points="146.9,114 185,136 146.9,158 108.8,136" fill="#F4F1EA" stroke="#C9C2B2" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"></polygon><polygon points="185,136 223.1,158 185,180 146.9,158" fill="#F4F1EA" stroke="#C9C2B2" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"></polygon><polygon points="223.1,158 261.2,180 223.1,202 185,180" fill="#F4F1EA" stroke="#C9C2B2" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"></polygon><polygon points="108.8,136 146.9,158 108.8,180 70.7,158" fill="#F4F1EA" stroke="#C9C2B2" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"></polygon><polygon points="146.9,158 185,180 146.9,202 108.8,180" fill="#F4F1EA" stroke="#C9C2B2" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"></polygon><polygon points="185,180 223.1,202 185,224 146.9,202" fill="#F4F1EA" stroke="#C9C2B2" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"></polygon><polygon points="185,48 223.1,70 185,92 146.9,70" fill="#E8EEFF" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="146.9,114 185,136 185,92 146.9,70" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="223.1,114 185,136 185,92 223.1,70" fill="#5E86E0" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="223.1,70 261.2,92 223.1,114 185,92" fill="#E8EEFF" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="185,136 223.1,158 223.1,114 185,92" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="261.2,136 223.1,158 223.1,114 261.2,92" fill="#5E86E0" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="146.9,70 185,92 146.9,114 108.8,92" fill="#E8EEFF" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="108.8,136 146.9,158 146.9,114 108.8,92" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="185,136 146.9,158 146.9,114 185,92" fill="#5E86E0" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="185,4 223.1,26 185,48 146.9,26" fill="#E8EEFF" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="146.9,70 185,92 185,48 146.9,26" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="223.1,70 185,92 185,48 223.1,26" fill="#5E86E0" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="261.2,92 299.3,114 261.2,136 223.1,114" fill="#E8EEFF" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="223.1,158 261.2,180 261.2,136 223.1,114" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="299.3,158 261.2,180 261.2,136 299.3,114" fill="#5E86E0" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="108.8,92 146.9,114 108.8,136 70.7,114" fill="#E8EEFF" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="70.7,158 108.8,180 108.8,136 70.7,114" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><polygon points="146.9,158 108.8,180 108.8,136 146.9,114" fill="#5E86E0" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><line x1="66.9" y1="226.2" x2="120.2" y2="195.4" stroke="#131C31" stroke-width="2.6" marker-end="url(#q13a)"></line><text x="62.9" y="246.2" text-anchor="middle" font-size="14" font-weight="700">DEPAN</text></svg></figure><p>Gambar <b>tampak atas</b> susunan kubus tersebut adalah .... (bagian depan susunan berada di bawah gambar)</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s13" value="A"><b class="l">A.</b><span><span class="opt-fig"><svg viewBox="0 0 138 142" width="138" height="142" style="max-width:150px" role="img" aria-label="Denah 3 kali 3: baris belakang penuh dan kolom kanan penuh." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="18" y="12" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="52" y="12" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="86" y="12" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="18" y="46" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="52" y="46" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="86" y="46" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="18" y="80" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="52" y="80" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="86" y="80" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><text x="69" y="134" text-anchor="middle" font-size="12" fill="#59627A">depan</text></svg></span></span></label>
+<label class="opt" data-l="B"><input type="radio" name="s13" value="B"><b class="l">B.</b><span><span class="opt-fig"><svg viewBox="0 0 138 142" width="138" height="142" style="max-width:150px" role="img" aria-label="Denah 3 kali 3: baris depan penuh dan kolom kiri penuh." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="18" y="12" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="52" y="12" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="86" y="12" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="18" y="46" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="52" y="46" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="86" y="46" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="18" y="80" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="52" y="80" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="86" y="80" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><text x="69" y="134" text-anchor="middle" font-size="12" fill="#59627A">depan</text></svg></span></span></label>
+<label class="opt" data-l="C"><input type="radio" name="s13" value="C"><b class="l">C.</b><span><span class="opt-fig"><svg viewBox="0 0 138 142" width="138" height="142" style="max-width:150px" role="img" aria-label="Denah 3 kali 3: dua kotak kiri di baris belakang dan kolom kiri penuh." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="18" y="12" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="52" y="12" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="86" y="12" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="18" y="46" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="52" y="46" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="86" y="46" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="18" y="80" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="52" y="80" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="86" y="80" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><text x="69" y="134" text-anchor="middle" font-size="12" fill="#59627A">depan</text></svg></span></span></label>
+<label class="opt" data-l="D"><input type="radio" name="s13" value="D"><b class="l">D.</b><span><span class="opt-fig"><svg viewBox="0 0 138 142" width="138" height="142" style="max-width:150px" role="img" aria-label="Denah 3 kali 3: baris belakang penuh dan kolom kiri penuh." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="18" y="12" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="52" y="12" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="86" y="12" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="18" y="46" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="52" y="46" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="86" y="46" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="18" y="80" width="34" height="34" fill="#9DB8F5" stroke="#131C31" stroke-width="1.6"></rect><rect x="52" y="80" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><rect x="86" y="80" width="34" height="34" fill="#fff" stroke="#E3DCCD" stroke-width="1.6"></rect><text x="69" y="134" text-anchor="middle" font-size="12" fill="#59627A">depan</text></svg></span></span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: D</span><p>Dilihat dari atas, setiap kolom tumpukan terlihat sebagai satu persegi, berapa pun tingginya. Kolom-kolomnya ada di seluruh baris belakang (3 persegi) serta dua kotak di depan kubus paling kiri. Jadi tampak atasnya berbentuk huruf “Γ”: baris atas penuh dan kolom kiri penuh, yaitu gambar <b>D</b>.</p><div class="why"><b>A</b> adalah kebalikan kiri–kanan. <b>B</b> tertukar antara depan dan belakang. <b>C</b> kehilangan kubus kanan belakang, yang tingginya hanya satu kubus tetapi tetap terlihat dari atas.</div></div></details>
+</article>
+
+<article class="q" id="s14" data-type="pg" data-key="C" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 14</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 3 · Penalaran</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Objek Geometri</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait konstruksi bangun ruang dan visualisasi spasial (bagian depan, atas, dan samping)</dd><dt>Indikator</dt><dd>Menganalisis jaring-jaring yang tidak dapat membentuk kubus.</dd><dt>Konteks</dt><dd>Matematika</dd></dl></details>
+<div class="q-body"><p>Rara ingin membuat kotak hadiah berbentuk kubus dari karton. Ia menggambar beberapa rancangan jaring-jaring.</p><p>Rancangan yang <b>tidak dapat</b> dilipat menjadi kubus adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s14" value="A"><b class="l">A.</b><span><span class="opt-fig"><svg viewBox="0 0 144 114" width="144" height="114" style="max-width:170px" role="img" aria-label="Jaring-jaring berbentuk salib: empat persegi berderet, satu persegi di atas dan satu di bawah persegi kedua." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="42" y="12" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="12" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="42" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="72" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="102" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="42" y="72" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect></svg></span></span></label>
+<label class="opt" data-l="B"><input type="radio" name="s14" value="B"><b class="l">B.</b><span><span class="opt-fig"><svg viewBox="0 0 144 114" width="144" height="114" style="max-width:170px" role="img" aria-label="Empat persegi berderet, satu persegi di atas persegi pertama dan satu di bawah persegi terakhir." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="12" y="12" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="12" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="42" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="72" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="102" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="102" y="72" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect></svg></span></span></label>
+<label class="opt" data-l="C"><input type="radio" name="s14" value="C"><b class="l">C.</b><span><span class="opt-fig"><svg viewBox="0 0 144 114" width="144" height="114" style="max-width:170px" role="img" aria-label="Empat persegi berderet, dua persegi di atas persegi pertama dan kedua." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="12" y="12" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="42" y="12" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="12" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="42" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="72" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="102" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect></svg></span></span></label>
+<label class="opt" data-l="D"><input type="radio" name="s14" value="D"><b class="l">D.</b><span><span class="opt-fig"><svg viewBox="0 0 144 114" width="144" height="114" style="max-width:170px" role="img" aria-label="Enam persegi membentuk tangga: dua, dua, dua, bergeser satu persegi setiap baris." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="12" y="12" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="42" y="12" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="42" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="72" y="42" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="72" y="72" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect><rect x="102" y="72" width="30" height="30" fill="#FFF3DC" stroke="#131C31" stroke-width="1.8"></rect></svg></span></span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Pada C, empat persegi berderet akan menjadi sisi depan, kanan, belakang dan kiri kubus. Dua persegi yang menempel di atas persegi pertama dan kedua sama-sama terlipat menjadi tutup atas, sehingga saling menumpuk dan kubus tidak punya alas.</p><div class="tip"><b>Cara cek:</b> bayangkan menggulingkan dadu di atas gambar dari persegi ke persegi. Setiap persegi harus disentuh sisi dadu yang berbeda. Pada A, B dan D keenam sisi dadu terpakai tepat sekali.</div></div></details>
+</article>
+
+<article class="q" id="s15" data-type="pg" data-key="B" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 15</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait penaksiran ukuran</dd><dt>Indikator</dt><dd>Menaksir tinggi benda dengan membandingkannya terhadap ukuran benda lain yang diketahui.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Dimas yang tingginya 1,5 m berdiri di dekat tiang bendera sekolah, seperti gambar berikut.</p><figure class="q-fig"><svg viewBox="0 0 320 262" width="320" height="262" style="max-width:368px" role="img" aria-label="Dimas setinggi 1,5 m berdiri di dekat tiang bendera. Tiang bendera kira-kira empat kali tinggi Dimas." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><line x1="10" y1="250" x2="310" y2="250" stroke="#131C31" stroke-width="2.5"></line><circle cx="70" cy="206" r="8" fill="#FFF3DC" stroke="#131C31" stroke-width="2"></circle><line x1="70" y1="214" x2="70" y2="232" stroke="#131C31" stroke-width="3"></line><line x1="70" y1="232" x2="62" y2="250" stroke="#131C31" stroke-width="3"></line><line x1="70" y1="232" x2="78" y2="250" stroke="#131C31" stroke-width="3"></line><line x1="70" y1="222" x2="59" y2="224" stroke="#131C31" stroke-width="3"></line><line x1="70" y1="222" x2="81" y2="224" stroke="#131C31" stroke-width="3"></line><line x1="44" y1="250" x2="44" y2="198" stroke="#131C31" stroke-width="1.5"></line><line x1="39" y1="250" x2="49" y2="250" stroke="#131C31" stroke-width="1.5"></line><line x1="39" y1="198" x2="49" y2="198" stroke="#131C31" stroke-width="1.5"></line><text x="38" y="229" text-anchor="end" font-size="13" font-weight="700">1,5 m</text><rect x="217" y="42" width="6" height="208" fill="#B9C0CE" stroke="#131C31" stroke-width="1.5"></rect><circle cx="220" cy="38" r="5" fill="#eda100" stroke="#131C31" stroke-width="1.5"></circle><rect x="223" y="46" width="50" height="17" fill="#DC2626" stroke="#131C31" stroke-width="1.2"></rect><rect x="223" y="63" width="50" height="17" fill="#fff" stroke="#131C31" stroke-width="1.2"></rect><rect x="198" y="240" width="44" height="10" fill="#E3DCCD" stroke="#131C31" stroke-width="1.5"></rect></svg></figure><p>Taksiran tinggi tiang bendera yang paling mendekati adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s15" value="A"><b class="l">A.</b><span>3 m</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s15" value="B"><b class="l">B.</b><span>6 m</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s15" value="C"><b class="l">C.</b><span>12 m</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s15" value="D"><b class="l">D.</b><span>15 m</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Pada gambar, tinggi tiang kira-kira 4 kali tinggi Dimas. Taksirannya \(4 \times 1,5\text{ m} = \mathbf{6\text{ m}}\).</p><div class="why"><b>Jebakan:</b> 3 m hanya dua kali tinggi Dimas. 12 m dan 15 m terlalu tinggi, 8 dan 10 kali tinggi Dimas.</div></div></details>
+</article>
+
+<article class="q" id="s16" data-type="kat" data-key="Salah|Benar|Benar" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 16</span><span class="q-tag">Pilihan Ganda Kompleks – Kategori</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan antar-satuan baku panjang (mm, dm, cm, m, dam, hm, km)</dd><dt>Indikator</dt><dd>Mengubah satuan panjang untuk membandingkan dan menjumlahkan jarak.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Denah berikut menunjukkan jalan yang menghubungkan rumah Gede, sekolah dan pura.</p><figure class="q-fig"><svg viewBox="0 0 380 250" width="380" height="250" style="max-width:437px" role="img" aria-label="Denah jalan: Rumah ke Sekolah 1,2 km, Sekolah ke Pura 45 dam, Pura ke Rumah 850 m." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><polygon points="50,205 320,205 235,62" fill="#F4F8EC" stroke="#131C31" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 5"></polygon><circle cx="50" cy="205" r="9" fill="#2a78d6" stroke="#131C31" stroke-width="2"></circle><text x="50" y="235" text-anchor="middle" font-size="14" font-weight="700">Rumah</text><circle cx="320" cy="205" r="9" fill="#eb6834" stroke="#131C31" stroke-width="2"></circle><text x="320" y="235" text-anchor="middle" font-size="14" font-weight="700">Sekolah</text><circle cx="235" cy="62" r="9" fill="#1baf7a" stroke="#131C31" stroke-width="2"></circle><text x="235" y="46" text-anchor="middle" font-size="14" font-weight="700">Pura</text><text x="185" y="225" text-anchor="middle" font-size="14" font-weight="700" fill="#59627A">1,2 km</text><text x="300" y="128" font-size="14" font-weight="700" fill="#59627A">45 dam</text><text x="120" y="122" text-anchor="end" font-size="14" font-weight="700" fill="#59627A">850 m</text></svg></figure><p>Tentukan <b>Benar</b> atau <b>Salah</b> untuk setiap pernyataan berikut!</p></div>
+<div class="kat-wrap"><table class="kat"><thead><tr><th>Pernyataan</th><th>Benar</th><th>Salah</th></tr></thead><tbody>
+<tr><td><b>A.</b> Jika Gede berjalan dari rumah ke sekolah, lalu ke pura, lalu pulang ke rumah, jarak yang ditempuhnya 2,4 km.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s16-0" value="Benar" aria-label="A: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s16-0" value="Salah" aria-label="A: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>B.</b> Jarak sekolah ke pura adalah 450 m.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s16-1" value="Benar" aria-label="B: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s16-1" value="Salah" aria-label="B: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>C.</b> Rute rumah → sekolah → pura lebih jauh daripada 1,5 km.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s16-2" value="Benar" aria-label="C: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s16-2" value="Salah" aria-label="C: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+</tbody></table></div><p class="hint">Skor penuh hanya jika semua baris dijawab dengan benar.</p>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A Salah; B Benar; C Benar</span><p>Samakan dulu satuannya ke meter: \(1,2\text{ km} = 1.200\text{ m}\); \(45\text{ dam} = 450\text{ m}\); \(850\text{ m}\) tetap.</p><p><b>A Salah:</b> \(1.200 + 450 + 850 = 2.500\text{ m} = 2,5\text{ km}\), bukan 2,4 km.</p><p><b>B Benar:</b> \(1\text{ dam} = 10\text{ m}\), jadi \(45\text{ dam} = 450\text{ m}\).</p><p><b>C Benar:</b> \(1.200 + 450 = 1.650\text{ m} = 1,65\text{ km} > 1,5\text{ km}\).</p></div></details>
+</article>
+
+<article class="q" id="s17" data-type="pg" data-key="A" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 17</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan antar-satuan baku berat (mg, dg, cg, g, dag, hg, kg)</dd><dt>Indikator</dt><dd>Menentukan berat satu benda dari timbangan yang seimbang dengan satuan berat berbeda.</dd><dt>Konteks</dt><dd>Keseharian — keluarga</dd></dl></details>
+<div class="q-body"><p>Bu Ketut menimbang 3 bungkus kopi yang sama beratnya. Timbangan berikut dalam keadaan seimbang.</p><figure class="q-fig"><svg viewBox="0 0 380 240" width="380" height="240" style="max-width:437px" role="img" aria-label="Timbangan seimbang. Lengan kiri: 3 bungkus kopi yang sama dan anak timbangan 150 g. Lengan kanan: anak timbangan 1 kg dan 2 hg." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="185" y="70" width="10" height="150" fill="#B9C0CE" stroke="#131C31" stroke-width="1.8"></rect><polygon points="150,232 230,232 205,214 175,214" fill="#B9C0CE" stroke="#131C31" stroke-width="1.8" stroke-linejoin="round"></polygon><line x1="60" y1="70" x2="320" y2="70" stroke="#131C31" stroke-width="4"></line><circle cx="190" cy="70" r="7" fill="#eda100" stroke="#131C31" stroke-width="2"></circle><line x1="80" y1="70" x2="25" y2="150" stroke="#131C31" stroke-width="1.5"></line><line x1="80" y1="70" x2="135" y2="150" stroke="#131C31" stroke-width="1.5"></line><path d="M18,150 L142,150 Q80,176 18,150 z" fill="#E3DCCD" stroke="#131C31" stroke-width="2"></path><line x1="300" y1="70" x2="245" y2="150" stroke="#131C31" stroke-width="1.5"></line><line x1="300" y1="70" x2="355" y2="150" stroke="#131C31" stroke-width="1.5"></line><path d="M238,150 L362,150 Q300,176 238,150 z" fill="#E3DCCD" stroke="#131C31" stroke-width="2"></path><rect x="24" y="106" width="26" height="42" fill="#8B5A2B" stroke="#131C31" stroke-width="1.6" rx="3"></rect><text x="37" y="131" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">kopi</text><rect x="52" y="106" width="26" height="42" fill="#8B5A2B" stroke="#131C31" stroke-width="1.6" rx="3"></rect><text x="65" y="131" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">kopi</text><rect x="80" y="106" width="26" height="42" fill="#8B5A2B" stroke="#131C31" stroke-width="1.6" rx="3"></rect><text x="93" y="131" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">kopi</text><polygon points="110,148 134,148 130,128 114,128" fill="#D9DDE6" stroke="#131C31" stroke-width="1.6" stroke-linejoin="round"></polygon><text x="122" y="122" text-anchor="middle" font-size="11" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">150 g</text><polygon points="250,148 296,148 288,108 258,108" fill="#D9DDE6" stroke="#131C31" stroke-width="1.8" stroke-linejoin="round"></polygon><text x="273" y="134" text-anchor="middle" font-size="13" font-weight="700">1 kg</text><polygon points="306,148 340,148 334,122 312,122" fill="#D9DDE6" stroke="#131C31" stroke-width="1.8" stroke-linejoin="round"></polygon><text x="323" y="141" text-anchor="middle" font-size="11" font-weight="700">2 hg</text></svg></figure><p>Berat satu bungkus kopi adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s17" value="A"><b class="l">A.</b><span>350 g</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s17" value="B"><b class="l">B.</b><span>400 g</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s17" value="C"><b class="l">C.</b><span>450 g</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s17" value="D"><b class="l">D.</b><span>1.050 g</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A</span><p>Lengan kanan: \(1\text{ kg} + 2\text{ hg} = 1.000\text{ g} + 200\text{ g} = 1.200\text{ g}\).</p><p>Lengan kiri harus sama: 3 bungkus kopi \(+ 150\text{ g} = 1.200\text{ g}\), sehingga 3 bungkus kopi \(= 1.050\text{ g}\).</p><p>Satu bungkus: \(1.050 : 3 = \mathbf{350\text{ g}}\).</p><div class="why"><b>Jebakan:</b> 450 g muncul jika 150 g ditambahkan, bukan dikurangkan. 1.050 g adalah berat ketiga bungkus sekaligus. 400 g muncul jika anak timbangan 150 g terlupa: \((1.000 + 200) : 3 = 400\).</div></div></details>
+</article>
+
+<article class="q" id="s18" data-type="mcma" data-key="A,B" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 18</span><span class="q-tag">Pilihan Ganda Kompleks – MCMA</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan antar-satuan baku volume (ml, dl, cl, l, dal, hl, kl)</dd><dt>Indikator</dt><dd>Membaca skala gelas ukur dan mengubah satuan volume.</dd><dt>Konteks</dt><dd>Keseharian — keluarga</dd></dl></details>
+<div class="q-body"><p>Kakak menuang air ke dalam gelas ukur untuk membuat adonan kue. Perhatikan gambar berikut.</p><figure class="q-fig"><svg viewBox="0 0 230 310" width="230" height="310" style="max-width:264px" role="img" aria-label="Gelas ukur berskala 0 sampai 1000 ml dengan garis setiap 50 ml. Permukaan air tepat di garis 650 ml." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="70" y="127.5" width="100" height="162.5" fill="#BFD7F5" stroke="none" stroke-width="0"></rect><path d="M70,22 L70,290 Q70,298 78,298 L162,298 Q170,298 170,290 L170,22" fill="none" stroke="#131C31" stroke-width="2.5"></path><path d="M170,50 q34,6 30,52 q-3,40 -30,48" fill="none" stroke="#131C31" stroke-width="2.5"></path><line x1="70" y1="290" x2="92" y2="290" stroke="#131C31" stroke-width="1.6"></line><line x1="70" y1="277.5" x2="82" y2="277.5" stroke="#131C31" stroke-width="1.1"></line><line x1="70" y1="265" x2="92" y2="265" stroke="#131C31" stroke-width="1.6"></line><text x="64" y="269" text-anchor="end" font-size="11">100</text><line x1="70" y1="252.5" x2="82" y2="252.5" stroke="#131C31" stroke-width="1.1"></line><line x1="70" y1="240" x2="92" y2="240" stroke="#131C31" stroke-width="1.6"></line><text x="64" y="244" text-anchor="end" font-size="11">200</text><line x1="70" y1="227.5" x2="82" y2="227.5" stroke="#131C31" stroke-width="1.1"></line><line x1="70" y1="215" x2="92" y2="215" stroke="#131C31" stroke-width="1.6"></line><text x="64" y="219" text-anchor="end" font-size="11">300</text><line x1="70" y1="202.5" x2="82" y2="202.5" stroke="#131C31" stroke-width="1.1"></line><line x1="70" y1="190" x2="92" y2="190" stroke="#131C31" stroke-width="1.6"></line><text x="64" y="194" text-anchor="end" font-size="11">400</text><line x1="70" y1="177.5" x2="82" y2="177.5" stroke="#131C31" stroke-width="1.1"></line><line x1="70" y1="165" x2="92" y2="165" stroke="#131C31" stroke-width="1.6"></line><text x="64" y="169" text-anchor="end" font-size="11">500</text><line x1="70" y1="152.5" x2="82" y2="152.5" stroke="#131C31" stroke-width="1.1"></line><line x1="70" y1="140" x2="92" y2="140" stroke="#131C31" stroke-width="1.6"></line><text x="64" y="144" text-anchor="end" font-size="11">600</text><line x1="70" y1="127.5" x2="82" y2="127.5" stroke="#131C31" stroke-width="1.1"></line><line x1="70" y1="115" x2="92" y2="115" stroke="#131C31" stroke-width="1.6"></line><text x="64" y="119" text-anchor="end" font-size="11">700</text><line x1="70" y1="102.5" x2="82" y2="102.5" stroke="#131C31" stroke-width="1.1"></line><line x1="70" y1="90" x2="92" y2="90" stroke="#131C31" stroke-width="1.6"></line><text x="64" y="94" text-anchor="end" font-size="11">800</text><line x1="70" y1="77.5" x2="82" y2="77.5" stroke="#131C31" stroke-width="1.1"></line><line x1="70" y1="65" x2="92" y2="65" stroke="#131C31" stroke-width="1.6"></line><text x="64" y="69" text-anchor="end" font-size="11">900</text><line x1="70" y1="52.5" x2="82" y2="52.5" stroke="#131C31" stroke-width="1.1"></line><line x1="70" y1="40" x2="92" y2="40" stroke="#131C31" stroke-width="1.6"></line><text x="64" y="44" text-anchor="end" font-size="11">1000</text><text x="64" y="14" text-anchor="end" font-size="12" font-weight="700">ml</text><line x1="70" y1="127.5" x2="170" y2="127.5" stroke="#2a78d6" stroke-width="2"></line></svg></figure><p>Pilihlah pernyataan yang benar! <em>Jawaban benar lebih dari satu.</em></p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="checkbox" name="s18" value="A"><b class="l">A.</b><span>Air di dalam gelas ukur sebanyak 6,5 dl.</span></label>
+<label class="opt" data-l="B"><input type="checkbox" name="s18" value="B"><b class="l">B.</b><span>Kakak perlu menambah 350 ml air agar isi gelas ukur menjadi 1 liter.</span></label>
+<label class="opt" data-l="C"><input type="checkbox" name="s18" value="C"><b class="l">C.</b><span>Air di dalam gelas ukur cukup untuk mengisi penuh 3 botol yang masing-masing berukuran 25 cl.</span></label>
+</div>
+<p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B</span><p>Permukaan air berada di garis 650 ml.</p><p><b>A benar:</b> \(1\text{ dl} = 100\text{ ml}\), jadi \(650\text{ ml} = 6,5\text{ dl}\).</p><p><b>B benar:</b> \(1\text{ liter} = 1.000\text{ ml}\), dan \(1.000 - 650 = 350\text{ ml}\).</p><div class="why"><b>C salah:</b> \(1\text{ cl} = 10\text{ ml}\), jadi \(25\text{ cl} = 250\text{ ml}\). Tiga botol butuh 750 ml, lebih dari 650 ml.</div></div></details>
+</article>
+
+<article class="q" id="s19" data-type="pg" data-key="C" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 19</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 1 · Pengetahuan &amp; Pemahaman</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait waktu</dd><dt>Indikator</dt><dd>Membaca jam analog dan menentukan waktu selesai suatu kegiatan.</dd><dt>Konteks</dt><dd>Keseharian — personal</dd></dl></details>
+<div class="q-body"><p>Sore hari Kadek mulai les menari pada waktu yang ditunjukkan jam berikut.</p><figure class="q-fig"><svg viewBox="0 0 230 230" width="230" height="230" style="max-width:240px" role="img" aria-label="Jam analog menunjukkan pukul 3.40: jarum pendek di antara angka 3 dan 4, jarum panjang di angka 8." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><circle cx="115" cy="115" r="95" fill="#fff" stroke="#131C31" stroke-width="3"></circle><line x1="115" y1="30" x2="115" y2="22" stroke="#131C31" stroke-width="2"></line><line x1="124.4" y1="25.5" x2="124.7" y2="22.5" stroke="#131C31" stroke-width="1"></line><line x1="133.7" y1="27" x2="134.3" y2="24" stroke="#131C31" stroke-width="1"></line><line x1="142.8" y1="29.4" x2="143.7" y2="26.6" stroke="#131C31" stroke-width="1"></line><line x1="151.6" y1="32.8" x2="152.8" y2="30" stroke="#131C31" stroke-width="1"></line><line x1="157.5" y1="41.4" x2="161.5" y2="34.5" stroke="#131C31" stroke-width="2"></line><line x1="167.9" y1="42.2" x2="169.7" y2="39.8" stroke="#131C31" stroke-width="1"></line><line x1="175.2" y1="48.1" x2="177.2" y2="45.9" stroke="#131C31" stroke-width="1"></line><line x1="181.9" y1="54.8" x2="184.1" y2="52.8" stroke="#131C31" stroke-width="1"></line><line x1="187.8" y1="62.1" x2="190.2" y2="60.3" stroke="#131C31" stroke-width="1"></line><line x1="188.6" y1="72.5" x2="195.5" y2="68.5" stroke="#131C31" stroke-width="2"></line><line x1="197.2" y1="78.4" x2="200" y2="77.2" stroke="#131C31" stroke-width="1"></line><line x1="200.6" y1="87.2" x2="203.4" y2="86.3" stroke="#131C31" stroke-width="1"></line><line x1="203" y1="96.3" x2="206" y2="95.7" stroke="#131C31" stroke-width="1"></line><line x1="204.5" y1="105.6" x2="207.5" y2="105.3" stroke="#131C31" stroke-width="1"></line><line x1="200" y1="115" x2="208" y2="115" stroke="#131C31" stroke-width="2"></line><line x1="204.5" y1="124.4" x2="207.5" y2="124.7" stroke="#131C31" stroke-width="1"></line><line x1="203" y1="133.7" x2="206" y2="134.3" stroke="#131C31" stroke-width="1"></line><line x1="200.6" y1="142.8" x2="203.4" y2="143.7" stroke="#131C31" stroke-width="1"></line><line x1="197.2" y1="151.6" x2="200" y2="152.8" stroke="#131C31" stroke-width="1"></line><line x1="188.6" y1="157.5" x2="195.5" y2="161.5" stroke="#131C31" stroke-width="2"></line><line x1="187.8" y1="167.9" x2="190.2" y2="169.7" stroke="#131C31" stroke-width="1"></line><line x1="181.9" y1="175.2" x2="184.1" y2="177.2" stroke="#131C31" stroke-width="1"></line><line x1="175.2" y1="181.9" x2="177.2" y2="184.1" stroke="#131C31" stroke-width="1"></line><line x1="167.9" y1="187.8" x2="169.7" y2="190.2" stroke="#131C31" stroke-width="1"></line><line x1="157.5" y1="188.6" x2="161.5" y2="195.5" stroke="#131C31" stroke-width="2"></line><line x1="151.6" y1="197.2" x2="152.8" y2="200" stroke="#131C31" stroke-width="1"></line><line x1="142.8" y1="200.6" x2="143.7" y2="203.4" stroke="#131C31" stroke-width="1"></line><line x1="133.7" y1="203" x2="134.3" y2="206" stroke="#131C31" stroke-width="1"></line><line x1="124.4" y1="204.5" x2="124.7" y2="207.5" stroke="#131C31" stroke-width="1"></line><line x1="115" y1="200" x2="115" y2="208" stroke="#131C31" stroke-width="2"></line><line x1="105.6" y1="204.5" x2="105.3" y2="207.5" stroke="#131C31" stroke-width="1"></line><line x1="96.3" y1="203" x2="95.7" y2="206" stroke="#131C31" stroke-width="1"></line><line x1="87.2" y1="200.6" x2="86.3" y2="203.4" stroke="#131C31" stroke-width="1"></line><line x1="78.4" y1="197.2" x2="77.2" y2="200" stroke="#131C31" stroke-width="1"></line><line x1="72.5" y1="188.6" x2="68.5" y2="195.5" stroke="#131C31" stroke-width="2"></line><line x1="62.1" y1="187.8" x2="60.3" y2="190.2" stroke="#131C31" stroke-width="1"></line><line x1="54.8" y1="181.9" x2="52.8" y2="184.1" stroke="#131C31" stroke-width="1"></line><line x1="48.1" y1="175.2" x2="45.9" y2="177.2" stroke="#131C31" stroke-width="1"></line><line x1="42.2" y1="167.9" x2="39.8" y2="169.7" stroke="#131C31" stroke-width="1"></line><line x1="41.4" y1="157.5" x2="34.5" y2="161.5" stroke="#131C31" stroke-width="2"></line><line x1="32.8" y1="151.6" x2="30" y2="152.8" stroke="#131C31" stroke-width="1"></line><line x1="29.4" y1="142.8" x2="26.6" y2="143.7" stroke="#131C31" stroke-width="1"></line><line x1="27" y1="133.7" x2="24" y2="134.3" stroke="#131C31" stroke-width="1"></line><line x1="25.5" y1="124.4" x2="22.5" y2="124.7" stroke="#131C31" stroke-width="1"></line><line x1="30" y1="115" x2="22" y2="115" stroke="#131C31" stroke-width="2"></line><line x1="25.5" y1="105.6" x2="22.5" y2="105.3" stroke="#131C31" stroke-width="1"></line><line x1="27" y1="96.3" x2="24" y2="95.7" stroke="#131C31" stroke-width="1"></line><line x1="29.4" y1="87.2" x2="26.6" y2="86.3" stroke="#131C31" stroke-width="1"></line><line x1="32.8" y1="78.4" x2="30" y2="77.2" stroke="#131C31" stroke-width="1"></line><line x1="41.4" y1="72.5" x2="34.5" y2="68.5" stroke="#131C31" stroke-width="2"></line><line x1="42.2" y1="62.1" x2="39.8" y2="60.3" stroke="#131C31" stroke-width="1"></line><line x1="48.1" y1="54.8" x2="45.9" y2="52.8" stroke="#131C31" stroke-width="1"></line><line x1="54.8" y1="48.1" x2="52.8" y2="45.9" stroke="#131C31" stroke-width="1"></line><line x1="62.1" y1="42.2" x2="60.3" y2="39.8" stroke="#131C31" stroke-width="1"></line><line x1="72.5" y1="41.4" x2="68.5" y2="34.5" stroke="#131C31" stroke-width="2"></line><line x1="78.4" y1="32.8" x2="77.2" y2="30" stroke="#131C31" stroke-width="1"></line><line x1="87.2" y1="29.4" x2="86.3" y2="26.6" stroke="#131C31" stroke-width="1"></line><line x1="96.3" y1="27" x2="95.7" y2="24" stroke="#131C31" stroke-width="1"></line><line x1="105.6" y1="25.5" x2="105.3" y2="22.5" stroke="#131C31" stroke-width="1"></line><line x1="115" y1="115" x2="162" y2="132.1" stroke="#131C31" stroke-width="6" stroke-linecap="round"></line><line x1="115" y1="115" x2="49.2" y2="153" stroke="#131C31" stroke-width="3.5" stroke-linecap="round"></line><text x="150.5" y="58.5" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">1</text><text x="176.5" y="84.5" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">2</text><text x="186" y="120" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">3</text><text x="176.5" y="155.5" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">4</text><text x="150.5" y="181.5" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">5</text><text x="115" y="191" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">6</text><text x="79.5" y="181.5" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">7</text><text x="53.5" y="155.5" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">8</text><text x="44" y="120" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">9</text><text x="53.5" y="84.5" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">10</text><text x="79.5" y="58.5" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">11</text><text x="115" y="49" text-anchor="middle" font-size="15" font-weight="700" stroke="#fff" stroke-width="4" paint-order="stroke">12</text><circle cx="115" cy="115" r="5" fill="#131C31"></circle></svg></figure><p>Les berlangsung selama 1 jam 35 menit. Kadek selesai les pukul ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s19" value="A"><b class="l">A.</b><span>16.15</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s19" value="B"><b class="l">B.</b><span>16.43</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s19" value="C"><b class="l">C.</b><span>17.15</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s19" value="D"><b class="l">D.</b><span>18.15</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Jarum pendek berada di antara 3 dan 4, jadi jamnya masih 3. Jarum panjang di angka 8, yaitu \(8 \times 5 = 40\) menit. Karena sore hari, jam menunjukkan pukul 15.40.</p><p>15.40 + 1 jam = 16.40. Lalu 16.40 + 35 menit: 20 menit pertama sampai 17.00, sisa 15 menit, jadi <b>17.15</b>.</p><div class="why"><b>Jebakan:</b> 16.43 jika jarum panjang di angka 8 dibaca “8 menit”. 18.15 jika jarum pendek dibaca angka 4, padahal belum sampai 4. 16.15 jika hanya ditambah 35 menit dan 1 jamnya terlupa.</div></div></details>
+</article>
+
+<article class="q" id="s20" data-type="kat" data-key="Benar|Salah|Salah" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 20</span><span class="q-tag">Pilihan Ganda Kompleks – Kategori</span><span class="q-lvl">Level 3 · Penalaran</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan antar-satuan waktu (detik, menit, jam, hari, pekan, bulan, tahun)</dd><dt>Indikator</dt><dd>Menghitung lama suatu periode pada kalender dan mengubahnya ke satuan pekan dan jam.</dd><dt>Konteks</dt><dd>Keseharian — personal</dd></dl></details>
+<div class="q-body"><p>Libur kenaikan kelas dimulai hari Senin, 22 Juni dan berakhir tanggal 12 Juli. Kedua tanggal itu termasuk hari libur. Bulan Juni ada 30 hari.</p><p>Tentukan <b>Benar</b> atau <b>Salah</b> untuk setiap pernyataan berikut!</p></div>
+<div class="kat-wrap"><table class="kat"><thead><tr><th>Pernyataan</th><th>Benar</th><th>Salah</th></tr></thead><tbody>
+<tr><td><b>A.</b> Lama libur tepat 3 pekan.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s20-0" value="Benar" aria-label="A: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s20-0" value="Salah" aria-label="A: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>B.</b> Tanggal 12 Juli jatuh pada hari Senin.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s20-1" value="Benar" aria-label="B: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s20-1" value="Salah" aria-label="B: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>C.</b> Lama libur lebih dari 520 jam.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s20-2" value="Benar" aria-label="C: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s20-2" value="Salah" aria-label="C: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+</tbody></table></div><p class="hint">Skor penuh hanya jika semua baris dijawab dengan benar.</p>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A Benar; B Salah; C Salah</span><p>Hari libur di bulan Juni: tanggal 22 sampai 30, yaitu \(30 - 22 + 1 = 9\) hari. Di bulan Juli: tanggal 1 sampai 12, yaitu 12 hari. Seluruhnya 21 hari.</p><p><b>A Benar:</b> \(21\text{ hari} = 3 \times 7\text{ hari} = 3\text{ pekan}\).</p><p><b>B Salah:</b> 22 Juni hari Senin, maka hari ke-21 jatuh 20 hari kemudian. \(20 = 2 \times 7 + 6\), jadi dari Senin maju 6 hari: <b>Minggu</b>. (Mudahnya: 3 pekan yang dimulai Senin berakhir hari Minggu.)</p><p><b>C Salah:</b> \(21 \times 24\text{ jam} = 504\text{ jam}\), kurang dari 520 jam.</p><div class="why"><b>Jebakan:</b> \(30 - 22 = 8\) hari lupa menghitung tanggal 22 sendiri.</div></div></details>
+</article>
+
+<article class="q" id="s21" data-type="pg" data-key="D" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 21</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 3 · Penalaran</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait laju perubahan (kecepatan)</dd><dt>Indikator</dt><dd>Menentukan kecepatan rata-rata dengan memperhitungkan waktu berhenti.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Bus rombongan study tour berangkat dari Denpasar pukul 06.45 dan tiba di Singaraja pukul 09.15. Jarak yang ditempuh 120 km. Di tengah perjalanan bus berhenti selama 30 menit untuk istirahat.</p><p>Kecepatan rata-rata bus selama bus <b>berjalan</b> adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s21" value="A"><b class="l">A.</b><span>40 km/jam</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s21" value="B"><b class="l">B.</b><span>48 km/jam</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s21" value="C"><b class="l">C.</b><span>50 km/jam</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s21" value="D"><b class="l">D.</b><span>60 km/jam</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: D</span><p>Lama perjalanan: 06.45 sampai 09.15 = 2 jam 30 menit. Dikurangi istirahat 30 menit, bus berjalan selama 2 jam.</p><div class="q-eq">\[\text{kecepatan} = \frac{\text{jarak}}{\text{waktu}} = \frac{120\text{ km}}{2\text{ jam}} = 60\text{ km/jam}\]</div><div class="why"><b>Jebakan:</b> 48 km/jam didapat dari \(120 : 2,5\), yaitu waktu istirahat ikut dihitung. Soal menanyakan kecepatan saat bus berjalan.</div></div></details>
+</article>
+
+<article class="q" id="s22" data-type="pg" data-key="B" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 22</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar (segitiga, segiempat, dan segi banyak)</dd><dt>Indikator</dt><dd>Menghitung keliling bangun gabungan yang sebagian sisinya harus ditentukan sendiri.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Pak Wayan akan memagari sebidang tanah berbentuk seperti gambar berikut. Semua sudutnya siku-siku.</p><figure class="q-fig"><svg viewBox="0 0 350 230" width="350" height="230" style="max-width:402px" role="img" aria-label="Bidang tanah berbentuk huruf L: sisi bawah 20 m, sisi kiri 14 m, sisi atas 12 m, sisi kanan 8 m. Dua sisi pada bagian yang menjorok ke dalam tidak diberi ukuran." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><polygon points="50,30 194,30 194,102 290,102 290,198 50,198" fill="#EAF5E4" stroke="#131C31" stroke-width="2.5" stroke-linejoin="round"></polygon><text x="122" y="22" text-anchor="middle" font-size="14" font-weight="700">12 m</text><text x="42" y="119" text-anchor="end" font-size="14" font-weight="700">14 m</text><text x="170" y="220" text-anchor="middle" font-size="14" font-weight="700">20 m</text><text x="298" y="155" font-size="14" font-weight="700">8 m</text></svg></figure><p>Panjang pagar yang diperlukan untuk mengelilingi tanah tersebut adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s22" value="A"><b class="l">A.</b><span>54 m</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s22" value="B"><b class="l">B.</b><span>68 m</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s22" value="C"><b class="l">C.</b><span>76 m</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s22" value="D"><b class="l">D.</b><span>232 m</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: B</span><p>Dua sisi yang tidak diberi ukuran dapat dicari dari sisi lain:</p><p>sisi mendatar yang menjorok \(= 20 - 12 = 8\text{ m}\); sisi tegak yang menjorok \(= 14 - 8 = 6\text{ m}\).</p><p>Keliling \(= 12 + 6 + 8 + 8 + 20 + 14 = \mathbf{68\text{ m}}\).</p><div class="why"><b>Jebakan:</b> 54 m hanya menjumlahkan empat sisi yang tertulis. 232 m adalah angka luasnya (\(20 \times 14 - 8 \times 6 = 232\text{ m}^2\)), bukan keliling. Menariknya, keliling ini sama dengan keliling persegi panjang \(20\text{ m} \times 14\text{ m}\).</div></div></details>
+</article>
+
+<article class="q" id="s23" data-type="kat" data-key="Salah|Benar|Salah" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 23</span><span class="q-tag">Pilihan Ganda Kompleks – Kategori</span><span class="q-lvl">Level 3 · Penalaran</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar (segitiga, segiempat, dan segi banyak)</dd><dt>Indikator</dt><dd>Menggunakan luas persegi panjang untuk menentukan banyak ubin dan kemasan yang dibutuhkan.</dd><dt>Konteks</dt><dd>Keseharian — keluarga</dd></dl></details>
+<div class="q-body"><p>Lantai kamar Luh akan dipasang keramik persegi berukuran 50 cm × 50 cm. Keramik dijual per dus, dan setiap dus berisi 5 keramik.</p><figure class="q-fig"><svg viewBox="0 0 310 215" width="310" height="215" style="max-width:356px" role="img" aria-label="Denah lantai kamar persegi panjang 4 m kali 3 m. Di pojok kiri bawah digambar beberapa keramik persegi berukuran 50 cm kali 50 cm." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="50" y="26" width="220" height="165" fill="#fff" stroke="#131C31" stroke-width="2.5"></rect><rect x="50" y="163.5" width="27.5" height="27.5" fill="#FFF3DC" stroke="#eda100" stroke-width="1.4"></rect><rect x="50" y="136" width="27.5" height="27.5" fill="#FFF3DC" stroke="#eda100" stroke-width="1.4"></rect><rect x="77.5" y="163.5" width="27.5" height="27.5" fill="#FFF3DC" stroke="#eda100" stroke-width="1.4"></rect><rect x="77.5" y="136" width="27.5" height="27.5" fill="#FFF3DC" stroke="#eda100" stroke-width="1.4"></rect><rect x="105" y="163.5" width="27.5" height="27.5" fill="#FFF3DC" stroke="#eda100" stroke-width="1.4"></rect><rect x="105" y="136" width="27.5" height="27.5" fill="#FFF3DC" stroke="#eda100" stroke-width="1.4"></rect><text x="160" y="213" text-anchor="middle" font-size="14" font-weight="700">4 m</text><text x="278" y="113.5" font-size="14" font-weight="700">3 m</text><text x="58" y="126" font-size="12" fill="#59627A">keramik 50 cm × 50 cm</text></svg></figure><p>Tentukan <b>Benar</b> atau <b>Salah</b> untuk setiap pernyataan berikut!</p></div>
+<div class="kat-wrap"><table class="kat"><thead><tr><th>Pernyataan</th><th>Benar</th><th>Salah</th></tr></thead><tbody>
+<tr><td><b>A.</b> Keliling lantai kamar 12 m.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s23-0" value="Benar" aria-label="A: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s23-0" value="Salah" aria-label="A: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>B.</b> Keramik yang dibutuhkan untuk menutup seluruh lantai ada 48 buah.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s23-1" value="Benar" aria-label="B: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s23-1" value="Salah" aria-label="B: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>C.</b> Cukup membeli 9 dus keramik untuk menutup seluruh lantai.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s23-2" value="Benar" aria-label="C: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s23-2" value="Salah" aria-label="C: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+</tbody></table></div><p class="hint">Skor penuh hanya jika semua baris dijawab dengan benar.</p>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A Salah; B Benar; C Salah</span><p><b>A Salah:</b> keliling \(= 2 \times (4 + 3) = 14\text{ m}\). Angka 12 adalah luasnya (\(4 \times 3 = 12\text{ m}^2\)).</p><p><b>B Benar:</b> \(4\text{ m} = 400\text{ cm}\) memuat \(400 : 50 = 8\) keramik, dan \(3\text{ m} = 300\text{ cm}\) memuat \(300 : 50 = 6\) keramik. Seluruhnya \(8 \times 6 = 48\) keramik.</p><p><b>C Salah:</b> 9 dus hanya berisi 45 keramik, kurang 3. Harus membeli \(48 : 5 = 9\) sisa \(3\), jadi 10 dus.</p></div></details>
+</article>
+
+<article class="q" id="s24" data-type="pg" data-key="D" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 24</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait volume bangun ruang (kubus, balok, dan gabungannya)</dd><dt>Indikator</dt><dd>Menghitung volume bangun ruang gabungan dua balok.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Podium juara lomba di sekolah dibuat dari dua balok kayu seperti gambar berikut.</p><figure class="q-fig"><svg viewBox="0 0 390 275" width="390" height="275" style="max-width:448px" role="img" aria-label="Podium dari dua balok. Balok bawah panjang 120 cm, lebar 60 cm, tinggi 40 cm. Di atas separuh kirinya ada balok panjang 60 cm, lebar 60 cm, tinggi 40 cm." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><polygon points="70,164 298,164 349.3,127.5 121.3,127.5" fill="#FFF3DC" stroke="#131C31" stroke-width="2" stroke-linejoin="round"></polygon><polygon points="70,240 298,240 298,164 70,164" fill="#F5C77A" stroke="#131C31" stroke-width="2" stroke-linejoin="round"></polygon><polygon points="298,240 349.3,203.5 349.3,127.5 298,164" fill="#D9A04A" stroke="#131C31" stroke-width="2" stroke-linejoin="round"></polygon><polygon points="70,88 184,88 235.3,51.5 121.3,51.5" fill="#FFF3DC" stroke="#131C31" stroke-width="2" stroke-linejoin="round"></polygon><polygon points="70,164 184,164 184,88 70,88" fill="#F5C77A" stroke="#131C31" stroke-width="2" stroke-linejoin="round"></polygon><polygon points="184,164 235.3,127.5 235.3,51.5 184,88" fill="#D9A04A" stroke="#131C31" stroke-width="2" stroke-linejoin="round"></polygon><text x="184" y="262" text-anchor="middle" font-size="13" font-weight="700">120 cm</text><text x="333.6" y="229.8" font-size="13" font-weight="700">60 cm</text><text x="64" y="207" text-anchor="end" font-size="13" font-weight="700">40 cm</text><text x="64" y="131" text-anchor="end" font-size="13" font-weight="700">40 cm</text><text x="127" y="110" text-anchor="middle" font-size="13" font-weight="700">60 cm</text></svg></figure><p>Volume podium tersebut adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s24" value="A"><b class="l">A.</b><span>144.000 cm³</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s24" value="B"><b class="l">B.</b><span>288.000 cm³</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s24" value="C"><b class="l">C.</b><span>576.000 cm³</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s24" value="D"><b class="l">D.</b><span>432.000 cm³</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: D</span><p>Balok bawah: \(120 \times 60 \times 40 = 288.000\text{ cm}^3\).</p><p>Balok atas: \(60 \times 60 \times 40 = 144.000\text{ cm}^3\).</p><p>Volume podium: \(288.000 + 144.000 = \mathbf{432.000\text{ cm}^3}\).</p><div class="why"><b>Jebakan:</b> 576.000 cm³ adalah volume balok utuh \(120 \times 60 \times 80\), seolah-olah bagian kanan atas juga terisi. 288.000 dan 144.000 adalah volume satu balok saja.</div></div></details>
+</article>
+
+<article class="q" id="s25" data-type="pg" data-key="A" data-el="Geometri dan Pengukuran">
+<span class="q-mark"></span><span class="q-num">Soal 25</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 1 · Pengetahuan &amp; Pemahaman</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Geometri dan Pengukuran</dd><dt>Subelemen</dt><dd>Pengukuran</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait besar sudut</dd><dt>Indikator</dt><dd>Membaca besar sudut menggunakan busur derajat dengan skala yang tepat.</dd><dt>Konteks</dt><dd>Matematika</dd></dl></details>
+<div class="q-body"><p>Sudut AOB diukur menggunakan busur derajat seperti gambar berikut.</p><figure class="q-fig"><svg viewBox="0 0 420 240" width="420" height="240" style="max-width:483px" role="img" aria-label="Busur derajat dengan dua skala: skala dalam dimulai dari 0 di kanan, skala luar dimulai dari 0 di kiri. Sinar OA berimpit dengan garis 0 di kanan, sinar OB melewati angka 125 pada skala dalam dan 55 pada skala luar." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><path d="M35,215 A170,170 0 0 1 375,215 z" fill="#EEF4FF" fill-opacity="0.85" stroke="#131C31" stroke-width="2"></path><path d="M150,215 A55,55 0 0 1 260,215" fill="none" stroke="#E3DCCD" stroke-width="1.5"></path><line x1="375" y1="215" x2="361" y2="215" stroke="#131C31" stroke-width="1.4"></line><line x1="374.4" y1="200.2" x2="367.4" y2="200.8" stroke="#131C31" stroke-width="1"></line><line x1="372.4" y1="185.5" x2="358.6" y2="187.9" stroke="#131C31" stroke-width="1.4"></line><text x="347.8" y="193.8" text-anchor="middle" font-size="10.5">170</text><text x="326.1" y="197.6" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">10</text><line x1="369.2" y1="171" x2="362.4" y2="172.8" stroke="#131C31" stroke-width="1"></line><line x1="364.7" y1="156.9" x2="351.6" y2="161.6" stroke="#131C31" stroke-width="1.4"></line><text x="341.3" y="169.4" text-anchor="middle" font-size="10.5">160</text><text x="320.6" y="176.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">20</text><line x1="359.1" y1="143.2" x2="352.7" y2="146.1" stroke="#131C31" stroke-width="1"></line><line x1="352.2" y1="130" x2="340.1" y2="137" stroke="#131C31" stroke-width="1.4"></line><text x="330.6" y="146.5" text-anchor="middle" font-size="10.5">150</text><text x="311.5" y="157.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">30</text><line x1="344.3" y1="117.5" x2="338.5" y2="121.5" stroke="#131C31" stroke-width="1"></line><line x1="335.2" y1="105.7" x2="324.5" y2="114.7" stroke="#131C31" stroke-width="1.4"></line><text x="316.1" y="125.8" text-anchor="middle" font-size="10.5">140</text><text x="299.2" y="139.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">40</text><line x1="325.2" y1="94.8" x2="320.3" y2="99.7" stroke="#131C31" stroke-width="1"></line><line x1="314.3" y1="84.8" x2="305.3" y2="95.5" stroke="#131C31" stroke-width="1.4"></line><text x="298.2" y="107.9" text-anchor="middle" font-size="10.5">130</text><text x="284.1" y="124.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">50</text><line x1="302.5" y1="75.7" x2="298.5" y2="81.5" stroke="#131C31" stroke-width="1"></line><line x1="290" y1="67.8" x2="283" y2="79.9" stroke="#131C31" stroke-width="1.4"></line><text x="277.5" y="93.4" text-anchor="middle" font-size="10.5">120</text><text x="266.5" y="112.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">60</text><line x1="276.8" y1="60.9" x2="273.9" y2="67.3" stroke="#131C31" stroke-width="1"></line><line x1="263.1" y1="55.3" x2="258.4" y2="68.4" stroke="#131C31" stroke-width="1.4"></line><text x="254.6" y="82.7" text-anchor="middle" font-size="10.5">110</text><text x="247.1" y="103.4" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">70</text><line x1="249" y1="50.8" x2="247.2" y2="57.6" stroke="#131C31" stroke-width="1"></line><line x1="234.5" y1="47.6" x2="232.1" y2="61.4" stroke="#131C31" stroke-width="1.4"></line><text x="230.2" y="76.2" text-anchor="middle" font-size="10.5">100</text><text x="226.4" y="97.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">80</text><line x1="219.8" y1="45.6" x2="219.2" y2="52.6" stroke="#131C31" stroke-width="1"></line><line x1="205" y1="45" x2="205" y2="59" stroke="#131C31" stroke-width="1.4"></line><text x="205" y="74" text-anchor="middle" font-size="10.5">90</text><text x="205" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">90</text><line x1="190.2" y1="45.6" x2="190.8" y2="52.6" stroke="#131C31" stroke-width="1"></line><line x1="175.5" y1="47.6" x2="177.9" y2="61.4" stroke="#131C31" stroke-width="1.4"></line><text x="179.8" y="76.2" text-anchor="middle" font-size="10.5">80</text><text x="183.6" y="97.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">100</text><line x1="161" y1="50.8" x2="162.8" y2="57.6" stroke="#131C31" stroke-width="1"></line><line x1="146.9" y1="55.3" x2="151.6" y2="68.4" stroke="#131C31" stroke-width="1.4"></line><text x="155.4" y="82.7" text-anchor="middle" font-size="10.5">70</text><text x="162.9" y="103.4" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">110</text><line x1="133.2" y1="60.9" x2="136.1" y2="67.3" stroke="#131C31" stroke-width="1"></line><line x1="120" y1="67.8" x2="127" y2="79.9" stroke="#131C31" stroke-width="1.4"></line><text x="132.5" y="93.4" text-anchor="middle" font-size="10.5">60</text><text x="143.5" y="112.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">120</text><line x1="107.5" y1="75.7" x2="111.5" y2="81.5" stroke="#131C31" stroke-width="1"></line><line x1="95.7" y1="84.8" x2="104.7" y2="95.5" stroke="#131C31" stroke-width="1.4"></line><text x="111.8" y="107.9" text-anchor="middle" font-size="10.5">50</text><text x="125.9" y="124.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">130</text><line x1="84.8" y1="94.8" x2="89.7" y2="99.7" stroke="#131C31" stroke-width="1"></line><line x1="74.8" y1="105.7" x2="85.5" y2="114.7" stroke="#131C31" stroke-width="1.4"></line><text x="93.9" y="125.8" text-anchor="middle" font-size="10.5">40</text><text x="110.8" y="139.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">140</text><line x1="65.7" y1="117.5" x2="71.5" y2="121.5" stroke="#131C31" stroke-width="1"></line><line x1="57.8" y1="130" x2="69.9" y2="137" stroke="#131C31" stroke-width="1.4"></line><text x="79.4" y="146.5" text-anchor="middle" font-size="10.5">30</text><text x="98.5" y="157.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">150</text><line x1="50.9" y1="143.2" x2="57.3" y2="146.1" stroke="#131C31" stroke-width="1"></line><line x1="45.3" y1="156.9" x2="58.4" y2="161.6" stroke="#131C31" stroke-width="1.4"></line><text x="68.7" y="169.4" text-anchor="middle" font-size="10.5">20</text><text x="89.4" y="176.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">160</text><line x1="40.8" y1="171" x2="47.6" y2="172.8" stroke="#131C31" stroke-width="1"></line><line x1="37.6" y1="185.5" x2="51.4" y2="187.9" stroke="#131C31" stroke-width="1.4"></line><text x="62.2" y="193.8" text-anchor="middle" font-size="10.5">10</text><text x="83.9" y="197.6" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a78d6">170</text><line x1="35.6" y1="200.2" x2="42.6" y2="200.8" stroke="#131C31" stroke-width="1"></line><line x1="35" y1="215" x2="49" y2="215" stroke="#131C31" stroke-width="1.4"></line><line x1="205" y1="215" x2="400" y2="215" stroke="#131C31" stroke-width="2.6"></line><line x1="205" y1="215" x2="90.3" y2="51.2" stroke="#131C31" stroke-width="2.6"></line><circle cx="205" cy="215" r="4" fill="#131C31"></circle><text x="205" y="235" text-anchor="middle" font-size="15" font-weight="700">O</text><text x="405" y="207" text-anchor="middle" font-size="15" font-weight="700">A</text><text x="78.8" y="46.3" text-anchor="middle" font-size="15" font-weight="700">B</text></svg></figure><p>Besar sudut AOB adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s25" value="A"><b class="l">A.</b><span>125°</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s25" value="B"><b class="l">B.</b><span>55°</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s25" value="C"><b class="l">C.</b><span>115°</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s25" value="D"><b class="l">D.</b><span>135°</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A</span><p>Sinar OA berimpit dengan angka 0 di sebelah kanan, jadi gunakan skala yang dimulai dari 0 di kanan (skala dalam, angka biru). Sinar OB melewati angka 125 pada skala itu. Sudut AOB juga jelas lebih besar dari sudut siku-siku (sudut tumpul).</p><div class="why"><b>Jebakan:</b> 55° adalah bacaan skala luar, yang dimulai dari 0 di kiri. Sudut tumpul tidak mungkin 55°.</div></div></details>
+</article>
+
+<section class="wacana" id="w-w1"><span class="wacana-tag">Stimulus 1 · Soal 26–27</span><div class="wacana-body"><h3>KEBUN SAYUR SEKOLAH</h3><p>Murid-murid SD Taman Sari merawat kebun sayur di belakang sekolah. Setiap bulan hasil panennya ditimbang dan dicatat dalam diagram batang berikut.</p><figure class="q-fig"><svg viewBox="0 0 440 300" width="440" height="300" style="max-width:506px" role="img" aria-label="Diagram batang hasil panen sayur (kg): Januari 12, Februari 18, Maret 15, April 24, Mei 21." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><line x1="44" y1="260" x2="428" y2="260" stroke="#E3DCCD" stroke-width="1"></line><text x="38" y="264" text-anchor="end" font-size="12">0</text><line x1="44" y1="234.9" x2="428" y2="234.9" stroke="#E3DCCD" stroke-width="1"></line><text x="38" y="238.9" text-anchor="end" font-size="12">3</text><line x1="44" y1="209.8" x2="428" y2="209.8" stroke="#E3DCCD" stroke-width="1"></line><text x="38" y="213.8" text-anchor="end" font-size="12">6</text><line x1="44" y1="184.7" x2="428" y2="184.7" stroke="#E3DCCD" stroke-width="1"></line><text x="38" y="188.7" text-anchor="end" font-size="12">9</text><line x1="44" y1="159.6" x2="428" y2="159.6" stroke="#E3DCCD" stroke-width="1"></line><text x="38" y="163.6" text-anchor="end" font-size="12">12</text><line x1="44" y1="134.4" x2="428" y2="134.4" stroke="#E3DCCD" stroke-width="1"></line><text x="38" y="138.4" text-anchor="end" font-size="12">15</text><line x1="44" y1="109.3" x2="428" y2="109.3" stroke="#E3DCCD" stroke-width="1"></line><text x="38" y="113.3" text-anchor="end" font-size="12">18</text><line x1="44" y1="84.2" x2="428" y2="84.2" stroke="#E3DCCD" stroke-width="1"></line><text x="38" y="88.2" text-anchor="end" font-size="12">21</text><line x1="44" y1="59.1" x2="428" y2="59.1" stroke="#E3DCCD" stroke-width="1"></line><text x="38" y="63.1" text-anchor="end" font-size="12">24</text><line x1="44" y1="34" x2="428" y2="34" stroke="#E3DCCD" stroke-width="1"></line><text x="38" y="38" text-anchor="end" font-size="12">27</text><rect x="60.9" y="159.6" width="43" height="100.4" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="82.4" y="278" text-anchor="middle" font-size="12" font-weight="600">Jan</text><rect x="137.7" y="109.3" width="43" height="150.7" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="159.2" y="278" text-anchor="middle" font-size="12" font-weight="600">Feb</text><rect x="214.5" y="134.4" width="43" height="125.6" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="236" y="278" text-anchor="middle" font-size="12" font-weight="600">Mar</text><rect x="291.3" y="59.1" width="43" height="200.9" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="312.8" y="278" text-anchor="middle" font-size="12" font-weight="600">Apr</text><rect x="368.1" y="84.2" width="43" height="175.8" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="389.6" y="278" text-anchor="middle" font-size="12" font-weight="600">Mei</text><line x1="44" y1="260" x2="428" y2="260" stroke="#131C31" stroke-width="2"></line><line x1="44" y1="28" x2="44" y2="260" stroke="#131C31" stroke-width="2"></line><text x="220" y="20" text-anchor="middle" font-size="14" font-weight="700">Hasil Panen Sayur Kebun Sekolah</text><text x="40" y="22" font-size="11" font-weight="700" fill="#59627A">Berat (kg)</text></svg></figure></div></section>
+
+<article class="q" id="s26" data-type="pg" data-key="C" data-el="Data">
+<span class="q-mark"></span><span class="q-num">Soal 26</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 1 · Pengetahuan &amp; Pemahaman</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Data</dd><dt>Subelemen</dt><dd>Penyajian dan Penggunaan Data</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pengambilan informasi dan penggunaan data</dd><dt>Indikator</dt><dd>Membaca diagram batang untuk menentukan kenaikan terbesar antarbulan.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p class="wacana-ref">Gunakan <a href="#w-w1">Stimulus 1</a>.</p><p>Kenaikan hasil panen <b>terbesar</b> dibandingkan bulan sebelumnya terjadi pada bulan ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s26" value="A"><b class="l">A.</b><span>Februari</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s26" value="B"><b class="l">B.</b><span>Maret</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s26" value="C"><b class="l">C.</b><span>April</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s26" value="D"><b class="l">D.</b><span>Mei</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: C</span><p>Hasil panen: Januari 12 kg, Februari 18 kg, Maret 15 kg, April 24 kg, Mei 21 kg.</p><p>Perubahan: Februari +6, Maret −3, April +9, Mei −3. Kenaikan terbesar pada <b>April</b> (9 kg).</p><div class="why"><b>Jebakan:</b> April juga bulan dengan panen tertinggi, tetapi yang ditanyakan adalah kenaikannya. Maret dan Mei justru turun.</div></div></details>
+</article>
+
+<article class="q" id="s27" data-type="kat" data-key="Salah|Salah|Benar" data-el="Data">
+<span class="q-mark"></span><span class="q-num">Soal 27</span><span class="q-tag">Pilihan Ganda Kompleks – Kategori</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Data</dd><dt>Subelemen</dt><dd>Penyajian dan Penggunaan Data</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pengambilan informasi dan penggunaan data</dd><dt>Indikator</dt><dd>Mengolah data diagram batang: jumlah, selisih dan rata-rata.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p class="wacana-ref">Gunakan <a href="#w-w1">Stimulus 1</a>.</p><p>Tentukan <b>Benar</b> atau <b>Salah</b> untuk setiap pernyataan tentang hasil panen bulan Januari sampai Mei!</p></div>
+<div class="kat-wrap"><table class="kat"><thead><tr><th>Pernyataan</th><th>Benar</th><th>Salah</th></tr></thead><tbody>
+<tr><td><b>A.</b> Hasil panen seluruhnya 85 kg.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s27-0" value="Benar" aria-label="A: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s27-0" value="Salah" aria-label="A: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>B.</b> Selisih hasil panen terbanyak dan tersedikit adalah 10 kg.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s27-1" value="Benar" aria-label="B: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s27-1" value="Salah" aria-label="B: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+<tr><td><b>C.</b> Rata-rata hasil panen setiap bulan 18 kg.</td>
+<td class="c" data-v="Benar"><label><input type="radio" name="s27-2" value="Benar" aria-label="C: Benar"><span class="k">Kunci</span></label></td>
+<td class="c" data-v="Salah"><label><input type="radio" name="s27-2" value="Salah" aria-label="C: Salah"><span class="k">Kunci</span></label></td>
+</tr>
+</tbody></table></div><p class="hint">Skor penuh hanya jika semua baris dijawab dengan benar.</p>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A Salah; B Salah; C Benar</span><p><b>A Salah:</b> \(12 + 18 + 15 + 24 + 21 = 90\text{ kg}\).</p><p><b>B Salah:</b> terbanyak 24 kg (April), tersedikit 12 kg (Januari), selisihnya 12 kg.</p><p><b>C Benar:</b> rata-rata \(= 90 : 5 = 18\text{ kg}\).</p></div></details>
+</article>
+
+<section class="wacana" id="w-w2"><span class="wacana-tag">Stimulus 2 · Soal 28–29</span><div class="wacana-body"><h3>BANK SAMPAH SEKOLAH</h3><p>Dalam gerakan “Sekolah Bebas Plastik”, murid kelas 4, 5 dan 6 mengumpulkan sampah plastik selama sebulan. Hasilnya disajikan dalam piktogram berikut.</p><figure class="q-fig"><svg viewBox="0 0 440 222" width="440" height="222" style="max-width:506px" role="img" aria-label="Piktogram sampah plastik, satu gambar karung sama dengan 4 kg. Kelas 4: tiga setengah karung. Kelas 5: lima karung. Kelas 6: empat setengah karung." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><rect x="4" y="4" width="432" height="214" fill="#fff" stroke="#131C31" stroke-width="2" rx="6"></rect><text x="220" y="28" text-anchor="middle" font-size="14" font-weight="700">Sampah Plastik yang Dikumpulkan</text><line x1="100" y1="40" x2="100" y2="172" stroke="#E3DCCD" stroke-width="1.5"></line><text x="90" y="70" text-anchor="end" font-size="13" font-weight="700">Kelas 4</text><path d="M116,54 Q112,78 118,82 L138,82 Q144,78 140,54 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M120,54 L123,46 L128,51 L133,46 L136,54" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="119" y1="55" x2="137" y2="55" stroke="#131C31" stroke-width="2"></line><path d="M158,54 Q154,78 160,82 L180,82 Q186,78 182,54 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M162,54 L165,46 L170,51 L175,46 L178,54" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="161" y1="55" x2="179" y2="55" stroke="#131C31" stroke-width="2"></line><path d="M200,54 Q196,78 202,82 L222,82 Q228,78 224,54 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M204,54 L207,46 L212,51 L217,46 L220,54" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="203" y1="55" x2="221" y2="55" stroke="#131C31" stroke-width="2"></line><clipPath id="w2h0"><rect x="236" y="44" width="18" height="42"></rect></clippath><g clip-path="url(#w2h0)"><path d="M242,54 Q238,78 244,82 L264,82 Q270,78 266,54 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M246,54 L249,46 L254,51 L259,46 L262,54" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="245" y1="55" x2="263" y2="55" stroke="#131C31" stroke-width="2"></line></g><line x1="12" y1="86" x2="428" y2="86" stroke="#F0EBDF" stroke-width="1"></line><text x="90" y="114" text-anchor="end" font-size="13" font-weight="700">Kelas 5</text><path d="M116,98 Q112,122 118,126 L138,126 Q144,122 140,98 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M120,98 L123,90 L128,95 L133,90 L136,98" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="119" y1="99" x2="137" y2="99" stroke="#131C31" stroke-width="2"></line><path d="M158,98 Q154,122 160,126 L180,126 Q186,122 182,98 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M162,98 L165,90 L170,95 L175,90 L178,98" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="161" y1="99" x2="179" y2="99" stroke="#131C31" stroke-width="2"></line><path d="M200,98 Q196,122 202,126 L222,126 Q228,122 224,98 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M204,98 L207,90 L212,95 L217,90 L220,98" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="203" y1="99" x2="221" y2="99" stroke="#131C31" stroke-width="2"></line><path d="M242,98 Q238,122 244,126 L264,126 Q270,122 266,98 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M246,98 L249,90 L254,95 L259,90 L262,98" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="245" y1="99" x2="263" y2="99" stroke="#131C31" stroke-width="2"></line><path d="M284,98 Q280,122 286,126 L306,126 Q312,122 308,98 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M288,98 L291,90 L296,95 L301,90 L304,98" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="287" y1="99" x2="305" y2="99" stroke="#131C31" stroke-width="2"></line><line x1="12" y1="130" x2="428" y2="130" stroke="#F0EBDF" stroke-width="1"></line><text x="90" y="158" text-anchor="end" font-size="13" font-weight="700">Kelas 6</text><path d="M116,142 Q112,166 118,170 L138,170 Q144,166 140,142 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M120,142 L123,134 L128,139 L133,134 L136,142" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="119" y1="143" x2="137" y2="143" stroke="#131C31" stroke-width="2"></line><path d="M158,142 Q154,166 160,170 L180,170 Q186,166 182,142 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M162,142 L165,134 L170,139 L175,134 L178,142" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="161" y1="143" x2="179" y2="143" stroke="#131C31" stroke-width="2"></line><path d="M200,142 Q196,166 202,170 L222,170 Q228,166 224,142 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M204,142 L207,134 L212,139 L217,134 L220,142" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="203" y1="143" x2="221" y2="143" stroke="#131C31" stroke-width="2"></line><path d="M242,142 Q238,166 244,170 L264,170 Q270,166 266,142 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M246,142 L249,134 L254,139 L259,134 L262,142" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="245" y1="143" x2="263" y2="143" stroke="#131C31" stroke-width="2"></line><clipPath id="w2h2"><rect x="278" y="132" width="18" height="42"></rect></clippath><g clip-path="url(#w2h2)"><path d="M284,142 Q280,166 286,170 L306,170 Q312,166 308,142 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M288,142 L291,134 L296,139 L301,134 L304,142" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="287" y1="143" x2="305" y2="143" stroke="#131C31" stroke-width="2"></line></g><line x1="12" y1="178" x2="428" y2="178" stroke="#E3DCCD" stroke-width="1.5"></line><path d="M154,190 Q150,214 156,218 L176,218 Q182,214 178,190 z" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><path d="M158,190 L161,182 L166,187 L171,182 L174,190" fill="#1baf7a" stroke="#131C31" stroke-width="1.6"></path><line x1="157" y1="191" x2="175" y2="191" stroke="#131C31" stroke-width="2"></line><text x="190" y="205" font-size="13" font-weight="700">= 4 kg sampah plastik</text></svg></figure></div></section>
+
+<article class="q" id="s28" data-type="pg" data-key="D" data-el="Data">
+<span class="q-mark"></span><span class="q-num">Soal 28</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Data</dd><dt>Subelemen</dt><dd>Penyajian dan Penggunaan Data</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait penyajian data (gambar, piktogram, diagram batang, dan tabel frekuensi)</dd><dt>Indikator</dt><dd>Membaca piktogram yang memuat setengah lambang.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p class="wacana-ref">Gunakan <a href="#w-w2">Stimulus 2</a>.</p><p>Berat seluruh sampah plastik yang dikumpulkan murid kelas 4, 5 dan 6 adalah ....</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s28" value="A"><b class="l">A.</b><span>13 kg</span></label>
+<label class="opt" data-l="B"><input type="radio" name="s28" value="B"><b class="l">B.</b><span>26 kg</span></label>
+<label class="opt" data-l="C"><input type="radio" name="s28" value="C"><b class="l">C.</b><span>48 kg</span></label>
+<label class="opt" data-l="D"><input type="radio" name="s28" value="D"><b class="l">D.</b><span>52 kg</span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: D</span><p>Setiap gambar karung = 4 kg, sehingga setengah karung = 2 kg.</p><p>Kelas 4: \(3 \times 4 + 2 = 14\text{ kg}\). Kelas 5: \(5 \times 4 = 20\text{ kg}\). Kelas 6: \(4 \times 4 + 2 = 18\text{ kg}\).</p><p>Seluruhnya: \(14 + 20 + 18 = \mathbf{52\text{ kg}}\).</p><div class="why"><b>Jebakan:</b> 13 adalah banyaknya gambar karung, bukan kilogram. 48 kg muncul jika dua setengah karung tidak dihitung.</div></div></details>
+</article>
+
+<article class="q" id="s29" data-type="mcma" data-key="A,B,C" data-el="Data">
+<span class="q-mark"></span><span class="q-num">Soal 29</span><span class="q-tag">Pilihan Ganda Kompleks – MCMA</span><span class="q-lvl">Level 3 · Penalaran</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Data</dd><dt>Subelemen</dt><dd>Penyajian dan Penggunaan Data</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pengambilan informasi dan penggunaan data</dd><dt>Indikator</dt><dd>Menggunakan data piktogram untuk membandingkan dan menghitung hasil penjualan.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p class="wacana-ref">Gunakan <a href="#w-w2">Stimulus 2</a>.</p><p>Bank sampah membeli sampah plastik dengan harga Rp2.500,00 per kg.</p><p>Pilihlah pernyataan yang benar! <em>Jawaban benar lebih dari satu.</em></p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="checkbox" name="s29" value="A"><b class="l">A.</b><span>Kelas 5 mengumpulkan sampah plastik paling banyak.</span></label>
+<label class="opt" data-l="B"><input type="checkbox" name="s29" value="B"><b class="l">B.</b><span>Uang yang diterima kelas 6 dari penjualan sampahnya adalah Rp45.000,00.</span></label>
+<label class="opt" data-l="C"><input type="checkbox" name="s29" value="C"><b class="l">C.</b><span>Agar sama dengan kelas 5, piktogram kelas 4 perlu ditambah satu setengah gambar karung.</span></label>
+</div>
+<p class="hint">Skor penuh hanya jika semua pilihan benar dicentang dan tidak ada pilihan salah yang dicentang.</p>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A, B, C</span><p>Dari piktogram: kelas 4 = 14 kg, kelas 5 = 20 kg, kelas 6 = 18 kg.</p><p><b>A benar:</b> 20 kg adalah yang terbanyak.</p><p><b>B benar:</b> \(18 \times \text{Rp2.500,00} = \text{Rp45.000,00}\).</p><p><b>C benar:</b> selisih kelas 5 dan kelas 4 adalah \(20 - 14 = 6\text{ kg}\). Satu gambar = 4 kg dan setengah gambar = 2 kg, jadi 6 kg = satu setengah gambar.</p><div class="tip"><b>Catatan:</b> ketiga pernyataan benar. Pada soal “jawaban benar lebih dari satu”, semua pilihan boleh saja benar. Periksa setiap pernyataan sendiri-sendiri.</div></div></details>
+</article>
+
+<article class="q" id="s30" data-type="pg" data-key="A" data-el="Data">
+<span class="q-mark"></span><span class="q-num">Soal 30</span><span class="q-tag">Pilihan Ganda</span><span class="q-lvl">Level 2 · Aplikasi</span>
+<details class="hi"><summary>Hierarki Indikator</summary><dl class="hi-grid"><dt>Elemen</dt><dd>Data</dd><dt>Subelemen</dt><dd>Penyajian dan Penggunaan Data</dd><dt>Kompetensi</dt><dd>Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait penyajian data (gambar, piktogram, diagram batang, dan tabel frekuensi)</dd><dt>Indikator</dt><dd>Menyajikan data dari tabel frekuensi ke dalam diagram batang.</dd><dt>Konteks</dt><dd>Keseharian — lingkungan sekitar</dd></dl></details>
+<div class="q-body"><p>Bu Guru mendata hobi murid kelas 5 dan menuliskannya dalam tabel berikut.</p><div class="q-table-wrap"><table class="q-table"><caption>Hobi Murid Kelas 5</caption><thead><tr><th>Hobi</th><th>Banyak murid</th></tr></thead><tbody><tr><th>Menari</th><td>8</td></tr><tr><th>Sepak bola</th><td>12</td></tr><tr><th>Melukis</th><td>5</td></tr><tr><th>Membaca</th><td>9</td></tr></tbody></table></div><p>Diagram batang yang sesuai dengan tabel tersebut adalah .... (Bola = sepak bola)</p></div>
+<div class="opts">
+<label class="opt" data-l="A"><input type="radio" name="s30" value="A"><b class="l">A.</b><span><span class="opt-fig"><svg viewBox="0 0 210 170" width="210" height="170" style="max-width:230px" role="img" aria-label="Diagram batang: Menari 8, Sepak bola 12, Melukis 5, Membaca 9." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><line x1="30" y1="140" x2="198" y2="140" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="129.5" x2="198" y2="129.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="119" x2="198" y2="119" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="108.5" x2="198" y2="108.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="98" x2="198" y2="98" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="87.5" x2="198" y2="87.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="77" x2="198" y2="77" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="66.5" x2="198" y2="66.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="56" x2="198" y2="56" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="45.5" x2="198" y2="45.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="35" x2="198" y2="35" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="24.5" x2="198" y2="24.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="14" x2="198" y2="14" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="140" x2="198" y2="140" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="144" text-anchor="end" font-size="10">0</text><line x1="30" y1="119" x2="198" y2="119" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="123" text-anchor="end" font-size="10">2</text><line x1="30" y1="98" x2="198" y2="98" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="102" text-anchor="end" font-size="10">4</text><line x1="30" y1="77" x2="198" y2="77" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="81" text-anchor="end" font-size="10">6</text><line x1="30" y1="56" x2="198" y2="56" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="60" text-anchor="end" font-size="10">8</text><line x1="30" y1="35" x2="198" y2="35" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="39" text-anchor="end" font-size="10">10</text><line x1="30" y1="14" x2="198" y2="14" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="18" text-anchor="end" font-size="10">12</text><rect x="39.2" y="56" width="23.5" height="84" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="51" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Menari</text><rect x="81.2" y="14" width="23.5" height="126" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="93" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Bola</text><rect x="123.2" y="87.5" width="23.5" height="52.5" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="135" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Melukis</text><rect x="165.2" y="45.5" width="23.5" height="94.5" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="177" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Membaca</text><line x1="30" y1="140" x2="198" y2="140" stroke="#131C31" stroke-width="2"></line><line x1="30" y1="8" x2="30" y2="140" stroke="#131C31" stroke-width="2"></line></svg></span></span></label>
+<label class="opt" data-l="B"><input type="radio" name="s30" value="B"><b class="l">B.</b><span><span class="opt-fig"><svg viewBox="0 0 210 170" width="210" height="170" style="max-width:230px" role="img" aria-label="Diagram batang: Menari 9, Sepak bola 12, Melukis 5, Membaca 8." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><line x1="30" y1="140" x2="198" y2="140" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="129.5" x2="198" y2="129.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="119" x2="198" y2="119" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="108.5" x2="198" y2="108.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="98" x2="198" y2="98" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="87.5" x2="198" y2="87.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="77" x2="198" y2="77" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="66.5" x2="198" y2="66.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="56" x2="198" y2="56" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="45.5" x2="198" y2="45.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="35" x2="198" y2="35" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="24.5" x2="198" y2="24.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="14" x2="198" y2="14" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="140" x2="198" y2="140" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="144" text-anchor="end" font-size="10">0</text><line x1="30" y1="119" x2="198" y2="119" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="123" text-anchor="end" font-size="10">2</text><line x1="30" y1="98" x2="198" y2="98" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="102" text-anchor="end" font-size="10">4</text><line x1="30" y1="77" x2="198" y2="77" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="81" text-anchor="end" font-size="10">6</text><line x1="30" y1="56" x2="198" y2="56" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="60" text-anchor="end" font-size="10">8</text><line x1="30" y1="35" x2="198" y2="35" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="39" text-anchor="end" font-size="10">10</text><line x1="30" y1="14" x2="198" y2="14" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="18" text-anchor="end" font-size="10">12</text><rect x="39.2" y="45.5" width="23.5" height="94.5" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="51" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Menari</text><rect x="81.2" y="14" width="23.5" height="126" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="93" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Bola</text><rect x="123.2" y="87.5" width="23.5" height="52.5" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="135" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Melukis</text><rect x="165.2" y="56" width="23.5" height="84" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="177" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Membaca</text><line x1="30" y1="140" x2="198" y2="140" stroke="#131C31" stroke-width="2"></line><line x1="30" y1="8" x2="30" y2="140" stroke="#131C31" stroke-width="2"></line></svg></span></span></label>
+<label class="opt" data-l="C"><input type="radio" name="s30" value="C"><b class="l">C.</b><span><span class="opt-fig"><svg viewBox="0 0 210 170" width="210" height="170" style="max-width:230px" role="img" aria-label="Diagram batang: Menari 8, Sepak bola 12, Melukis 6, Membaca 9." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><line x1="30" y1="140" x2="198" y2="140" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="129.5" x2="198" y2="129.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="119" x2="198" y2="119" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="108.5" x2="198" y2="108.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="98" x2="198" y2="98" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="87.5" x2="198" y2="87.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="77" x2="198" y2="77" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="66.5" x2="198" y2="66.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="56" x2="198" y2="56" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="45.5" x2="198" y2="45.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="35" x2="198" y2="35" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="24.5" x2="198" y2="24.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="14" x2="198" y2="14" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="140" x2="198" y2="140" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="144" text-anchor="end" font-size="10">0</text><line x1="30" y1="119" x2="198" y2="119" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="123" text-anchor="end" font-size="10">2</text><line x1="30" y1="98" x2="198" y2="98" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="102" text-anchor="end" font-size="10">4</text><line x1="30" y1="77" x2="198" y2="77" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="81" text-anchor="end" font-size="10">6</text><line x1="30" y1="56" x2="198" y2="56" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="60" text-anchor="end" font-size="10">8</text><line x1="30" y1="35" x2="198" y2="35" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="39" text-anchor="end" font-size="10">10</text><line x1="30" y1="14" x2="198" y2="14" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="18" text-anchor="end" font-size="10">12</text><rect x="39.2" y="56" width="23.5" height="84" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="51" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Menari</text><rect x="81.2" y="14" width="23.5" height="126" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="93" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Bola</text><rect x="123.2" y="77" width="23.5" height="63" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="135" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Melukis</text><rect x="165.2" y="45.5" width="23.5" height="94.5" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="177" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Membaca</text><line x1="30" y1="140" x2="198" y2="140" stroke="#131C31" stroke-width="2"></line><line x1="30" y1="8" x2="30" y2="140" stroke="#131C31" stroke-width="2"></line></svg></span></span></label>
+<label class="opt" data-l="D"><input type="radio" name="s30" value="D"><b class="l">D.</b><span><span class="opt-fig"><svg viewBox="0 0 210 170" width="210" height="170" style="max-width:230px" role="img" aria-label="Diagram batang: Menari 8, Sepak bola 10, Melukis 5, Membaca 9." font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#131C31"><line x1="30" y1="140" x2="198" y2="140" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="129.5" x2="198" y2="129.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="119" x2="198" y2="119" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="108.5" x2="198" y2="108.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="98" x2="198" y2="98" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="87.5" x2="198" y2="87.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="77" x2="198" y2="77" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="66.5" x2="198" y2="66.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="56" x2="198" y2="56" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="45.5" x2="198" y2="45.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="35" x2="198" y2="35" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="24.5" x2="198" y2="24.5" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="14" x2="198" y2="14" stroke="#F0EBDF" stroke-width="1"></line><line x1="30" y1="140" x2="198" y2="140" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="144" text-anchor="end" font-size="10">0</text><line x1="30" y1="119" x2="198" y2="119" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="123" text-anchor="end" font-size="10">2</text><line x1="30" y1="98" x2="198" y2="98" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="102" text-anchor="end" font-size="10">4</text><line x1="30" y1="77" x2="198" y2="77" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="81" text-anchor="end" font-size="10">6</text><line x1="30" y1="56" x2="198" y2="56" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="60" text-anchor="end" font-size="10">8</text><line x1="30" y1="35" x2="198" y2="35" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="39" text-anchor="end" font-size="10">10</text><line x1="30" y1="14" x2="198" y2="14" stroke="#E3DCCD" stroke-width="1"></line><text x="24" y="18" text-anchor="end" font-size="10">12</text><rect x="39.2" y="56" width="23.5" height="84" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="51" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Menari</text><rect x="81.2" y="35" width="23.5" height="105" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="93" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Bola</text><rect x="123.2" y="87.5" width="23.5" height="52.5" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="135" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Melukis</text><rect x="165.2" y="45.5" width="23.5" height="94.5" fill="#2a78d6" stroke="#131C31" stroke-width="1.5"></rect><text x="177" y="154" text-anchor="middle" font-size="9.5" font-weight="600">Membaca</text><line x1="30" y1="140" x2="198" y2="140" stroke="#131C31" stroke-width="2"></line><line x1="30" y1="8" x2="30" y2="140" stroke="#131C31" stroke-width="2"></line></svg></span></span></label>
+</div>
+<details class="sol"><summary>Kunci &amp; Pembahasan</summary><div class="sol-body"><span class="ans">Kunci: A</span><p>Periksa tinggi setiap batang: Menari 8, Bola 12, Melukis 5, Membaca 9. Hanya diagram <b>A</b> yang cocok untuk keempatnya.</p><div class="why"><b>B</b> menukar Menari (9) dan Membaca (8). <b>C</b> menggambar Melukis 6. <b>D</b> menggambar Sepak bola 10.</div></div></details>
+</article>
+
+  </form>
+
+  <div class="submit-row">
+    <button type="button" class="btn-big" id="btnCheck">Periksa Jawaban</button>
+    <button type="button" class="btn-big ghost" id="btnReset">Ulangi dari Awal</button>
+  </div>
+
+  <section id="hasil" aria-live="polite"></section>
+
+  <section id="kunci">
+    <h2 style="font-size:1.3rem;margin:10px 0 6px">Kunci Jawaban</h2>
+    <div class="keywrap">
+      <table class="key">
+        <tbody>
+          <tr><th>No</th><th>Elemen</th><th>Bentuk</th><th>Kunci</th></tr>
+          <tr><td>1</td><td>Bilangan</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>2</td><td>Bilangan</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>3</td><td>Bilangan</td><td>PGK MCMA</td><td>A, C</td></tr>
+          <tr><td>4</td><td>Bilangan</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>5</td><td>Bilangan</td><td>PGK Kategori</td><td>A Benar; B Benar; C Salah</td></tr>
+          <tr><td>6</td><td>Bilangan</td><td>Pilihan Ganda</td><td>A</td></tr>
+          <tr><td>7</td><td>Bilangan</td><td>Pilihan Ganda</td><td>A</td></tr>
+          <tr><td>8</td><td>Bilangan</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>9</td><td>Bilangan</td><td>PGK Kategori</td><td>A Benar; B Salah; C Benar</td></tr>
+          <tr><td>10</td><td>Bilangan</td><td>Pilihan Ganda</td><td>D</td></tr>
+          <tr><td>11</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>12</td><td>Geometri dan Pengukuran</td><td>PGK MCMA</td><td>B, C</td></tr>
+          <tr><td>13</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>D</td></tr>
+          <tr><td>14</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>15</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>16</td><td>Geometri dan Pengukuran</td><td>PGK Kategori</td><td>A Salah; B Benar; C Benar</td></tr>
+          <tr><td>17</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>A</td></tr>
+          <tr><td>18</td><td>Geometri dan Pengukuran</td><td>PGK MCMA</td><td>A, B</td></tr>
+          <tr><td>19</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>20</td><td>Geometri dan Pengukuran</td><td>PGK Kategori</td><td>A Benar; B Salah; C Salah</td></tr>
+          <tr><td>21</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>D</td></tr>
+          <tr><td>22</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>B</td></tr>
+          <tr><td>23</td><td>Geometri dan Pengukuran</td><td>PGK Kategori</td><td>A Salah; B Benar; C Salah</td></tr>
+          <tr><td>24</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>D</td></tr>
+          <tr><td>25</td><td>Geometri dan Pengukuran</td><td>Pilihan Ganda</td><td>A</td></tr>
+          <tr><td>26</td><td>Data</td><td>Pilihan Ganda</td><td>C</td></tr>
+          <tr><td>27</td><td>Data</td><td>PGK Kategori</td><td>A Salah; B Salah; C Benar</td></tr>
+          <tr><td>28</td><td>Data</td><td>Pilihan Ganda</td><td>D</td></tr>
+          <tr><td>29</td><td>Data</td><td>PGK MCMA</td><td>A, B, C</td></tr>
+          <tr><td>30</td><td>Data</td><td>Pilihan Ganda</td><td>A</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</div>
+
+<button type="button" class="scroll-top" id="scrollTop" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
+
+<script>
+(function(){
+  var form = document.getElementById('tka');
+  var qs = Array.from(form.querySelectorAll('article.q'));
+  var total = qs.length;
+
+  function isAnswered(q){
+    var t = q.dataset.type;
+    if (t === 'pg') return !!q.querySelector('input[type=radio]:checked');
+    if (t === 'mcma') return q.querySelectorAll('input[type=checkbox]:checked').length > 0;
+    if (t === 'kat') {
+      var rows = q.querySelectorAll('tbody tr');
+      return Array.from(rows).every(function(r){ return !!r.querySelector('input[type=radio]:checked'); });
+    }
+    return false;
+  }
+
+  function updateCount(){
+    var n = qs.filter(isAnswered).length;
+    document.getElementById('answered').textContent = 'Terjawab ' + n + '/' + total;
+  }
+  form.addEventListener('change', updateCount);
+
+  var secs = 4500, tick = null, startedAt = null;
+  var elT = document.getElementById('timer');
+  var btnT = document.getElementById('btnTimer');
+  function showTime(){
+    var m = Math.floor(secs / 60), s = secs % 60;
+    elT.textContent = '⏱ ' + String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+    elT.classList.toggle('low', secs <= 300);
+  }
+  btnT.addEventListener('click', function(){
+    if (tick){
+      clearInterval(tick); tick = null; btnT.textContent = 'Lanjutkan';
+    } else {
+      if (!startedAt) startedAt = Date.now();
+      btnT.textContent = 'Jeda';
+      tick = setInterval(function(){
+        secs--; showTime();
+        if (secs <= 0){ clearInterval(tick); tick = null; grade(true); }
+      }, 1000);
+    }
+  });
+
+  function grade(timeUp){
+    if (tick){ clearInterval(tick); tick = null; }
+    document.body.classList.add('show-sol');
+
+    var benar = 0;
+    var byEl = {};
+    var nav = [];
+
+    qs.forEach(function(q, i){
+      var t = q.dataset.type, key = q.dataset.key, el = q.dataset.el || 'Umum';
+      byEl[el] = byEl[el] || {ok:0, tot:0};
+      byEl[el].tot++;
+
+      q.classList.remove('q-ok','q-bad');
+      q.querySelectorAll('.is-key,.is-wrong').forEach(function(x){ x.classList.remove('is-key','is-wrong'); });
+
+      var answered = isAnswered(q), ok = false;
+
+      if (t === 'pg'){
+        var ch = q.querySelector('input[type=radio]:checked');
+        var got = ch ? ch.value : '';
+        ok = (got === key);
+        q.querySelectorAll('label.opt').forEach(function(l){
+          var v = l.querySelector('input').value;
+          if (v === key) l.classList.add('is-key');
+          else if (v === got) l.classList.add('is-wrong');
+        });
+      } else if (t === 'mcma'){
+        var want = key.split(',').filter(Boolean).sort();
+        var got = Array.from(q.querySelectorAll('input[type=checkbox]:checked')).map(function(x){ return x.value; }).sort();
+        ok = (want.length === got.length) && want.every(function(v, j){ return v === got[j]; });
+        q.querySelectorAll('label.opt').forEach(function(l){
+          var v = l.querySelector('input').value;
+          if (want.indexOf(v) >= 0) l.classList.add('is-key');
+          else if (got.indexOf(v) >= 0) l.classList.add('is-wrong');
+        });
+      } else if (t === 'kat'){
+        var want = key.split('|');
+        var rows = Array.from(q.querySelectorAll('tbody tr'));
+        ok = rows.every(function(r, j){
+          var ch = r.querySelector('input[type=radio]:checked');
+          var got = ch ? ch.value : '';
+          r.querySelectorAll('td.c').forEach(function(td){
+            if (td.dataset.v === want[j]) td.classList.add('is-key');
+            else if (td.dataset.v === got) td.classList.add('is-wrong');
+          });
+          return got === want[j];
+        });
+      }
+
+      if (ok){ benar++; byEl[el].ok++; }
+      q.classList.add(ok ? 'q-ok' : 'q-bad');
+      q.querySelector('.q-mark').textContent = ok ? '✓ Benar' : (answered ? '✕ Salah' : '– Kosong');
+      nav.push('<a class="' + (ok ? 'ok' : (answered ? 'bad' : 'skip')) + '" href="#' + q.id + '">' + (i + 1) + '</a>');
+    });
+
+    var skor = Math.round(benar / total * 100);
+    var rowsHtml = Object.keys(byEl).map(function(k){
+      var d = byEl[k], p = Math.round(d.ok / d.tot * 100);
+      return '<tr><td style="text-align:left">' + k + '</td><td>' + d.ok + ' / ' + d.tot + '</td><td>' + p + '%</td></tr>';
+    }).join('');
+
+    var res = document.getElementById('hasil');
+    res.innerHTML =
+      '<div class="score">' +
+        (timeUp ? '<p style="margin:0 0 8px;font-weight:700;color:#93c5fd">Waktu habis — jawaban diperiksa otomatis.</p>' : '') +
+        '<div class="big">' + benar + ' / ' + total + '</div>' +
+        '<p>Nilai: <b>' + skor + '</b> · ' + (skor >= 80 ? 'Sangat baik! Siap menghadapi TKA.' : skor >= 60 ? 'Cukup baik. Buka pembahasan pada nomor yang masih keliru.' : 'Terus berlatih! Baca pembahasan tiap soal di bawah.') + '</p>' +
+      '</div>' +
+      '<div class="keywrap"><table class="key"><thead><tr><th>Elemen</th><th>Benar</th><th>Persentase</th></tr></thead><tbody>' + rowsHtml + '</tbody></table></div>' +
+      '<p style="font-size:.86rem;color:var(--text-muted);margin:14px 0 6px">Lompat ke soal:</p>' +
+      '<div class="qnav">' + nav.join('') + '</div>';
+    res.classList.add('on');
+    res.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+  document.getElementById('btnCheck').addEventListener('click', function(){ grade(false); });
+  document.getElementById('btnCheckTop').addEventListener('click', function(){ grade(false); });
+
+  document.getElementById('btnReset').addEventListener('click', function(){
+    if (!confirm('Hapus semua jawaban dan ulangi dari awal?')) return;
+    form.reset();
+    document.body.classList.remove('show-sol');
+    qs.forEach(function(q){
+      q.classList.remove('q-ok','q-bad');
+      q.querySelectorAll('.is-key,.is-wrong').forEach(function(x){ x.classList.remove('is-key','is-wrong'); });
+      q.querySelectorAll('details.sol').forEach(function(d){ d.open = false; });
+    });
+    document.getElementById('hasil').classList.remove('on');
+    secs = 4500; startedAt = null;
+    if (tick){ clearInterval(tick); tick = null; }
+    btnT.textContent = 'Mulai 75 Menit'; showTime(); updateCount();
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  document.getElementById('btnPrint').addEventListener('click', function(){
+    document.body.classList.add('show-sol');
+    document.querySelectorAll('details.sol').forEach(function(d){ d.open = true; });
+    window.print();
+  });
+
+  var btnTop = document.getElementById('scrollTop');
+  window.addEventListener('scroll', function(){
+    btnTop.classList.toggle('visible', window.scrollY > 300);
+  }, {passive: true});
+  btnTop.addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
